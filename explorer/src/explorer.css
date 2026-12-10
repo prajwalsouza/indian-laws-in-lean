@@ -188,3 +188,32 @@ th, td { text-align: left; vertical-align: top; padding: var(--sp-2) var(--sp-3)
   .code.numbered .ln::before { width: 2.6em }
 }
 @media (prefers-reduced-motion: reduce) { .chev, #side { transition: none } }
+
+/* Plain-English entry points and local search results. */
+.home-start { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--sp-2) var(--sp-4); color: var(--ink2); font-size: var(--fs-sm) }
+.home-start button { color: var(--link-ink); text-align: left; padding-block: 4px }
+.home-start button:hover, .search-examples button:hover { color: var(--accent-ink); text-decoration: underline }
+.home-start .act { font-weight: var(--fw-medium) }
+.rule-intro { min-width: 0 }
+.plain-rule, .scope-note { color: var(--ink2); font-size: var(--fs-sm); line-height: 1.55 }
+.plain-rule { margin: var(--sp-1) 0 0; max-width: 65ch }
+.scope-note { margin: 0 0 var(--sp-3); padding: 0 }
+.scope-note summary { cursor: pointer; color: var(--link-ink) }
+.scope-note p { margin: var(--sp-2) 0 }
+.search-hint, .search-examples, .search-status { margin: 0; padding: 0 var(--sp-4) var(--sp-2); color: var(--ink2); font-size: var(--fs-sm) }
+.search-examples { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--sp-2) }
+.search-examples[hidden], .search-status:empty { display: none }
+.search-examples button { color: var(--link-ink); min-height: 28px }
+.search-status { margin-top: var(--sp-2) }
+.results a { min-height: 40px; padding-block: 8px; border-bottom: 1px solid var(--line) }
+.results a:last-child { border-bottom: 0 }
+.results .hit { display: flex; flex-direction: column; min-width: 0 }
+.results .hit-desc { font-size: var(--fs-sm); color: var(--ink2) }
+.results .hit-type { display: block }
+.results a.on .hit-desc, .results a:hover .hit-desc { color: var(--ink2); font-weight: inherit }
+@media (max-width: 760px) {
+  .grouphead { flex-direction: column; gap: var(--sp-1) }
+  .grouphead .sources { margin-top: 0 }
+  .results a { gap: var(--sp-2); min-height: 44px }
+  .search-examples button { min-height: 44px }
+}

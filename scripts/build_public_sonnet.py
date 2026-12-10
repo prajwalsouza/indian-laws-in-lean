@@ -35,6 +35,9 @@ def script(rel):
 
 def data():
     manifest = make_bundle()
+    guide = json.loads(read("guide.json"))
+    if set(guide) != {m["id"] for m in manifest}:
+        raise ValueError("Plain-English guide must cover only the public models")
     modules, public_links = [], {}
     parts = {k: {"id": k, "name": label, "articles": []} for k,label in PARTS.items()}
     for m in manifest:
@@ -47,9 +50,16 @@ def data():
         mapped = set()
         groups = []
         public_links[k] = {}
+        if set(guide[k]) != {r["provision"] for r in m["mappings"]}:
+            raise ValueError(f"{k}: guide and source map have different provisions")
         for r in m["mappings"]:
             entries = []
             key = r["provision"]
+            entry_guide = guide[k][key]
+            if (not isinstance(entry_guide, dict)
+                    or set(entry_guide) != {"title", "explain", "keywords"}
+                    or not all(isinstance(v, str) and v.strip() for v in entry_guide.values())):
+                raise ValueError(f"{k}/{key}: invalid plain-English guide entry")
             for d in r["declarations"]:
                 old = next((x for x in neutral if x["line"] == d["from"]), {})
                 entries.append({"name": d["name"], "line": d["from"], "end": d["to"],
@@ -60,7 +70,8 @@ def data():
                 "pdf": ", ".join(map(str, r["physical_pdf_pages"])),
                 "sources": [{"label": f"Official PDF p. {p}",
                              "url": urldefrag(r["source"]).url + f"#page={p}"} for p in r["physical_pdf_pages"]],
-                "about": r["scope_and_limits"], "decls": entries, "line": entries[0]["line"]})
+                "about": r["scope_and_limits"], "guide": entry_guide,
+                "decls": entries, "line": entries[0]["line"]})
             public_links[k][key] = str(entries[0]["line"])
         groups.append({"article": None, "pdf": None, "about": "", "line": 1,
                        "decls": [x for x in neutral if x["line"] not in mapped]})

@@ -145,7 +145,7 @@ const articleLabel = (m) => !m.articles.length ? "" : (m.articles.length > 1 ? "
 function moduleRow(m) {
   return el("li", {}, el("a", { href: `#/m/${m.id}`, class: "item" },
     el("span", { class: "tag" }, m.area === "constitution" ? m.range : ""),
-    el("span", { class: "body" }, el("b", {}, m.title), m.summary ? el("small", {}, plain(m.summary)) : null)));
+    el("span", { class: "body" }, el("b", {}, m.title), m.outline[0]?.guide?.title ? el("small", {}, m.outline[0].guide.title) : null)));
 }
 
 /* ---------- pages ---------- */
@@ -154,11 +154,16 @@ function overview() {
   const figure = (n, label, href) => el("a", { href, class: "figure" }, el("b", {}, String(n)), el("span", {}, label));
   const covered = new Map(CONSTITUTION.flatMap((m) => m.articles.map((a) => [a, m])));
   return [
-    head("Indian laws, checked in Lean", "Selected rules from Indian law, written as small programs a computer can check, each one linked to the official text."),
+    head("Indian laws, checked in Lean", "We take a small piece of law and write it as a rule a computer can check. Follow each example back to the official text, even if you have never used Lean."),
+    el("div", { class: "home-start" },
+      el("button", { type: "button", class: "act", onclick: openSearch },
+        el("span", { class: "ic", html: icon("magnifying-glass") }), "Search the explorer"),
+      el("span", {}, "Try ", SEARCH_EXAMPLES.map((example, i) => [
+        i ? " · " : "", el("button", { type: "button", onclick: () => openSearch(example) }, example)]))),
     el("div", { class: "figures" },
-      figure(D.totals.covered, "article labels in the public models", "#/constitution"),
-      figure(D.totals.actSections, "Central Act section in this release", "#/laws"),
-      figure(D.modules.length, "Lean modules in the public checks", "#/progress")),
+      figure(D.totals.covered, "Constitution articles covered in part", "#/constitution"),
+      figure(D.totals.actSections, "section of the Right to Education Act", "#/laws"),
+      figure(D.modules.length, "Lean files whose checks passed", "#/progress")),
     el("a", { class: "strip", href: "#/constitution/map", "aria-label": `Article map: ${D.totals.covered} article labels in the public edition` },
       D.parts.flatMap((p) => p.articles).map((a) => el("i", { class: covered.has(a) ? "has" : "" }))),
     finding ? el("section", {},
@@ -174,7 +179,7 @@ function constitution(view) {
   const tabs = el("div", { class: "tabs" },
     el("a", { href: "#/constitution", class: map ? "" : "on", "aria-current": map ? null : "page" }, "Models"),
     el("a", { href: "#/constitution/map", class: map ? "on" : "", "aria-current": map ? "page" : null }, "Article map"));
-  const top = [head("Constitution", `Selected provisions under ${D.totals.covered} article labels appear in this public release. The map shows only those labels, not the whole Constitution.`), tabs];
+  const top = [head("Constitution", `We cover parts of ${D.totals.covered} articles here. Pick an article to see what the model checks and read the official page. The map is not the whole Constitution.`), tabs];
   if (!map) {
     const used = D.parts.filter((p) => CONSTITUTION.some((m) => m.group === p.id));
     return [...top, used.map((p) => el("section", { id: `part-${p.id}` },
@@ -214,7 +219,8 @@ function modulePage(m, line) {
   return [
     el("p", { class: "crumb" }, el("a", { href: back[1] }, back[0]), el("span", {}, where)),
     el("h1", {}, el("span", { class: "t" }, m.title)),
-    m.summary ? el("p", { class: "lede" }, inline(m.summary)) : null,
+    el("p", { class: "lede" }, "Start with the question in plain English. Open a rule below to read the code, or follow its link to the official text."),
+    m.summary ? el("p", { class: "status" }, "We checked these parts against the official text and tested the code in Lean. This is not a review for every legal use.") : null,
     m.indexed || m.area === "tool" ? null : el("p", { class: "status" }, "Not listed in the repository’s index tables, so its review status is not recorded here."),
     m.open ? el("p", { class: "prose" }, el("strong", {}, "Still open. "), inline(m.open)) : null,
     el("div", { class: "sources" },
@@ -246,8 +252,10 @@ function group(m, g, i, focus, label) {
   return el("div", { class: "group", id: `g-${i}` },
     label ? el("div", { class: "grouphead" }, el("h3", {}, label)) : null,
     g.article ? el("div", { class: "grouphead" },
-      el("h3", {}, el("span", { class: "eyebrow" }, g.heading), g.about),
+      el("div", { class: "rule-intro" }, el("h3", {}, el("span", { class: "eyebrow" }, g.heading), g.guide.title),
+        el("p", { class: "plain-rule" }, g.guide.explain)),
       el("div", { class: "sources" }, (g.sources || []).map((p) => linkIcon("link", p.label, p.url, true)))) : null,
+    g.article ? el("details", { class: "scope-note" }, el("summary", {}, "What we checked, in detail"), el("p", {}, g.about)) : null,
     g.decls.map((d) => declaration(m, d, focus)));
 }
 function declaration(m, d, focus) {
@@ -270,9 +278,9 @@ function findings() {
   return [
     head("Coverage & checks", "What this public edition checks and what it leaves open."),
     el("p", {class:"status"}, `${D.modules.length} Lean modules · ${D.totals.covered} article labels · ${D.totals.actSections} Central Act section`),
-    el("p", {class:"prose"}, "Source checks compare the stated scope with the official text. Lean checks the encoded conclusions under their assumptions. This page presents evidence and code; it does not execute Lean or assess an actual legal case."),
+    el("p", {class:"prose"}, "A source check compares the part we modeled with the official text. A Lean check verifies that the code follows the rules and assumptions we gave it. This page lets you inspect our work. It does not run Lean or tell you what would happen in a real legal case."),
     el("ul", {class:"list"}, D.modules.map(moduleRow)),
-    el("p", {class:"note"}, "Pending: other articles and clauses, the Schedules, broad Central Acts coverage, and a complete amendment timeline."),
+    el("p", {class:"note"}, "Not covered here: the remaining articles and clauses, the Schedules, most Acts and a complete timeline of amendments."),
     linkIcon("list-check", "Run the Lean checks yourself", REPO+"#try-it", true),
   ];
 }
@@ -383,72 +391,146 @@ function spy() {
   for (const b of buttons) b.classList.toggle("on", b === current);
 }
 
-/* ---------- search ---------- */
+/* ---------- search: rank pointers to the material actually in this edition ---------- */
+const SEARCH_EXAMPLES = ["Article 100", "casting vote", "late school admission"];
+const STOP_WORDS = new Set("a about according after again am an and any are as at be been being by can could did do does for from had has have how i in into is it many me must my need of on or our please really s shall should so somebody someone tell that the their there these they this to up was were what when where which who why will with would you your".split(" "));
+const WORDS = {
+  voting: "vote", votes: "vote", voted: "vote", tied: "tie", ties: "tie", broken: "break", breaking: "break",
+  mps: "mp", members: "member", people: "member", persons: "person", attending: "present", attendance: "present",
+  costs: "cost", expenses: "cost", states: "state", children: "child", classes: "class", schools: "school",
+  enrolling: "admission", enrolment: "admission", enrollment: "admission", enroll: "admission", enrol: "admission",
+  admitted: "admission", admits: "admission", lawfully: "lawful", offenses: "offence", offense: "offence",
+  proceedings: "proceeding", convicted: "conviction", imprison: "imprisonment", appointments: "appointment",
+  seats: "seat", vacant: "vacancy", vacate: "vacancy", empty: "vacancy", left: "leave", leaves: "leave",
+  citations: "citation", notifications: "notification", notices: "notice",
+};
+const normal = (text) => text.normalize("NFKC").replace(/([a-z0-9])([A-Z])/g, "$1 $2")
+  .toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+const terms = (text) => normal(text).split(" ").filter((word) => word && !STOP_WORDS.has(word))
+  .map((word) => WORDS[word] || word);
+const compact = (text) => text.trim().toLowerCase();
 const INDEX = [
-  ...D.modules.map((m) => ({ type: "Models", title: m.title, sub: m.area === "constitution" ? articleLabel(m) : m.group, href: `#/m/${m.id}`,
-    text: `${m.title} ${m.group} ${m.articles.map((a) => "article " + a).join(" ")} ${plain(m.summary)} ${plain(m.open)}`, articles: m.articles })),
-  ...D.findings.map((f) => ({ type: "Findings", title: f.title, sub: "Finding", href: "#/findings", text: `${f.title} ${plain(f.checked)} ${plain(f.status)}` })),
-  ...D.reviews.map((r) => ({ type: "Review notes", title: r.title, sub: r.date, href: `#/reviews/${r.id}`, text: `${r.title} ${plain(r.body)}` })),
+  ...D.modules.flatMap((m) => m.outline.filter((g) => g.article).map((g) => ({
+    type: "rule from the source", title: g.heading, description: g.guide.title,
+    sub: m.area === "law" ? "Right to Education Act" : m.title,
+    href: `#/m/${m.id}/${g.line}`, fields: [g.guide.title, g.guide.keywords, g.guide.explain, g.about],
+    refs: m.area === "constitution" ? g.article.split("–").map((label) => `article:${label.toUpperCase()}`) :
+      [`section:${g.article.match(/\d+[A-Z]*/i)?.[0].toUpperCase()}`],
+    kind: "rule", priority: 12,
+  }))),
+  ...D.modules.map((m) => ({
+    type: "model", title: m.title, sub: m.area === "constitution" ? articleLabel(m) : "Right to Education Act",
+    href: `#/m/${m.id}`, fields: [m.title, m.group, m.range, m.file], priority: 4, kind: "model",
+  })),
   ...D.modules.flatMap((m) => m.outline.flatMap((g) => g.decls.filter((d) => d.kind !== "test").map((d) => ({
-    type: "Lean names", title: d.name, sub: m.title, href: `#/m/${m.id}/${d.line}`, text: `${d.name} ${d.about}`, mono: true })))),
+    type: "name in the code", title: d.name, sub: g.heading || m.title, href: `#/m/${m.id}/${d.line}`,
+    fields: [d.name, d.about], mono: true, priority: 0, kind: "code",
+  })))),
+  ...D.modules.flatMap((m) => m.references.map((r) => ({
+    type: "related source", title: r.title, sub: m.title, fields: [r.title, r.role],
+    href: `#/m/${m.id}`, priority: 0, kind: "source",
+  }))),
 ];
-for (const item of INDEX) item.hay = item.text.toLowerCase();
+for (const item of INDEX) {
+  item.primary = new Set(terms(item.title + " " + (item.description || "")));
+  item.words = new Set(terms(item.fields.join(" ")));
+  item.phrases = item.fields.map((word) => terms(word).join(" "));
+}
+function references(query) {
+  const clean = query.trim().replace(/\./g, "").toLowerCase();
+  const bare = clean.match(/^(\d{1,3}[a-z]{0,2})$/);
+  if (bare) return [`article:${bare[1].toUpperCase()}`];
+  return Array.from(clean.matchAll(/\b(articles?|art|sections?|sec)\s*(\d{1,3}(?:[a-z]{1,2}|\s*-\s*[a-z]{1,2})?)\b/g),
+    ([, kind, value]) => `${kind.startsWith("s") ? "section" : "article"}:${value.replace(/[^0-9a-z]/g, "").toUpperCase()}`);
+}
 function find(query) {
-  const q = query.trim().toLowerCase();
+  const q = compact(query);
   if (!q) return [];
-  const article = q.match(/^(?:art(?:icle|\.)?\s*)?(\d+[a-z]{0,2})$/)?.[1]?.toUpperCase();
-  const terms = q.split(/\s+/);
+  const refs = references(q);
+  const tokens = [...new Set(terms(q))].slice(0, 30);
+  const phrase = terms(q).join(" ");
   const hits = [];
   for (const item of INDEX) {
-    const exact = article && item.articles?.includes(article);
-    if (!exact && !terms.every((t) => item.hay.includes(t))) continue;
-    const title = item.title.toLowerCase();
-    hits.push([exact ? 0 : title.startsWith(q) ? 1 : title.includes(q) ? 2 : 3, item]);
+    if (refs.length) {
+      if (item.refs?.some((v) => refs.includes(v))) hits.push({ item, score: 1000 });
+      continue;
+    }
+    const exact = q === compact(item.title);
+    const matches = tokens.filter((token) => item.words.has(token));
+    const last = tokens.at(-1);
+    const prefix = last?.length >= 3 && !item.words.has(last) &&
+      [...item.words].some((word) => word.startsWith(last));
+    if (!exact && (!tokens.length || matches.length + (prefix ? 1 : 0) < Math.ceil(tokens.length * 2 / 3))) continue;
+    // An exact Lean name wins; otherwise a source-mapped rule outranks equally close helper code.
+    const all = matches.length === tokens.length;
+    const inTitle = matches.filter((token) => item.primary.has(token)).length;
+    const hasPhrase = phrase && item.phrases.some((text) => ` ${text} `.includes(` ${phrase} `));
+    const score = (exact ? 200 : 0) + (all ? 24 : 0) + (hasPhrase ? 14 : 0) + 10 * matches.length +
+      2 * inTitle + item.priority + (prefix ? 1 : 0);
+    hits.push({ item, score });
   }
-  const order = ["Models", "Findings", "Review notes", "Lean names"];
-  const best = hits.sort((a, b) => a[0] - b[0]).map((h) => h[1]);
-  return order.flatMap((type) => best.filter((i) => i.type === type).slice(0, type === "Lean names" ? 12 : 8));
+  hits.sort((a, b) => b.score - a.score || a.item.title.localeCompare(b.item.title, "en"));
+  return hits.slice(0, 12).map((hit) => hit.item);
 }
-function openSearch() {
+function openSearch(initial = "") {
   if (document.querySelector(".search")) return;
+  const previous = document.activeElement;
+  const wasDrawer = phone.matches && document.body.classList.contains("drawer");
   setDrawer(false);
-  const input = el("input", { type: "search", placeholder: "Article 100, casting vote, GST…", "aria-label": "Search", autocomplete: "off", spellcheck: "false" });
-  const results = el("div", { class: "results", "aria-live": "polite" });
+  const input = el("input", { type: "search", placeholder: "Article, topic, or name in the code", "aria-label": "Search the public explorer", "aria-describedby": "search-hint", autocomplete: "off", spellcheck: "false" });
+  const resultStatus = el("p", { class: "search-status", role: "status", "aria-atomic": "true" });
+  const examples = el("div", { class: "search-examples" }, "Try ",
+    SEARCH_EXAMPLES.map((example) => el("button", {type:"button", onclick: () => { input.value = example; update(); input.focus(); }}, example)));
+  const results = el("div", { class: "results" });
   const dialog = el("dialog", { class: "search", "aria-label": "Search" },
     el("div", { class: "field" }, el("span", { class: "ic", html: icon("magnifying-glass") }), input,
       el("button", { type: "button", class: "icob", "aria-label": "Close search", onclick: () => dialog.close(), html: icon("circle-xmark") })),
-    results);
-  let links = [], at = 0;
+    el("p", { id: "search-hint", class: "search-hint" }, "Find rules, official sources and code included here. This does not answer new legal questions."),
+    examples, resultStatus, results);
+  let links = [], at = 0, navigating = false;
   const mark = () => links.forEach((a, i) => { a.classList.toggle("on", i === at); if (i === at) a.scrollIntoView({ block: "nearest" }); });
-  input.addEventListener("input", () => {
+  const update = () => {
     const found = find(input.value);
-    let type = "";
+    const active = Boolean(input.value.trim());
+    examples.hidden = active;
     links = [];
     at = 0;
-    results.replaceChildren(...found.flatMap((item) => {
-      const a = el("a", { href: item.href, onclick: () => dialog.close() },
-        el("span", { class: item.mono ? "mono" : "" }, item.title), el("small", {}, item.sub));
+    results.replaceChildren(...found.map((item) => {
+      const a = el("a", { href: item.href, onclick: () => {
+        navigating = item.href !== location.hash;
+        dialog.close();
+      } },
+        el("span", { class: "hit" }, el("span", { class: item.mono ? "mono" : "" }, item.title),
+          item.description ? el("span", { class: "hit-desc" }, item.description) : null),
+        el("small", {}, item.sub, el("span", { class: "hit-type" }, item.type)));
       links.push(a);
-      const heading = item.type !== type ? el("p", { class: "eyebrow" }, item.type) : null;
-      type = item.type;
-      return [heading, a].filter(Boolean);
+      return a;
     }));
-    if (!found.length && input.value.trim()) results.append(el("p", { class: "none" }, "No matches. Try an article number or a shorter word."));
-    mark();
-  });
+    resultStatus.textContent = !active ? "" : found.length ? plural(found.length, "match") :
+      "No match in this public edition. The rule may be outside what we cover. Try a topic or an article number.";
+    if (found.length) mark();
+  };
+  input.addEventListener("input", update);
   input.addEventListener("keydown", (e) => {
-    if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+    if ((e.key === "ArrowDown" || e.key === "ArrowUp") && links.length) {
       e.preventDefault();
       at = Math.max(0, Math.min(links.length - 1, at + (e.key === "ArrowDown" ? 1 : -1)));
       mark();
-    } else if (e.key === "Enter" && !e.isComposing) { e.preventDefault(); links[at]?.click(); }
+    } else if (e.key === "Enter" && !e.isComposing && links.length) { e.preventDefault(); links[at]?.click(); }
     else if (e.key === "Escape") { e.preventDefault(); dialog.close(); }
   });
   dialog.addEventListener("click", (e) => { if (e.target === dialog) dialog.close(); });
-  dialog.addEventListener("close", () => dialog.remove());
+  dialog.addEventListener("close", () => {
+    dialog.remove();
+    if (!navigating) {
+      if (wasDrawer) $("menu").focus({preventScroll:true});
+      else previous?.focus({preventScroll:true});
+    }
+  });
   document.body.append(dialog);
   dialog.showModal();
   input.focus();
+  if (typeof initial === "string" && initial) { input.value = initial; update(); }
 }
 
 /* ---------- sidebar open/shut, and the drawer on phones ---------- */
@@ -498,7 +580,7 @@ function render(moved = true) {
     section = m.area === "law" ? "/laws" : "/constitution"; title = m.title;
     body = modulePage(m, third);
     const marked = m.outline.map((g, i) => [g, i]).filter(([g]) => g.article);
-    if (third !== "file") contents = ["In this file", marked.map(([g, i]) => [g.about.split(/[;.]/)[0], `g-${i}`, g.article])];
+    if (third !== "file") contents = ["In this file", marked.map(([g, i]) => [g.guide.title, `g-${i}`, g.article])];
   } else if (first === "findings" || first === "progress") {
     section = "/progress"; title = "Coverage & checks";
     body = findings();
@@ -522,7 +604,7 @@ function render(moved = true) {
     setDrawer(false);
     const target = first === "m" && Number(third) ? document.getElementById(`L${third}`) : null;
     if (target) { target.scrollIntoView({ block: "center" }); target.querySelector("summary").focus({ preventScroll: true }); }
-    else scrollTo(0, 0);
+    else { scrollTo(0, 0); $("main").focus({ preventScroll: true }); }
   }
 }
 

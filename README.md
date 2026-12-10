@@ -1,53 +1,49 @@
 # Indian Laws in Lean
 
-**Work in progress.** A small, source-linked research prototype. It is not a complete formalization of the Constitution or of Indian law, and it is not legal advice.
+[**Open the Evidence Explorer**](https://prajwalsouza.github.io/indian-laws-in-lean/) · [See what we checked](https://prajwalsouza.github.io/indian-laws-in-lean/#/progress)
 
-[**Open the live Evidence Explorer**](https://prajwalsouza.github.io/indian-laws-in-lean/) · [Public coverage and checks](https://prajwalsouza.github.io/indian-laws-in-lean/#/progress)
+**A work in progress, not legal advice.** This public edition covers parts of **11 articles of the Constitution and one section of the Right to Education Act**. It does not cover the whole Constitution or all Indian laws.
 
-**Checked so far:** seven Lean modules cover selected parts of **11 Constitution articles and one Central Act section**. **Still pending in this public edition:** the remaining articles and clauses, the Schedules, broad Central Acts coverage, and a complete timeline of amendments. A passing build is not the same as a complete or legally validated model.
+## What are we doing?
 
-Can we show what follows from a provision **without silently filling in missing facts**? These Lean models separate what the text says, what must be supplied as evidence, and which conclusions follow from those inputs.
+We take a small piece of law and write down the rule, the facts it needs and the result it gives. We write that in **Lean**, a programming language that can also check whether a result follows from the rules we wrote. Each example links back to a page in the official text so you can see what our code is based on.
 
-For example, with 543 members and 54 present, the default quorum is not met. With 55 present, one aye and no noes can carry an ordinary question. A tied vote with no recorded casting vote is a different result: **a casting vote is required**. The example is not a model of passing legislation through both Houses.
+**Try it:** Search for [Article 100](https://prajwalsouza.github.io/indian-laws-in-lean/#/evidence/parliament/100) or type “how many MPs need to be present to vote?” In the example, 54 out of 543 members is not enough to hold an ordinary vote under the default attendance rule. 55 is enough to meet that rule. A tied vote is a separate question: if the presiding officer has not cast the deciding vote, the model says one is needed. This is not a model of how a bill passes through both Houses.
 
-The explorer has **Constitution**, **Other laws**, **Coverage & checks**, and **Source notes** views. Browse a model rule by rule or open the whole Lean file. Follow each rule back to the official PDF. For offline use, download [the standalone HTML](docs/index.html) and open it in a browser. Source links still require internet access. To run the formal checks yourself, see [Try it](#try-it).
+You can also search by a section, a phrase like “late school admission” or a name used in the code. Results point to material already in the explorer. The site does not read a new legal case or run Lean in your browser.
 
-## What’s here
+## Where to start
 
-| Example | What it shows |
+| Question | Open the source and model |
 | --- | --- |
-| [Parliament and ordinary voting](SOURCES.md#parliament) | Distinguishes bad inputs, attendance, a tied vote and an alternate voting rule. |
-| [Uncertain vacancy time](SOURCES.md#uncertain-time) | Shows whether the facts, the reading, or both can change the answer. |
-| [Convictions, liberty and education](SOURCES.md#convictions-education) | Models the stated protections and leaves external case facts explicit. |
-| [Magistrates notification](SOURCES.md#magistrates) | Checks a class, date and exception against one supplied instrument. |
-| [Inter-State GST](SOURCES.md#gst) and [net proceeds](SOURCES.md#net-proceeds) | Separates classification, collection, apportionment, certification and fund treatment. |
-| [Right to Education Act, section 4](SOURCES.md#education-act) | Models one admission rule, not the whole Act. |
+| Who makes up Parliament? How do routine votes work? | [Parliament and ordinary voting](SOURCES.md#parliament) |
+| If someone becomes President at noon, was their old seat empty that morning? | [When a seat becomes vacant](SOURCES.md#uncertain-time) |
+| What protections exist in criminal cases, and what about life, liberty and education? | [Convictions, liberty and education](SOURCES.md#convictions-education) |
+| Which magistrates does a given official notice cover? | [Magistrates notification](SOURCES.md#magistrates) |
+| Who collects GST between States? How much is left after collection costs? | [Inter-State GST](SOURCES.md#gst) and [net proceeds](SOURCES.md#net-proceeds) |
+| Can a child start school after missing earlier classes? | [Right to Education Act, section 4](SOURCES.md#education-act) |
 
-The [human-readable source map](SOURCES.md) connects each example to the relevant official passage and explains what the check does **not** establish. The same mapping is in [machine-readable form](sources.json). The examples are synthetic. A successful Lean run checks the proof relative to the encoded assumptions; it does not decide whether those assumptions hold in real life.
+The [source map](SOURCES.md) shows exactly which official pages go with each rule. There is also a [JSON copy](sources.json) for other tools. For offline reading, download [the standalone HTML file](docs/index.html) and open it in your browser. The official links still need an internet connection.
+
+## What a check does and does not tell you
+
+A **source check** compares the part we modeled with the official text. A **Lean check** verifies that the code follows the rules and assumptions we gave it. Neither tells us we picked the only right reading, included every exception or know the facts of a real case. The other articles, Schedules, most Acts and a complete amendment timeline are outside this release.
+
+Take [Article 59](https://prajwalsouza.github.io/indian-laws-in-lean/#/evidence/uncertain-time/59). Suppose the President took office at noon. If the time of taking office is the cutoff, the old seat was not vacant at 9 a.m. If the entire date counts, it was. These are two readings we model to show the difference, not two court rulings. The [Lean example](models/Uncertainty.lean) leaves them separate. If the evidence does not settle a fact, the code does not pretend to know it.
 
 ## Try it
 
-With [Lean 4.19.0](https://github.com/leanprover/lean4/releases/tag/v4.19.0) installed, run:
+Want to run the checks yourself? Install [Lean 4.19.0](https://github.com/leanprover/lean4/releases/tag/v4.19.0) and run:
 
 ```sh
 bash scripts/check.sh
 ```
 
-The seven models and their shared support code use Lean's bundled libraries and do not require a separate package download.
+All seven models and their shared support code use Lean’s built-in libraries. To rebuild the HTML after changing the public models, source map or explorer, run `python3 scripts/build_explorer.py`. Add `--check` to test that the HTML matches those inputs.
 
-### When the answer depends on the facts or the reading
+## Other work
 
-In the Article 59 example, ask if the former seat is vacant at 9 a.m. Suppose the only possible times the legislator entered office are 8 a.m. and noon. Under the **entry-instant** reading the answers differ. Under the **entry-date** reading both say vacant. Holding the entry time at noon, the readings disagree. These are illustrative readings, not an interpretation endorsed by a court.
-
-[Lean checks each combination](models/Uncertainty.lean) and [proves that a definite answer agrees with every supplied combination](support/UncertaintyMatrix.lean). If the alternatives cannot be established, the model asks for the missing evidence rather than treating it as false. Agreement over supplied alternatives is not a claim that the law admits only those readings.
-
-After changing a public model or its source map, run `python3 scripts/build_explorer.py` to refresh the explorer. Run `python3 scripts/build_explorer.py --check` to check that the deployed HTML matches the source map and model files.
-
-## Related work
-
-- [Leanvidhan](https://github.com/Kuberwastaken/leanvidhan) independently reconstructs amendments and checks historical references. We link its relevant results in the [source map](SOURCES.md#cross-checks-and-independent-work). No code or datasets are imported.
-- [TraceCite](https://github.com/prajwalsouza/TraceCite) is a separate project for linking claims to the passages that support them.
-
-Next: add more case checks after source review and cross-check dated references against independent projects. Preserve disagreements rather than forcing a single answer.
+- [Leanvidhan](https://github.com/Kuberwastaken/leanvidhan) reconstructs amendments and checks historical references. We [link to its results for comparison](SOURCES.md#cross-checks-and-independent-work) without importing its code or data.
+- [TraceCite](https://github.com/prajwalsouza/TraceCite) is a separate tool for connecting claims to the passages behind them.
 
 No open-source reuse license has been selected for this starter. Linked sources and related projects have their own terms.

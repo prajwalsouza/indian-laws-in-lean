@@ -1,0 +1,71 @@
+{
+  "parliament": {
+    "79–80": {
+      "title": "Who makes up Parliament?",
+      "explain": "See which bodies make up Parliament and how seats in the Council of States (Rajya Sabha) are assigned. This is not a list of current members.",
+      "keywords": "houses president Rajya Sabha Lok Sabha upper house seats composition membership elected nominated"
+    },
+    "100": {
+      "title": "How many people need to be there to vote?",
+      "explain": "The example checks how many members must be present, what counts as a majority, and who breaks a tie. A different quorum set by law needs separate evidence.",
+      "keywords": "Parliament quorum ordinary vote voting tie tied casting vote tie breaker attendance present members MPs people minimum threshold votes"
+    },
+    "102": {
+      "title": "What could disqualify a member of Parliament?",
+      "explain": "The model checks some reasons a person cannot be a member. It needs the relevant facts first. It does not decide whether a real person qualifies.",
+      "keywords": "member MP eligibility disqualification office of profit citizenship insolvency banning holding office government"
+    }
+  },
+  "uncertain-time": {
+    "59": {
+      "title": "When does the President leave their old seat?",
+      "explain": "If a legislator takes office as President at noon, was their old seat empty at 9 a.m.? Two different ways of reading the text give different answers in this example. The model shows both and does not choose which is law.",
+      "keywords": "president election office old seat vacancy vacant empty timing time dates hours legislative member enters oath begins"
+    }
+  },
+  "convictions-education": {
+    "20": {
+      "title": "What protections apply in a criminal case?",
+      "explain": "The model checks issues like being convicted for something that was not an offence at the time, receiving a heavier penalty than the law then allowed, being prosecuted and punished again for the same offence, and being made to testify against yourself. It keeps a court example separate from readings of the text alone.",
+      "keywords": "conviction double jeopardy tried punished same crime twice repeat offence offense self incrimination forced witness criminal prosecution punishment"
+    },
+    "21": {
+      "title": "When can someone be deprived of life or liberty?",
+      "explain": "The model needs to know which legal procedure applies and whether it was followed. It does not decide those facts on its own.",
+      "keywords": "life personal liberty freedom deprivation procedure due process imprisonment"
+    },
+    "21A": {
+      "title": "What does the Constitution say about free education?",
+      "explain": "The model keeps a child's age separate from how the State must provide education. It does not tell you how an enrolment authority will decide an individual case.",
+      "keywords": "free compulsory elementary education school child children age state right to education attendance"
+    }
+  },
+  "magistrates": {
+    "237": {
+      "title": "Which magistrates does a notice apply to?",
+      "explain": "Given one official notice, the model checks which magistrates it applies to, when it applies and whether there are exceptions. It does not assume the notice exists.",
+      "keywords": "notice notification judicial magistrate magistrates class date courts government apply change"
+    }
+  },
+  "gst": {
+    "269A": {
+      "title": "Who collects and shares GST between States?",
+      "explain": "The model keeps apart when a supply is treated as between States, who collects the tax and how shares are allocated. It does not decide by itself whether tax is due or where a supply took place.",
+      "keywords": "interstate inter state GST goods services tax levy collection imports shares apportionment who gets goods and services tax"
+    }
+  },
+  "net-proceeds": {
+    "279": {
+      "title": "How much tax is left after collection costs?",
+      "explain": "The model checks which costs come out of the amount collected and what the auditor’s certificate covers. It does not decide disputes about a certificate.",
+      "keywords": "CAG auditor Comptroller Auditor General certificate net proceeds subtract expenses deduction tax revenue"
+    }
+  },
+  "education-act": {
+    "Section 4": {
+      "title": "Can a child start school after missing earlier classes?",
+      "explain": "For the case covered here, the model checks admission to an age-appropriate class, special training and continued free education. It does not cover the rest of the Act.",
+      "keywords": "RTE enrol enroll enrolment enrollment education admission school late child children missed dropped out elementary classes training continue Section 4"
+    }
+  }
+}
