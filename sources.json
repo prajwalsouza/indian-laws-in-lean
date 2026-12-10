@@ -72,9 +72,10 @@
           "assessThreshold",
           "vacantAtEntryInstant",
           "vacantOnEntryDate",
-          "vacancy"
+          "vacancy",
+          "vacancyAcrossEntryCases"
         ],
-        "scope_and_limits": "Entry into office matters. The exact-time and whole-date scenarios are deliberately illustrative, not two judicially established rules."
+        "scope_and_limits": "Entry into office matters. The exact-time and whole-date scenarios are deliberately illustrative, not two judicially established rules. The matrix tests how an uncertain entry time and an alternate reading can each change the result. It does not choose the legally controlling reading."
       }
     ],
     "further_sources": []

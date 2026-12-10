@@ -17,7 +17,7 @@ Seven checked modules cover selected parts of **11 constitutional articles and o
 | Example | What it shows |
 | --- | --- |
 | [Parliament and ordinary voting](SOURCES.md#parliament) | Distinguishes bad inputs, attendance, a tied vote and an alternate voting rule. |
-| [Uncertain vacancy time](SOURCES.md#uncertain-time) | Keeps a factual range and two illustrative readings separate. |
+| [Uncertain vacancy time](SOURCES.md#uncertain-time) | Shows whether the facts, the reading, or both can change the answer. |
 | [Convictions, liberty and education](SOURCES.md#convictions-education) | Models the stated protections and leaves external case facts explicit. |
 | [Magistrates notification](SOURCES.md#magistrates) | Checks a class, date and exception against one supplied instrument. |
 | [Inter-State GST](SOURCES.md#gst) and [net proceeds](SOURCES.md#net-proceeds) | Separates classification, collection, apportionment, certification and fund treatment. |
@@ -35,7 +35,13 @@ With [Lean 4.19.0](https://github.com/leanprover/lean4/releases/tag/v4.19.0) ins
 bash scripts/check.sh
 ```
 
-The seven files use Lean's bundled libraries and do not require a separate package download.
+The seven models and their shared support code use Lean's bundled libraries and do not require a separate package download.
+
+### When the answer depends on the facts or the reading
+
+In the Article 59 example, ask if the former seat is vacant at 9 a.m. Suppose the only possible times the legislator entered office are 8 a.m. and noon. Under the **entry-instant** reading the answers differ. Under the **entry-date** reading both say vacant. Holding the entry time at noon, the readings disagree. These are illustrative readings, not an interpretation endorsed by a court.
+
+[Lean checks each combination](models/Uncertainty.lean) and [proves that a definite answer agrees with every supplied combination](support/UncertaintyMatrix.lean). If the alternatives cannot be established, the model asks for the missing evidence rather than treating it as false. Agreement over supplied alternatives is not a claim that the law admits only those readings.
 
 After changing a public model or its source map, run `python3 scripts/build_explorer.py` to refresh the explorer. Run `python3 scripts/build_explorer.py --check` to check that the deployed HTML matches the source map and model files.
 

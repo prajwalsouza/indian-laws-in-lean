@@ -20,7 +20,7 @@ The primary constitutional source is the [Legislative Department edition dated 1
 
 | Provision and evidence | Lean entry points | Scope and supplied facts |
 | --- | --- | --- |
-| [59, PDF 59](https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=59) | `assessThreshold`, `vacantAtEntryInstant`, `vacantOnEntryDate`, `vacancy` | Entry into office matters. The exact-time and whole-date scenarios are deliberately illustrative, not two judicially established rules. |
+| [59, PDF 59](https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=59) | `assessThreshold`, `vacantAtEntryInstant`, `vacantOnEntryDate`, `vacancy`, `vacancyAcrossEntryCases` | Entry into office matters. The exact-time and whole-date readings are illustrative, not judicially established. The matrix shows changes attributable to facts and readings separately. |
 
 <a name="convictions-education"></a>
 ## Convictions, liberty and education
