@@ -174,6 +174,41 @@ function overview() {
   ];
 }
 
+function threeFormats(selected) {
+  const d = D.threeFormats;
+  const keys = ["54", "55", "unknown"];
+  const i = keys.includes(selected) ? keys.indexOf(selected) : 0;
+  const f = d.cases[i];
+  const titles = ["Akoma Ntoso · the words", "LegalRuleML · the rule", "Lean · the check"];
+  const explanations = [
+    "This file tags the two clauses, keeps their words as printed, and points you to the official page.",
+    "This file says which facts a rule needs and what follows. It links each rule to the exact clause above.",
+    "This file checks the count and what follows from the supplied facts. If we don't know the applicable rule, it leaves the answer open.",
+  ];
+  const verdict = {
+    noQuorum: ["54 is too few.", "Ten times 54 is 540, less than 543. In this example the sitting has started and the person in the chair is known. The rule says to end the sitting or pause it until enough people are present."],
+    quorum: ["55 is enough.", "Ten times 55 is 550, enough to reach 543. This example meets the attendance rule, so it does not trigger a duty to pause under that rule."],
+    unresolved: ["We can't tell yet.", "We haven't established that the one-tenth rule applies. The check leaves both the attendance answer and the next step open."],
+  }[f.quorum];
+  return [
+    head("One rule, three formats", "A quorum is the smallest number of people needed for a meeting. Try three examples from Article 100(3)–(4) to see how we go from the words on the page to a result you can check."),
+    el("nav", { class: "tabs format-cases", "aria-label": "Choose a prepared example" },
+      keys.map((k, j) => el("a", { href: "#/formats/" + k, class: i === j ? "on" : "", "aria-current": i === j ? "page" : null }, d.labels[j]))),
+    el("div", { class: "format-answer", "aria-live": "polite" },
+      el("h2", {}, verdict[0]), el("p", { class: "prose" }, verdict[1])),
+    el("section", { class: "format-steps", "aria-label": "The example in three formats" },
+      d.snippets.map((item, j) => el("div", { class: "format-step" },
+        el("h2", {}, (j + 1) + ". " + titles[j]),
+        el("p", { class: "prose" }, explanations[j]),
+        el("details", {}, el("summary", {}, "Show " + item.name),
+          el("pre", { class: "code plain", tabindex: "0" }, el("code", {}, item.text)))))),
+    el("p", { class: "prose" },
+      linkIcon("link", "Read the official page", d.source, true), " · ",
+      linkIcon("link", "Get the example files and checks", REPO + "/tree/main/examples/three-formats", true)),
+    el("p", { class: "note" }, "This demo uses three made-up sets of facts and shows results checked ahead of time. It does not run Lean in your browser or tell you what happened in a real sitting."),
+  ];
+}
+
 function constitution(view) {
   const map = view === "map";
   const tabs = el("div", { class: "tabs" },
@@ -353,6 +388,7 @@ const NAV = [
   { route: "/", label: "Overview", icon: "house" },
   { route: "/constitution", label: "Constitution", icon: "book" },
   { route: "/laws", label: "Other laws", icon: "scale-balanced" },
+  { route: "/formats", label: "Three-format demo", icon: "link" },
   { route: "/progress", label: "Coverage & checks", icon: "list-check" },
   { route: "/reviews", label: "Source notes", icon: "link" },
 ];
@@ -581,6 +617,9 @@ function render(moved = true) {
     body = modulePage(m, third);
     const marked = m.outline.map((g, i) => [g, i]).filter(([g]) => g.article);
     if (third !== "file") contents = ["In this file", marked.map(([g, i]) => [g.guide.title, `g-${i}`, g.article])];
+  } else if (first === "formats") {
+    section = "/formats"; title = "One rule, three formats";
+    body = threeFormats(second);
   } else if (first === "findings" || first === "progress") {
     section = "/progress"; title = "Coverage & checks";
     body = findings();

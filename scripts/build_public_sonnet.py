@@ -7,6 +7,7 @@ from urllib.parse import urldefrag
 
 from public_source_map import make_bundle
 from sonnet_outline import outline
+from check_three_formats import load as demo_data
 
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "explorer" / "src"
@@ -86,7 +87,7 @@ def data():
             "parts": list(parts.values()), "omitted": [],
             "totals": {"covered": len(articles), "articles": len(articles), "actSections": act_sections},
             "modules": modules, "findings": [], "reviews": [], "acts": sorted(acts),
-            "oldEvidenceRoutes": public_links}
+            "oldEvidenceRoutes": public_links, "threeFormats": demo_data()}
 
 
 def main():

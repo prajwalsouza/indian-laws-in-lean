@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='utf-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec">
+  <lrml:LegalSources>
+    <lrml:LegalSource key="src100-3" sameAs="article-100.akn.xml#art_100__subsec_3" />
+    <lrml:LegalSource key="src100-4" sameAs="article-100.akn.xml#art_100__subsec_4" />
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src100-3" />
+      <lrml:toTarget keyref="#art100-default-quorum" />
+      <lrml:toTarget keyref="#art100-default-no-quorum" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src100-4" />
+      <lrml:toTarget keyref="#art100-meeting-duty" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Statements key="article100-demo">
+    <lrml:ConstitutiveStatement key="art100-default-quorum">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:ill:predicate:default-applies" />
+              <ruleml:Var>M</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:ill:predicate:attendance-at-least-one-tenth" />
+              <ruleml:Var>M</ruleml:Var>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:ill:predicate:quorum" />
+            <ruleml:Var>M</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="art100-default-no-quorum">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:ill:predicate:default-applies" />
+              <ruleml:Var>M</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:ill:predicate:attendance-below-one-tenth" />
+              <ruleml:Var>M</ruleml:Var>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:ill:predicate:no-quorum" />
+            <ruleml:Var>M</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:PrescriptiveStatement key="art100-meeting-duty">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:ill:predicate:meeting-in-progress" />
+              <ruleml:Var>M</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:ill:predicate:presides-over" />
+              <ruleml:Var>P</ruleml:Var>
+              <ruleml:Var>M</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:ill:predicate:no-quorum" />
+              <ruleml:Var>M</ruleml:Var>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <lrml:Obligation>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:ill:predicate:adjourn-or-suspend-until-quorum" />
+              <ruleml:Var>P</ruleml:Var>
+              <ruleml:Var>M</ruleml:Var>
+            </ruleml:Atom>
+          </lrml:Obligation>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:PrescriptiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

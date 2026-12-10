@@ -1,0 +1,46 @@
+[
+  {
+    "id": "fraction-is-not-rounded-down",
+    "basis": "default",
+    "counts": [
+      543,
+      54
+    ],
+    "meeting": "yes",
+    "presider": "yes",
+    "xml": [
+      "art100-default-no-quorum",
+      "art100-meeting-duty"
+    ],
+    "quorum": "noQuorum",
+    "duty": "adjournOrSuspendUntilQuorum"
+  },
+  {
+    "id": "clear-fractional-threshold",
+    "basis": "default",
+    "counts": [
+      543,
+      55
+    ],
+    "meeting": "yes",
+    "presider": "yes",
+    "xml": [
+      "art100-default-quorum"
+    ],
+    "quorum": "quorum",
+    "duty": "noQuorumBasedDuty"
+  },
+  {
+    "id": "unknown-applicable-law",
+    "basis": "unknown",
+    "counts": [
+      543,
+      54
+    ],
+    "meeting": "yes",
+    "presider": "yes",
+    "xml": [],
+    "quorum": "unresolved",
+    "duty": "unresolved"
+  }
+]
