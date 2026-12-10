@@ -1,0 +1,44 @@
+# Indian Laws in Lean
+
+**Work in progress.** A small, source-linked research prototype. It is not a complete formalization of the Constitution or of Indian law, and it is not legal advice.
+
+Can we show what follows from a provision **without silently filling in missing facts**? These Lean models separate what the text says, what must be supplied as evidence, and which conclusions follow from those inputs.
+
+For example, with 543 members and 54 present, the default quorum is not met. With 55 present, one aye and no noes can carry an ordinary question. A tied vote with no recorded casting vote is a different result: **a casting vote is required**. The example is not a model of passing legislation through both Houses.
+
+## What’s here
+
+Seven checked modules cover selected parts of **11 constitutional articles and one section of a Central Act**. The first release is intentionally small.
+
+| Example | What it shows |
+| --- | --- |
+| [Parliament and ordinary voting](SOURCES.md#parliament) | Distinguishes bad inputs, attendance, a tied vote and an alternate voting rule. |
+| [Uncertain vacancy time](SOURCES.md#uncertain-time) | Keeps a factual range and two illustrative readings separate. |
+| [Convictions, liberty and education](SOURCES.md#convictions-education) | Models the stated protections and leaves external case facts explicit. |
+| [Magistrates notification](SOURCES.md#magistrates) | Checks a class, date and exception against one supplied instrument. |
+| [Inter-State GST](SOURCES.md#gst) and [net proceeds](SOURCES.md#net-proceeds) | Separates classification, collection, apportionment, certification and fund treatment. |
+| [Right to Education Act, section 4](SOURCES.md#education-act) | Models one admission rule, not the whole Act. |
+
+The [human-readable source map](SOURCES.md) connects each example to the relevant official passage and explains what the check does **not** establish. The same mapping is in [machine-readable form](sources.json). The examples are synthetic. A successful Lean run checks the proof relative to the encoded assumptions; it does not decide whether those assumptions hold in real life.
+
+**Not included:** the remaining draft article models, the Schedules, broad Central Acts coverage, a full timeline of amendments, a live legal advice service or any private source archive. A compiled draft is not necessarily a source-checked result.
+
+## Try it
+
+With [Lean 4.19.0](https://github.com/leanprover/lean4/releases/tag/v4.19.0) installed, run:
+
+```sh
+bash scripts/check.sh
+```
+
+The seven files use Lean's bundled libraries and do not require a separate package download.
+
+## Related work
+
+- [Leanvidhan](https://github.com/Kuberwastaken/leanvidhan) independently reconstructs amendments and checks historical references. We link its relevant results in the [source map](SOURCES.md#cross-checks-and-independent-work). No code or datasets are imported.
+- [TraceCite](https://github.com/prajwalsouza/TraceCite) is a separate project for linking claims to the passages that support them.
+- [Agentic Thematic Analysis](https://github.com/prajwalsouza/agentic-thematic-analysis) is a separate project for preserving provenance through qualitative analysis.
+
+Next: add more case checks after source review and cross-check dated references against independent projects. Preserve disagreements rather than forcing a single answer.
+
+No open-source reuse license has been selected for this starter. Linked sources and related projects have their own terms.

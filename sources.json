@@ -1,0 +1,259 @@
+[
+  {
+    "id": "parliament",
+    "model": "models/Parliament.lean",
+    "title": "Parliament and ordinary voting",
+    "article_labels": [
+      "79",
+      "80",
+      "100",
+      "102"
+    ],
+    "statute": null,
+    "status": "source-checked for stated scope; Lean-tested; not reviewed for every legal application",
+    "mappings": [
+      {
+        "provision": "79–80",
+        "source": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=67",
+        "physical_pdf_pages": [
+          67
+        ],
+        "lean_symbols": [
+          "constitutionOfParliament",
+          "councilConforms"
+        ],
+        "scope_and_limits": "Parliament’s components, seat caps and election conditions; not a current member roster."
+      },
+      {
+        "provision": "100",
+        "source": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=75",
+        "physical_pdf_pages": [
+          75
+        ],
+        "lean_symbols": [
+          "checkOrdinaryVote",
+          "ordinaryDecision",
+          "meetingDuty"
+        ],
+        "scope_and_limits": "Default quorum, ordinary majority and casting vote. A special rule or statute setting another quorum must be established separately."
+      },
+      {
+        "provision": "102",
+        "source": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=77",
+        "physical_pdf_pages": [
+          77
+        ],
+        "lean_symbols": [
+          "grounds102_1",
+          "disqualifiedForBeingMember"
+        ],
+        "scope_and_limits": "Checks specified disqualification grounds from supplied facts. It does not determine a real person’s status."
+      }
+    ],
+    "further_sources": []
+  },
+  {
+    "id": "uncertain-time",
+    "model": "models/Uncertainty.lean",
+    "title": "Uncertain vacancy time",
+    "article_labels": [
+      "59"
+    ],
+    "statute": null,
+    "status": "source-checked for stated scope; Lean-tested; not reviewed for every legal application",
+    "mappings": [
+      {
+        "provision": "59",
+        "source": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=59",
+        "physical_pdf_pages": [
+          59
+        ],
+        "lean_symbols": [
+          "assessThreshold",
+          "vacantAtEntryInstant",
+          "vacantOnEntryDate",
+          "vacancy"
+        ],
+        "scope_and_limits": "Entry into office matters. The exact-time and whole-date scenarios are deliberately illustrative, not two judicially established rules."
+      }
+    ],
+    "further_sources": []
+  },
+  {
+    "id": "convictions-education",
+    "model": "models/CriminalConvictionLifeEducation.lean",
+    "title": "Convictions, liberty and education",
+    "article_labels": [
+      "20",
+      "21",
+      "21A"
+    ],
+    "statute": null,
+    "status": "source-checked for stated scope; Lean-tested; not reviewed for every legal application",
+    "mappings": [
+      {
+        "provision": "20",
+        "source": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=42",
+        "physical_pdf_pages": [
+          42
+        ],
+        "lean_symbols": [
+          "assessConviction",
+          "repeatBar",
+          "manikandanBar",
+          "compelledWitnessBar"
+        ],
+        "scope_and_limits": "Makes historical law, same-offence evidence and proceeding status explicit. Text-only readings and the court-specific case are separate."
+      },
+      {
+        "provision": "21",
+        "source": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=42",
+        "physical_pdf_pages": [
+          42
+        ],
+        "lean_symbols": [
+          "deprivationBar"
+        ],
+        "scope_and_limits": "The applicable procedure and evidence of compliance are inputs."
+      },
+      {
+        "provision": "21A",
+        "source": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=42",
+        "physical_pdf_pages": [
+          42
+        ],
+        "lean_symbols": [
+          "stateDuty",
+          "assessEducation"
+        ],
+        "scope_and_limits": "Distinguishes age evidence and manner of provision; does not determine what an enrolment authority will decide."
+      }
+    ],
+    "further_sources": [
+      {
+        "title": "P. Manikandan v. CBI, 2024 INSC 1007, paragraphs 31–34",
+        "url": "https://api.sci.gov.in/supremecourt/2023/27519/27519_2023_9_1509_58088_Judgement_19-Dec-2024.pdf#page=26",
+        "role": "Separate court-specific double-jeopardy example."
+      }
+    ]
+  },
+  {
+    "id": "magistrates",
+    "model": "models/MagistrateNotification.lean",
+    "title": "Scope of a magistrates notification",
+    "article_labels": [
+      "237"
+    ],
+    "statute": null,
+    "status": "source-checked for stated scope; Lean-tested; not reviewed for every legal application",
+    "mappings": [
+      {
+        "provision": "237",
+        "source": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=141",
+        "physical_pdf_pages": [
+          141
+        ],
+        "lean_symbols": [
+          "assess"
+        ],
+        "scope_and_limits": "A single evidenced notification: class, date, exceptions and modifications. No assumption that any notification exists."
+      }
+    ],
+    "further_sources": []
+  },
+  {
+    "id": "gst",
+    "model": "models/InterstateGoodsServicesTaxApportionment.lean",
+    "title": "Inter-State GST and fund exclusions",
+    "article_labels": [
+      "269A"
+    ],
+    "statute": null,
+    "status": "source-checked for stated scope; Lean-tested; not reviewed for every legal application",
+    "mappings": [
+      {
+        "provision": "269A",
+        "source": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=185",
+        "physical_pdf_pages": [
+          185,
+          186
+        ],
+        "lean_symbols": [
+          "inForce",
+          "levyAndCollection",
+          "apportionedShare",
+          "fundExclusion"
+        ],
+        "scope_and_limits": "Separates classification, levy, apportionment and fund treatment. Import deeming alone does not determine chargeability or place of supply."
+      }
+    ],
+    "further_sources": [
+      {
+        "title": "101st Constitutional Amendment, section 9",
+        "url": "https://www.legislative.gov.in/static/uploads/2025/07/a4250c5ad613af2f4f9347ef45add1db.pdf#page=2",
+        "role": "Insertion and commencement context."
+      },
+      {
+        "title": "Union of India v. Mohit Minerals, paragraphs 81–82",
+        "url": "https://api.sci.gov.in/supremecourt/2020/23083/23083_2020_4_1501_35969_Judgement_19-May-2022.pdf#page=104",
+        "role": "Specific Article 269A recommendation context, not a general claim of binding effect."
+      }
+    ]
+  },
+  {
+    "id": "net-proceeds",
+    "model": "models/NetProceedCertificationText.lean",
+    "title": "Net proceeds and the CAG’s certificate",
+    "article_labels": [
+      "279"
+    ],
+    "statute": null,
+    "status": "source-checked for stated scope; Lean-tested; not reviewed for every legal application",
+    "mappings": [
+      {
+        "provision": "279",
+        "source": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=190",
+        "physical_pdf_pages": [
+          190
+        ],
+        "lean_symbols": [
+          "netBounds",
+          "certificateFinality",
+          "mayProvide"
+        ],
+        "scope_and_limits": "Amount after collection costs, exact certificate scope, and separately supplied authority for payment rules. Does not decide challenges to a certificate."
+      }
+    ],
+    "further_sources": [
+      {
+        "title": "Comptroller and Auditor General: constitutional provisions",
+        "url": "https://cag.gov.in/en/page-constitutional-provisions",
+        "role": "Independent publication of both Article 279 clauses."
+      }
+    ]
+  },
+  {
+    "id": "education-act",
+    "model": "models/RightToEducationSection4.lean",
+    "title": "Right to Education Act, section 4",
+    "article_labels": [],
+    "statute": "Right of Children to Free and Compulsory Education Act, 2009, section 4",
+    "status": "source-checked for stated scope; Lean-tested; not reviewed for every legal application",
+    "mappings": [
+      {
+        "provision": "Section 4",
+        "source": "https://www.indiacode.nic.in/bitstream/123456789/15938/1/the_right_of_children_to_free_and_compulsory_education_act%2C_2009.pdf#page=5",
+        "physical_pdf_pages": [
+          5
+        ],
+        "lean_symbols": [
+          "ageAppropriateAdmission",
+          "specialTrainingEntitlement",
+          "continuationEntitlement"
+        ],
+        "scope_and_limits": "Models age-appropriate school admission, special training and continuing free education in the scoped case, not the whole Act."
+      }
+    ],
+    "further_sources": []
+  }
+]
