@@ -6,6 +6,10 @@ Can we show what follows from a provision **without silently filling in missing 
 
 For example, with 543 members and 54 present, the default quorum is not met. With 55 present, one aye and no noes can carry an ordinary question. A tied vote with no recorded casting vote is a different result: **a casting vote is required**. The example is not a model of passing legislation through both Houses.
 
+## Explore the public edition
+
+The [Evidence Explorer](https://prajwalsouza.github.io/indian-laws-in-lean/) has three views: **Articles** for browsing models, **Evidence** for opening official PDF pages next to the exact Lean declarations, and **Progress** for seeing what we checked and what is missing. For offline use, download [the standalone HTML](docs/index.html) and open it in a browser. Source links still require internet access.
+
 ## What’s here
 
 Seven checked modules cover selected parts of **11 constitutional articles and one section of a Central Act**. The first release is intentionally small.
@@ -33,11 +37,12 @@ bash scripts/check.sh
 
 The seven files use Lean's bundled libraries and do not require a separate package download.
 
+After changing a public model or its source map, run `python3 scripts/build_explorer.py` to refresh the explorer. Run `python3 scripts/build_explorer.py --check` to check that the deployed HTML matches the source map and model files.
+
 ## Related work
 
 - [Leanvidhan](https://github.com/Kuberwastaken/leanvidhan) independently reconstructs amendments and checks historical references. We link its relevant results in the [source map](SOURCES.md#cross-checks-and-independent-work). No code or datasets are imported.
 - [TraceCite](https://github.com/prajwalsouza/TraceCite) is a separate project for linking claims to the passages that support them.
-- [Agentic Thematic Analysis](https://github.com/prajwalsouza/agentic-thematic-analysis) is a separate project for preserving provenance through qualitative analysis.
 
 Next: add more case checks after source review and cross-check dated references against independent projects. Preserve disagreements rather than forcing a single answer.
 

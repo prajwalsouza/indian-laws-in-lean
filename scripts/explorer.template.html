@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<title>Indian Laws in Lean · Evidence Explorer</title>
+<style>
+:root{color-scheme:light dark;--paper:#fbfaf7;--panel:#f0eee7;--text:#24241d;--muted:#5e6057;--accent:#354c98;--line:#dbd8cb;--ink:#eeece5;--focus:#3b5abd}
+@media(prefers-color-scheme:dark){:root{--paper:#181a18;--panel:#222622;--text:#f2efe5;--muted:#b7baaf;--accent:#b3bfff;--line:#41473f;--ink:#202421;--focus:#b3bfff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--text);font:1rem/1.57 Poppins,system-ui,sans-serif}
+a{color:var(--accent);text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--focus);outline-offset:4px}
+.skip{position:absolute;left:1rem;top:1rem;transform:translateY(-200%);background:var(--paper);z-index:2;padding:.4rem}
+.skip:focus{transform:none}
+.shell{max-width:1450px;margin:auto;padding:21px;display:grid;grid-template-columns:215px minmax(0,1fr);gap:clamp(22px,5.6vw,90px)}
+aside{background:var(--panel);border-radius:16px;padding:20px;align-self:start;position:sticky;top:21px}
+.brand{font-size:.77rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;display:flex;align-items:center;gap:8px;margin:0 0 1.65rem}
+.brand-mark{font:1.55rem/1 Georgia,serif;color:var(--accent)}
+nav{display:flex;flex-direction:column;gap:4px}
+nav a{display:grid;grid-template-columns:22px 1fr;align-items:center;gap:8px;padding:.4rem 0;color:var(--muted);text-decoration:none;font-size:.92rem}
+nav a:hover,nav a[aria-current="page"]{color:var(--accent)}
+nav a[aria-current="page"]{font-weight:730}
+nav svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.side-link{border-top:1px solid var(--line);margin:1.3rem 0 0;padding-top:.85rem;font-size:.78rem}
+main{min-width:0;padding:16px 0 38px;max-width:1000px}
+header{margin-bottom:26px}
+.kicker,.column-label{color:var(--muted);font-size:.71rem;font-weight:730;letter-spacing:.13em;text-transform:uppercase;margin:0 0 .45rem}
+h1,h2,h3,p{overflow-wrap:anywhere}
+h1{font:600 clamp(2.42rem,5vw,4.35rem)/1.01 Georgia,serif;letter-spacing:-.043em;margin:.2rem 0 .8rem}
+h2{font:600 clamp(1.7rem,3vw,2.52rem)/1.13 Georgia,serif;letter-spacing:-.022em;margin:0 0 .5rem}
+h3{margin:1.2rem 0 .3rem;font-size:1.03rem}
+p{margin:.4rem 0 .85rem}
+header>p:not(.kicker){max-width:64ch;color:var(--muted)}
+.search{margin:.6rem 0 1.4rem;max-width:33rem}
+.search label{display:block;font-size:.82rem;font-weight:650;margin-bottom:.3rem}
+.search input{display:block;width:100%;border:1px solid var(--line);border-radius:9px;padding:.63rem .8rem;background:var(--paper);color:var(--text);font:inherit}
+.columns{display:grid;grid-template-columns:minmax(155px, .75fr) minmax(0,1.8fr);gap:clamp(15px,3vw,40px)}
+.selection{list-style:none;padding:0;margin:0}
+.selection a{display:block;text-decoration:none;padding:.68rem .1rem;border-bottom:1px solid var(--line);color:var(--text)}
+.selection a:hover,.selection a[aria-current="true"]{color:var(--accent)}
+.selection a[aria-current="true"] strong{text-decoration:underline;text-underline-offset:.2em}
+.small,.selection small,.locator,.dim{font-size:.82rem;color:var(--muted)}
+.selection small{display:block;margin-top:.17rem}
+.detail{scroll-margin:12px;min-width:0;align-self:start;padding:clamp(13px,3vw,28px);border:1px solid var(--line);border-radius:15px}
+.detail>.kicker{color:var(--accent)}
+.context{margin:.86rem 0 1rem}
+.locator{display:flex;flex-wrap:wrap;gap:.45rem 1rem;margin:.5rem 0 1rem}
+details{border-top:1px solid var(--line);padding:.6rem 0}
+summary{cursor:pointer;overflow-wrap:anywhere}
+code,pre{font: .85rem/1.55 ui-monospace,SFMono-Regular,Consolas,monospace}
+pre{margin:.45rem 0;padding:12px;background:var(--ink);border-radius:8px;max-width:100%;overflow:auto}
+.facts{padding-left:1.2rem}
+.facts li{margin:.4rem 0}
+.back{display:inline-block;margin-bottom:.65rem;font-size:.83rem}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:0;margin:0 0 24px}
+.stats div{background:var(--panel);border-radius:12px;padding:12px 14px}
+.stats dt{font-size:.81rem;color:var(--muted)}
+.stats dd{margin:0;font:600 1.9rem/1.2 Georgia,serif}
+.review-list{list-style:none;padding:0;margin:.65rem 0 1.5rem}
+.review-list li{padding:.6rem 0;border-bottom:1px solid var(--line)}
+.review-list small{display:block;margin-top:.2rem;color:var(--muted)}
+footer{margin-top:32px;border-top:1px solid var(--line);padding-top:12px;color:var(--muted);font-size:.78rem}
+[hidden]{display:none!important}
+@media(max-width:850px){.shell{grid-template-columns:165px minmax(0,1fr);gap:19px}aside{padding:15px}.columns{grid-template-columns:minmax(126px,.8fr) minmax(0,1.75fr);gap:13px}}
+@media(max-width:650px){.shell{display:block;padding:13px}.brand{margin:0 0 .5rem}aside{position:static}nav{flex-direction:row;justify-content:space-between;gap:6px}nav a{grid-template-columns:15px 1fr;gap:4px;font-size:.82rem}nav svg{width:14px;height:14px}.side-link{display:none}.columns{grid-template-columns:1fr;gap:19px}.selection{max-height:13rem;overflow:auto;padding:0 6px}pre{white-space:pre-wrap;overflow-wrap:anywhere}main{padding-top:26px}.stats div{padding:9px}.stats dt{font-size:.73rem}}
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="shell">
+<aside>
+  <p class="brand"><span class="brand-mark" aria-hidden="true">§</span> Indian Laws in Lean</p>
+  <nav aria-label="Explorer views">
+    <a href="#/articles" data-view="articles"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M3 4h6a2 2 0 0 1 1 1.5A2 2 0 0 1 11 4h6v11h-6a2 2 0 0 0-1 1.5A2 2 0 0 0 9 15H3zM10 6v10"/></svg>Articles</a>
+    <a href="#/evidence" data-view="evidence"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M8 12l4-4M7 14l-1 1a3 3 0 0 1-4-4l4-4a3 3 0 0 1 4 0M13 6l1-1a3 3 0 0 1 4 4l-4 4a3 3 0 0 1-4 0"/></svg>Evidence</a>
+    <a href="#/progress" data-view="progress"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M4 16h12M6 12v-2m4 2V7m4 5V4"/></svg>Progress</a>
+  </nav>
+  <p class="side-link"><a href="https://github.com/prajwalsouza/indian-laws-in-lean">Repository on GitHub ↗</a></p>
+</aside>
+<main id="content" tabindex="-1">
+  <header>
+    <p class="kicker">Public working edition</p>
+    <h1 id="page-title">Indian Laws in Lean</h1>
+    <p id="page-description">Follow the link between a legal provision and the rule we wrote in Lean.</p>
+  </header>
+  <noscript><p>JavaScript is required for the explorer. <a href="https://github.com/prajwalsouza/indian-laws-in-lean/blob/main/SOURCES.md">Read the same source map on GitHub</a>.</p></noscript>
+  <section id="browse" hidden>
+    <div class="search">
+      <label id="search-label" for="filter">Find an article, section, or Lean name</label>
+      <input id="filter" type="search" autocomplete="off" placeholder="Try 100, GST, or casting vote">
+    </div>
+    <div class="columns">
+      <div>
+        <p id="list-label" class="column-label" aria-live="polite"></p>
+        <ul class="selection" id="list" aria-labelledby="list-label"></ul>
+      </div>
+      <article id="detail" class="detail" aria-label="Selected entry" tabindex="-1"></article>
+    </div>
+  </section>
+  <section id="progress" aria-labelledby="page-title" hidden></section>
+  <footer>
+    Work in progress. This is not a complete formalization or legal advice.
+    <a href="https://github.com/prajwalsouza/indian-laws-in-lean/blob/main/SOURCES.md">Source map</a> ·
+    <a href="https://github.com/prajwalsouza/TraceCite">TraceCite</a> (separate project)
+  </footer>
+</main>
+</div>
+<script id="data" type="application/json">/*__PUBLIC_SOURCE_MAP__*/</script>
+<script>
+"use strict";
+const modules = JSON.parse(document.getElementById("data").textContent);
+const repo = "https://github.com/prajwalsouza/indian-laws-in-lean";
+const rows = modules.flatMap(m => m.mappings.map(r => ({m,r})));
+const $ = id => document.getElementById(id);
+const element = (tag, text, attrs = {}) => {
+  const node = document.createElement(tag);
+  if (text !== null) node.textContent = text;
+  for (const [k,v] of Object.entries(attrs)) node.setAttribute(k,v);
+  return node;
+};
+const link = (text, href) => element("a", text, {href});
+const route = (view, m, r) =>
+  "#/" + [view,m?.id,r?.provision].filter(v=>v!==undefined).map(encodeURIComponent).join("/");
+const scopeLabel = (m,r) => m.statute ? r.provision :
+  (r.provision.includes("–") ? "Articles " : "Article ") + r.provision;
+const moduleLabel = m => m.statute ? "Central Act · "+m.mappings.map(r=>r.provision).join(", ") :
+  (m.article_labels.length>1 ? "Articles " : "Article ") + m.article_labels.join(", ");
+const headings = {
+  articles: ["Browse the models","Start with an article or section. Each model covers only the parts listed here."],
+  evidence: ["Follow the evidence","Go from the official document to the exact Lean declaration, with the limits of each mapping in view."],
+  progress: ["Review progress","What this public edition contains, what was checked, and what is not covered."]
+};
+let state = {};
+function readRoute() {
+  const pieces = location.hash.startsWith("#/") ? location.hash.slice(2).split("/") : [];
+  try {
+    const [page,id,provision] = pieces.map(decodeURIComponent);
+    const view = Object.hasOwn(headings,page) ? page : "articles";
+    const m = modules.find(x => x.id===id) || modules[0];
+    const r = m.mappings.find(x => x.provision===provision)
+      || (view==="evidence" && !id && m.id==="parliament" ? m.mappings.find(x=>x.provision==="100") : m.mappings[0]);
+    return {view,m,r};
+  } catch {
+    return {view:"articles",m:modules[0],r:modules[0].mappings[0]};
+  }
+}
+
+function evidenceDetail(m,r) {
+  const out = $("detail");
+  out.replaceChildren(
+    element("p", "Official source → Lean", {class:"kicker"}),
+    element("h2", scopeLabel(m,r)),
+    element("p", m.statute || m.title, {class:"dim"}),
+    element("p", r.scope_and_limits, {class:"context"})
+  );
+  const pages = element("div", null, {class:"locator","aria-label":"Official PDF pages"});
+  const source = new URL(r.source);
+  const publisher = ({"www.indiacode.nic.in":"India Code","www.legislative.gov.in":"Legislative Department"})[source.hostname] || source.hostname;
+  for (const n of r.physical_pdf_pages) {
+    source.hash = "page="+n;
+    pages.append(link(publisher+" · PDF p. "+n+" ↗",source.href));
+  }
+  out.append(pages, element("h3", "Mapped Lean declarations"));
+  for (const d of r.declarations) {
+    const toggle = element("details",null);
+    const summary = element("summary",null);
+    summary.append(element("code",d.name),element("span"," · line "+d.from,{class:"small"}));
+    const pre = element("pre",null,{tabindex:"0","aria-label":"Lean excerpt for "+d.name});
+    pre.append(element("code",d.code));
+    toggle.append(summary,pre,
+      link("Open these lines on GitHub ↗",repo+"/blob/main/"+m.model+"#L"+d.from+"-L"+d.to));
+    out.append(toggle);
+  }
+  if(m.further_sources.length){
+    const refs = element("details",null);
+    const list = element("ul",null,{class:"facts"});
+    for(const f of m.further_sources){
+      const li=element("li",null);
+      li.append(link(f.title+" ↗",f.url),document.createTextNode(" "+f.role));
+      list.append(li);
+    }
+    refs.append(element("summary","Additional sources for this module"),list);
+    out.append(refs);
+  }
+  out.append(link("Back to the model", route("articles",m)));
+}
+
+function articleDetail(m) {
+  const out = $("detail");
+  out.replaceChildren(
+    element("p", moduleLabel(m), {class:"kicker"}),
+    element("h2", m.title),
+    element("p", "Open a provision to see where the rule comes from and what it leaves out."),
+  );
+  const list = element("ul",null,{class:"facts"});
+  for(const r of m.mappings) {
+    const li = element("li",null);
+    li.append(link(scopeLabel(m,r),route("evidence",m,r)),document.createTextNode(" · "+r.scope_and_limits));
+    list.append(li);
+  }
+  out.append(list,link("Read the full Lean file ↗",repo+"/blob/main/"+m.model));
+}
+
+function matching(parts) {
+  const q = $("filter").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  return q.every(term=>parts.join(" ").toLowerCase().includes(term));
+}
+function rowText(m,r) {
+  return [m.title,m.statute,scopeLabel(m,r),r.scope_and_limits,...r.lean_symbols];
+}
+function renderList() {
+  const {m,r,view} = state;
+  const isEvidence = view==="evidence";
+  const dataset = isEvidence
+    ? rows.filter(x=>matching(rowText(x.m,x.r)))
+    : modules.filter(x=>matching([x.title,moduleLabel(x), ...x.mappings.flatMap(y=>rowText(x,y))])).map(x=>({m:x}));
+  $("list-label").textContent = dataset.length + " " + (isEvidence
+    ? (dataset.length===1 ? "source mapping" : "source mappings")
+    : (dataset.length===1 ? "model" : "models"));
+  const list = $("list");
+  list.replaceChildren();
+  for (const x of dataset) {
+    const li=element("li",null);
+    const a=link(null,route(view,x.m,x.r));
+    if(x.m===m && (!isEvidence || r===x.r)) a.setAttribute("aria-current","true");
+    a.append(element("strong",isEvidence ? scopeLabel(x.m,x.r) : x.m.title),
+      element("small",isEvidence ? x.m.title : moduleLabel(x.m)));
+    li.append(a); list.append(li);
+  }
+  if(!dataset.length) list.append(element("li","No matches. Try an article number or a shorter search.",{class:"dim"}));
+  const selected=list.querySelector('[aria-current="true"]');
+  if(selected && list.scrollHeight>list.clientHeight){
+    const viewport=list.getBoundingClientRect();
+    const item=selected.getBoundingClientRect();
+    if(item.bottom>viewport.bottom) list.scrollTop+=item.bottom-viewport.bottom;
+    else if(item.top<viewport.top) list.scrollTop+=item.top-viewport.top;
+  }
+}
+
+function progress() {
+  const root = $("progress");
+  if (root.childNodes.length) return;
+  const labels = new Set(modules.flatMap(m=>m.article_labels));
+  const stats = element("dl",null,{class:"stats"});
+  for(const [name,n] of [["Lean modules",modules.length],["Constitution article labels",labels.size],["Central Act sections",rows.filter(x=>x.m.statute).length]]){
+    const item = element("div",null);
+    item.append(element("dt",name),element("dd",String(n)));
+    stats.append(item);
+  }
+  root.append(stats,element("h2","What the checks mean"),
+    element("p","A source check compares the listed scope with the cited passage. A Lean check validates the encoded rules and examples under their stated assumptions. Neither settles disputed readings nor verifies real-world case facts."),
+    element("h3","Current public modules"));
+  const list=element("ul",null,{class:"review-list"});
+  for(const m of modules){
+    const li=element("li",null);
+    li.append(link(m.title,route("articles",m)), element("small",m.status));
+    list.append(li);
+  }
+  root.append(list,element("h3","Not covered here"),
+    element("p","Other articles and clauses, the Schedules, broad Central Acts coverage, and a complete amendment timeline. These counts describe the public starter only."),
+    link("Reproduce the Lean checks on GitHub ↗",repo+"#try-it"));
+}
+function render(shouldFocus=false) {
+  const focusWasInEntry = document.activeElement?.closest("#list, #detail, #progress");
+  const next=readRoute();
+  const viewChanged=next.view!==state.view;
+  if(viewChanged) $("filter").value="";
+  state=next;
+  const {view,m,r}=state;
+  const [title,desc]=headings[view];
+  $("page-title").textContent=title;
+  $("page-description").textContent=desc;
+  for(const a of document.querySelectorAll("nav a")){
+    if(a.dataset.view===view) a.setAttribute("aria-current","page");
+    else a.removeAttribute("aria-current");
+  }
+  $("browse").hidden=view==="progress";
+  $("progress").hidden=view!=="progress";
+  if(view==="progress") progress();
+  else{
+    renderList();
+    if(view==="evidence") evidenceDetail(m,r);
+    else articleDetail(m);
+  }
+  if (shouldFocus) {
+    if (focusWasInEntry && view!=="progress") {
+      const detail=$("detail");
+      detail.focus({preventScroll:true});
+      const {top}=detail.getBoundingClientRect();
+      if(top<0 || top>innerHeight*.72) detail.scrollIntoView({block:"start"});
+    }
+    else if (viewChanged) $("content").focus();
+  }
+}
+$("filter").addEventListener("input",renderList);
+window.addEventListener("hashchange",()=>{ if(location.hash!=="#content") render(true); });
+render();
+</script>
+</body>
+</html>
