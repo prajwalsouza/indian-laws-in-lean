@@ -10,7 +10,7 @@ Can we show what follows from a provision **without silently filling in missing 
 
 For example, with 543 members and 54 present, the default quorum is not met. With 55 present, one aye and no noes can carry an ordinary question. A tied vote with no recorded casting vote is a different result: **a casting vote is required**. The example is not a model of passing legislation through both Houses.
 
-The explorer has **Articles**, **Evidence**, and **Progress** views. Use it to go from a provision to the official PDF and the exact Lean code. For offline use, download [the standalone HTML](docs/index.html) and open it in a browser. Source links still require internet access. To run the formal checks yourself, see [Try it](#try-it).
+The explorer has **Constitution**, **Other laws**, **Coverage & checks**, and **Source notes** views. Browse a model rule by rule or open the whole Lean file. Follow each rule back to the official PDF. For offline use, download [the standalone HTML](docs/index.html) and open it in a browser. Source links still require internet access. To run the formal checks yourself, see [Try it](#try-it).
 
 ## What’s here
 

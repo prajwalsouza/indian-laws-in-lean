@@ -1,0 +1,220 @@
+/* Tosi interface. Uses only design tokens and theme tokens; no colour or size is written here directly
+   except where a value is structural (a 1px rule, a percentage). */
+* { box-sizing: border-box }
+html, body { height: 100%; margin: 0 }
+body {
+  background: var(--page-texture), var(--bg); color: var(--ink);
+  font: var(--fw-regular) var(--fs-md)/var(--lh-body) var(--font); -webkit-font-smoothing: antialiased;
+  transition: background-color var(--dur), color var(--dur);
+}
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer }
+a { color: inherit; text-decoration: none }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: var(--r-sm) }
+svg { width: var(--icon); height: var(--icon); fill: currentColor; display: block; flex: none }
+
+/* Text next to an icon: trim Poppins' tall built-in spacing so the letters centre on the icon. */
+.label, .t { line-height: 1; text-box: trim-both cap alphabetic }
+
+/* ---------- the floating sidebar ---------- */
+#side {
+  position: fixed; left: var(--gap); top: var(--gap); bottom: var(--gap); width: var(--side); z-index: 10;
+  display: flex; flex-direction: column; padding: var(--sp-3) var(--sp-2);
+  background: var(--panel); border: var(--panel-border); box-shadow: var(--panel-shadow); border-radius: var(--radius-panel);
+  transition: width var(--dur) var(--ease);
+}
+.top, .nav a, .foot a, .using {
+  display: flex; align-items: center; gap: var(--sp-3); height: var(--row); padding: 0 var(--sp-3);
+  white-space: nowrap; overflow: hidden;
+}
+.ic { width: var(--icon-col); height: var(--icon-col); display: grid; place-items: center; flex: none }
+.top { margin-bottom: var(--sp-2); padding-right: var(--sp-1) }
+.brand { display: flex; align-items: center; gap: var(--sp-3); font-family: var(--font-display); font-weight: var(--fw-bold); font-size: var(--fs-lg); letter-spacing: -.01em }
+.brand .ic svg { width: var(--icon-col); height: var(--icon-col) }
+.nav, .foot { display: flex; flex-direction: column; gap: 2px }
+.foot { margin-top: auto }
+
+/* hover and selection are shown by colour only: no backgrounds */
+.nav a, .foot a { color: var(--ink2); transition: color var(--dur) }
+.nav a:hover, .foot a:hover { color: var(--ink) }
+.nav a.on, .foot a.on { color: var(--ink); font-weight: var(--fw-medium) }
+.nav a.on .ic, .foot a.on .ic { color: var(--accent) }
+
+.using { height: 30px; font-size: var(--fs-xs); color: var(--ink2) }
+.using b { color: var(--ink2); font-weight: var(--fw-medium) }
+.tog { margin-left: auto; width: 26px; height: 26px; display: grid; place-items: center; color: var(--ink3); opacity: .55; flex: none; transition: opacity var(--dur), color var(--dur) }
+.tog svg { width: var(--icon-sm); height: var(--icon-sm) }
+.tog:hover { opacity: 1; color: var(--ink) }
+.dot { width: var(--dot); height: var(--dot); border-radius: 50%; background: var(--ink3); flex: none }
+.dot.ok { background: var(--ok) } .dot.bad { background: var(--bad) }
+
+body.shut #side { width: var(--side-shut) }
+body.shut #side .label { display: none }   /* only the sidebar's own labels; never the page's */
+body.shut .top { flex-direction: column; height: auto; gap: 0; padding: 0; overflow: visible }
+body.shut .brand { height: var(--row); justify-content: center }
+body.shut .tog { margin: 0 }
+body.shut .nav a, body.shut .foot a, body.shut .using { justify-content: center; padding: 0 }
+
+/* ---------- loading: skeletons that shimmer, never "Loading…" text ---------- */
+.sk {
+  display: inline-block; height: .8em; min-width: 3em; border-radius: 6px; vertical-align: middle;
+  background: linear-gradient(90deg, var(--sk-a) 0%, var(--sk-b) 40%, var(--sk-a) 80%); background-size: 300% 100%;
+  animation: shimmer 1.4s ease-in-out infinite;
+}
+.sk.dot { width: var(--dot); height: var(--dot); min-width: 0; border-radius: 50% }
+.sk.line { display: block; height: 10px }
+.sk.title { display: block; height: 14px; width: 120px }
+@keyframes shimmer { from { background-position: 100% 0 } to { background-position: -100% 0 } }
+
+/* ---------- the page ---------- */
+/* the page starts level with the sidebar's first row, so headings share its centre line */
+main { margin-left: calc(var(--side) + var(--gap) * 2); min-height: 100vh; padding: calc(var(--gap) + var(--sp-3)) var(--sp-8) 48px; transition: margin-left var(--dur) var(--ease) }
+body.shut main { margin-left: calc(var(--side-shut) + var(--gap) * 2) }
+.empty { min-height: calc(100vh - 76px); display: grid; place-items: center; color: var(--ink2); font-size: var(--fs-sm) }
+
+/* ---------- settings ---------- */
+.set { display: grid; grid-template-columns: 190px minmax(0, 780px); column-gap: var(--sp-8); row-gap: var(--sp-6) }
+.set h1 { grid-column: 1 / -1; margin: 0; height: var(--row); display: flex; align-items: center; font-family: var(--font-display); font-weight: var(--fw-bold); font-size: var(--fs-xl); letter-spacing: -.02em }
+.sub { display: flex; flex-direction: column; gap: 2px }
+.sub a { display: flex; align-items: center; gap: var(--sp-3); height: var(--row); padding: 0 var(--sp-2); color: var(--ink2); transition: color var(--dur) }
+.sub a .ic { width: var(--icon-col) }
+.sub a:hover { color: var(--ink) }
+.sub a.on { color: var(--ink); font-weight: var(--fw-medium) }
+.sub a.on .ic { color: var(--accent) }
+
+.page h2 { margin: 0; font-family: var(--font-display); font-weight: var(--fw-bold); font-size: var(--fs-lg); display: flex; align-items: center; gap: var(--sp-2); min-height: var(--row) }
+.page .lede { margin: 0 0 var(--sp-5); color: var(--ink2); max-width: 62ch }
+.bar { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--sp-4) }
+.icob { display: inline-flex; align-items: center; gap: var(--sp-2); height: var(--row); padding: 0 var(--sp-2); color: var(--ink2); font-size: var(--fs-sm); white-space: nowrap; transition: color var(--dur) }
+.icob:hover { color: var(--ink) }
+
+.eng { border-top: 1px solid var(--line) }
+.row { display: grid; grid-template-columns: 1fr auto; gap: var(--sp-2) var(--sp-4); padding: var(--sp-4) var(--sp-1); border-bottom: 1px solid var(--line) }
+.row .name { display: flex; align-items: center; gap: var(--sp-3); font-family: var(--font-display); font-weight: var(--fw-medium); font-size: 15px }
+.row .state { color: var(--ink2); font-size: var(--fs-sm); margin-left: 19px }
+.row dl { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--sp-1) 18px; margin: 2px 0 0 19px; font-size: var(--fs-sm) }
+.row dt { color: var(--ink2); font-size: var(--fs-xs) }
+.row dd { margin: 0; font-variant-numeric: tabular-nums }
+.row .err { grid-column: 1 / -1; margin-left: 19px; color: var(--bad); font-size: var(--fs-sm) }
+.row .err code { display: block; margin-top: var(--sp-1); color: var(--ink2); font: var(--fs-xs) var(--font-mono) }
+.use { align-self: center; display: inline-flex; align-items: center; gap: 6px; height: 30px; padding: 0 var(--sp-3); border-radius: var(--r-sm);
+  font-size: var(--fs-sm); color: var(--ink2); border: var(--control-border); box-shadow: var(--raised-shadow); transition: color var(--dur) }
+.use:hover:not(:disabled) { color: var(--ink) }
+.use:disabled { cursor: default; border-color: transparent; box-shadow: none; color: var(--accent-ink); font-weight: var(--fw-medium) }
+.use svg { width: var(--icon-sm); height: var(--icon-sm) }
+.warn { color: var(--bad) }
+
+.about { display: grid; grid-template-columns: 160px 1fr; gap: var(--sp-2) 18px; font-size: var(--fs-md); margin: 0 }
+.about dt { color: var(--ink2) } .about dd { margin: 0 }
+
+/* ---------- appearance: a live preview of each theme ---------- */
+.themes { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: var(--sp-5) }
+.th { display: flex; flex-direction: column; gap: var(--sp-3); text-align: left; color: var(--ink2) }
+.th .prev {
+  height: 118px; display: flex; gap: 8px; padding: 10px; background: var(--page-texture), var(--bg);
+  border-radius: 14px; border: var(--panel-border);
+  outline: 1px solid var(--line); outline-offset: -1px;
+}
+.th .prev .ps { width: 34%; background: var(--panel); border-radius: 9px; border: var(--panel-border); box-shadow: var(--raised-shadow); padding: 8px 7px; display: flex; flex-direction: column; gap: 6px }
+.th .prev .pm { flex: 1; display: flex; flex-direction: column; gap: 7px; padding: 6px 4px }
+.th .prev i { display: block; height: 6px; border-radius: 3px; background: var(--ink3); opacity: .55 }
+.th .prev i.a { background: var(--accent); opacity: 1; width: 40% }
+.th .prev i.h { background: var(--ink); opacity: .9; height: 8px; width: 60% }
+.th .meta { display: flex; align-items: center; gap: var(--sp-2) }
+.th .meta b { font-family: var(--font-display); font-weight: var(--fw-medium); color: var(--ink) }
+.th .meta svg { width: var(--icon-sm); height: var(--icon-sm); color: var(--ink2) }
+.th .meta .chk { margin-left: auto; color: var(--accent) }
+.th small { color: var(--ink2); font-size: var(--fs-xs); line-height: 1.4 }
+.th:hover .meta b { color: var(--ink) }
+.th.on .meta b { color: var(--accent-ink) }
+
+@media (max-width: 760px) {
+  .set { grid-template-columns: 1fr }
+  .sub { flex-direction: row; flex-wrap: wrap }
+  .row dl { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+}
+@media (prefers-reduced-motion: reduce) { #side, main, body { transition: none } .sk { animation: none } }
+
+/* ---------- theme character for the TraceCite themes ----------
+   Colours, fonts, borders and textures come from theme-tokens.css. These few rules add what tokens cannot:
+   heading marks and rules. They touch headings only (drop caps belong on long prose, so a project adds them to its own article text), never add words or numbers, and stay quiet in the sidebar. */
+[data-theme="magazine"] :is(.set h1, .page h2) { font-weight: 400; letter-spacing: -.015em }
+[data-theme="magazine"] .set h1 { border-top: 6px solid var(--ink); padding-top: var(--sp-3); height: auto; font-size: clamp(32px, 5vw, 52px); line-height: 1 }
+[data-theme="magazine"] .page h2 { border-top: 3px solid var(--ink); padding-top: var(--sp-2) }
+[data-theme="rubric"] :is(.set h1, .page h2) { color: var(--accent-ink); font-weight: 600 }
+[data-theme="terminal"] .set h1::before { content: "#\00a0"; color: var(--ink2) }
+[data-theme="terminal"] .page h2 .t::before { content: "##\00a0"; color: var(--ink2) }
+[data-theme="terminal"] .set h1::after { content: "▋"; margin-left: .2em; color: var(--accent); animation: term-blink 1.05s steps(1) infinite }
+[data-theme="terminal"] :is(.set h1, .page h2) { color: var(--accent-ink) }
+@keyframes term-blink { 50% { opacity: 0 } }
+[data-theme="blueprint"] :is(.set h1, .page h2) { text-transform: uppercase; letter-spacing: .08em; font-weight: 500 }
+[data-theme="blueprint"] .row, [data-theme="blueprint"] .eng { border-style: dashed }
+[data-theme="lab-notebook"] :is(.set h1, .page h2) { color: var(--accent-ink); font-size: 30px; font-weight: 700 }
+[data-theme="lab-notebook"] main { box-shadow: inset 1px 0 0 rgba(214, 72, 72, .5) }
+[data-theme="case-file"] :is(.set h1, .page h2) { text-transform: uppercase; letter-spacing: .06em; font-weight: 400 }
+[data-theme="case-file"] .page h2 { border-bottom: 1.5px solid var(--ink); padding-bottom: var(--sp-1) }
+[data-theme="whiteboard"] :is(.set h1, .page h2) { font-weight: 700 }
+[data-theme="field-guide"] :is(.set h1, .page h2), [data-theme="field-guide-night"] :is(.set h1, .page h2) { text-transform: uppercase; letter-spacing: .18em; font-weight: 400; color: var(--accent-ink) }
+@media (prefers-reduced-motion: reduce) { [data-theme="terminal"] .set h1::after { animation: none } }
+
+/* ---------- appearance: colour palettes of the chosen theme ----------
+   A circle in the palette's primary; on hover or focus its paper, panel, ink, primary and secondary glide out
+   into a small ring around it. */
+.palettes { margin: 0 0 var(--sp-8) }
+.palettes h3 { margin: 0; font-size: var(--fs-md); font-weight: var(--fw-medium); font-family: var(--font-display) }
+.pal-row { display: flex; flex-wrap: wrap; gap: var(--sp-4) var(--sp-6); margin-top: var(--sp-3) }
+.pal { display: flex; flex-direction: column; align-items: center; gap: var(--sp-2); min-width: 62px; padding: var(--sp-3) var(--sp-1) var(--sp-1); color: var(--ink2) }
+.pal small { font-size: var(--fs-xs); transition: color var(--dur) }
+.pal:hover small, .pal.on small, .pal:focus-visible small { color: var(--accent-ink) }
+.pal:focus-visible { outline: none }
+.pal-dot { position: relative; width: 34px; height: 34px; border-radius: 50%; background: var(--accent); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 12%, transparent) }
+.pal.on .pal-dot { box-shadow: 0 0 0 2px var(--surface), 0 0 0 4px var(--accent) }
+.pal:focus-visible .pal-dot { outline: 2px solid var(--accent); outline-offset: 6px }
+.pal-dot > b { position: absolute; left: 50%; top: 50%; width: 11px; height: 11px; margin: -5.5px 0 0 -5.5px; border-radius: 50%; opacity: 0; pointer-events: none;
+  transform: rotate(var(--a)) translate(0) scale(.4); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 25%, transparent); transition: transform .3s var(--ease), opacity .2s }
+.pal-dot > b:nth-of-type(1) { --a: -90deg; background: var(--bg) }
+.pal-dot > b:nth-of-type(2) { --a: -18deg; background: var(--panel) }
+.pal-dot > b:nth-of-type(3) { --a: 54deg; background: var(--ink) }
+.pal-dot > b:nth-of-type(4) { --a: 126deg; background: var(--accent) }
+.pal-dot > b:nth-of-type(5) { --a: 198deg; background: var(--link) }
+.pal:hover .pal-dot > b, .pal:focus-visible .pal-dot > b { opacity: 1; transform: rotate(var(--a)) translate(27px) rotate(calc(-1 * var(--a))) scale(1) }
+/* A Neumorphism preview sits on whatever theme is active; its outer glow would spill onto a dark page. */
+.th .prev[data-theme="neumorphism"] { box-shadow: none }
+
+/* ---------- text settings ---------- */
+.prefs { border-top: 1px solid var(--line) }
+.pref { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 2px var(--sp-4); padding: var(--sp-4) 0; border-bottom: 1px solid var(--line) }
+.pref b { font-weight: var(--fw-medium) }
+.pref small { grid-column: 1; color: var(--ink2); font-size: var(--fs-sm) }
+.pref .ctl { grid-column: 2; grid-row: 1 / span 2 }
+/* choices are words; the picked one is shown by colour and weight only */
+.seg { display: flex; flex-wrap: wrap; gap: var(--sp-1) var(--sp-4); justify-content: flex-end }
+.seg button { min-height: 32px; font-size: var(--fs-sm); color: var(--ink2) }
+.seg button:hover { color: var(--ink) }
+.seg button[aria-pressed="true"] { color: var(--accent-ink); font-weight: var(--fw-bold) }
+.font-trigger { display: inline-flex; align-items: center; gap: var(--sp-3); min-height: 38px; padding: 0 var(--sp-3); border-radius: var(--r-sm); border: var(--control-border); box-shadow: var(--raised-shadow) }
+.font-trigger svg { width: var(--icon-sm); height: var(--icon-sm); color: var(--ink2) }
+.font-sheet { width: min(960px, calc(100vw - 32px)); max-height: min(820px, calc(100dvh - 32px)); padding: var(--sp-6); border: var(--panel-border); border-radius: var(--radius-panel); background: var(--surface); color: var(--ink); overscroll-behavior: contain }
+.font-sheet::backdrop { background: color-mix(in srgb, var(--bg) 60%, transparent); backdrop-filter: blur(10px) }
+.font-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: var(--sp-4) }
+.font-head h2 { margin: 0; font-size: var(--fs-xl); font-family: var(--font-display) }
+.font-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: var(--sp-6) var(--sp-4) }
+/* the sheet is the one surface, so its cards have none */
+.font-card { display: flex; flex-direction: column; gap: var(--sp-1); text-align: left; color: var(--ink2) }
+.font-card .aa { font-size: 40px; line-height: 1.15; color: var(--ink) }
+.font-card b { font-size: var(--fs-sm); color: var(--ink) }
+.font-card small { font-size: var(--fs-xs) }
+.font-card:hover .aa, .font-card:hover b, .font-card.on .aa, .font-card.on b { color: var(--accent-ink) }
+
+/* the reader's own font and sizes, over the theme's */
+html[data-font] { --font: var(--font-user); --font-display: var(--font-user) }
+html[data-size="s"] { --fs-md: 13.5px; --fs-reading: 14px }
+html[data-size="l"] { --fs-md: 15.5px; --fs-reading: 17.5px }
+html[data-size="xl"] { --fs-md: 16.5px; --fs-reading: 19.5px }
+html[data-lh="compact"] { --lh-body: 1.35 }
+html[data-lh="airy"] { --lh-body: 1.75 }
+
+@media (max-width: 760px) {
+  .pref { grid-template-columns: 1fr }
+  .pref .ctl { grid-column: 1; grid-row: auto; justify-self: start; justify-content: flex-start; margin-top: var(--sp-2) }
+}
+@media (prefers-reduced-motion: reduce) { .pal-dot > b { transition: none } }
