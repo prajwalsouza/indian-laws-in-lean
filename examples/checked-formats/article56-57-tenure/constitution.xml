@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <act name="constitution">
+    <meta>
+      <identification source="#source-prep">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/articles-56-57"/>
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution"/>
+          <FRBRdate date="1949-11-26" name="adoption"/>
+          <FRBRauthor href="#india"/>
+          <FRBRcountry value="in"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/articles-56-57"/>
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10"/>
+          <FRBRdate date="2026-09-10" name="consolidation"/>
+          <FRBRauthor href="#india"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/articles-56-57/constitution.xml"/>
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/articles-56-57.xml"/>
+          <FRBRdate date="2026-12-11" name="encoding"/>
+          <FRBRauthor href="#source-prep"/>
+        </FRBRManifestation>
+      </identification>
+      <references source="#source-prep">
+        <original eId="official-page-58" href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=58" showAs="Legislative Department consolidation, 10 September 2026, physical PDF page 58"/>
+        <original eId="official-page-59" href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=59" showAs="Legislative Department consolidation, 10 September 2026, physical PDF page 59"/>
+        <TLCOrganization eId="india" href="/akn/ontology/organization/in/india" showAs="India"/>
+        <TLCOrganization eId="source-prep" href="/akn/ontology/organization/in/extract-encoder" showAs="Extract encoder"/>
+      </references>
+    </meta>
+    <body>
+      <article eId="art_56">
+        <num>56.</num>
+        <heading>Term of office of President.</heading>
+        <subsection eId="art_56__subsec_1">
+          <num>(1)</num>
+          <intro eId="art_56__subsec_1__intro">
+            <p>The President shall hold office for a term of five years from the date on which he enters upon his office:</p>
+          </intro>
+          <proviso eId="art_56__subsec_1__proviso">
+            <intro eId="art_56__subsec_1__proviso__intro"><p>Provided that—</p></intro>
+            <paragraph eId="art_56__subsec_1__proviso__para_a">
+              <num>(a)</num>
+              <content><p>the President may, by writing under his hand addressed to the Vice-President, resign his office;</p></content>
+            </paragraph>
+            <paragraph eId="art_56__subsec_1__proviso__para_b">
+              <num>(b)</num>
+              <content><p>the President may, for violation of the Constitution, be removed from office by impeachment in the manner provided in <ref href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=60">article 61</ref>;</p></content>
+            </paragraph>
+            <paragraph eId="art_56__subsec_1__proviso__para_c">
+              <num>(c)</num>
+              <content><p>the President shall, notwithstanding the expiration of his term, continue to hold office until his successor enters upon his office.</p></content>
+            </paragraph>
+          </proviso>
+        </subsection>
+        <subsection eId="art_56__subsec_2">
+          <num>(2)</num>
+          <content><p>Any resignation addressed to the Vice-President under clause (a) of the proviso to clause (1) shall forthwith be communicated by him to the Speaker of the House of the People.</p></content>
+        </subsection>
+      </article>
+      <article eId="art_57">
+        <num>57.</num>
+        <heading>Eligibility for re-election.</heading>
+        <content><p>A person who holds, or who has held, office as President shall, subject to the other provisions of this Constitution, be eligible for re-election to that office.</p></content>
+      </article>
+    </body>
+    <conclusions>
+      <p eId="editorial_scope" class="editorial">Editorial note. Article 56 appears on printed page 27, physical PDF page 58. Article 57 appears on printed page 28, physical PDF page 59. This extract supplies the operative text of Articles 56 and 57. Article 55 footnotes and the unrelated note on page 28 are outside scope. Amendment and judicial history for Articles 56 and 57 remain open.</p>
+    </conclusions>
+  </act>
+</akomaNtoso>

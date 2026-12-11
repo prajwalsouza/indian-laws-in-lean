@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <portion includedIn="#constitution">
+    <meta>
+      <identification source="#extract">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/constitution/!art_43A-43B"/>
+          <FRBRuri value="/akn/in/act/constitution"/>
+          <FRBRdate date="2026-09-10" name="extractScopeDate"/>
+          <FRBRauthor href="#authorUnrecorded"/>
+          <FRBRcountry value="in"/>
+          <FRBRname value="The Constitution of India"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/constitution/eng@2026-09-10/!art_43A-43B"/>
+          <FRBRuri value="/akn/in/act/constitution/eng@2026-09-10"/>
+          <FRBRdate date="2026-09-10" name="consolidation"/>
+          <FRBRauthor href="#authorUnrecorded"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/constitution/eng@2026-09-10/!art_43A-43B.xml"/>
+          <FRBRuri value="/akn/in/act/constitution/eng@2026-09-10.xml"/>
+          <FRBRdate date="2026-09-10" name="sourceConsolidation"/>
+          <FRBRauthor href="#encoder"/>
+          <FRBRformat value="application/xml"/>
+        </FRBRManifestation>
+      </identification>
+      <references source="#encoder">
+        <TLCReference eId="constitution" name="constitution" href="/akn/in/act/constitution/eng@2026-09-10" showAs="The Constitution of India, English consolidation"/>
+        <TLCReference eId="extract" name="extract" href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=53" showAs="Official consolidation, physical PDF pages 53–54, printed pages 22–23"/>
+        <TLCReference eId="authorUnrecorded" name="author" href="urn:local:article43ab:author-unrecorded" showAs="Authorship unspecified in the supplied extract"/>
+        <TLCReference eId="encoder" name="encoder" href="urn:local:article43ab:transcription" showAs="Local XML transcription"/>
+      </references>
+      <notes source="#extract">
+        <note eId="art_43A__insertion" marker="3" placement="bottom" placementBase="#art_43A">
+          <p>Ins. by s. 9, ibid. (w.e.f. <date date="1977-01-03">3-1-1977</date>).</p>
+        </note>
+        <note eId="art_43B__insertion" marker="1" placement="bottom" placementBase="#art_43B">
+          <p>Ins. by the Constitution (Ninety-seventh Amendment) Act, 2011, s. 3 (w.e.f. <date date="2012-02-15">15-2-2012</date>).</p>
+        </note>
+      </notes>
+      <notes source="#encoder">
+        <note eId="art_43A__ibid" placementBase="#art_43A">
+          <p>“Ibid.” refers to the Constitution (Forty-second Amendment) Act, 1976, named in note 1 on the same printed page.</p>
+        </note>
+      </notes>
+    </meta>
+    <portionBody>
+      <part eId="part_IV">
+        <num>Part IV</num>
+        <heading>Directive Principles of State Policy</heading>
+        <article eId="art_43A">
+          <num><noteRef href="#art_43A__insertion" marker="3"/>43A.</num>
+          <heading>Participation of workers in management of industries.</heading>
+          <content eId="art_43A__content">
+            <p eId="art_43A__operative">The State shall take steps, by suitable legislation or in any other way, to secure the participation of workers in the management of undertakings, establishments or other organisations engaged in any industry.</p>
+          </content>
+        </article>
+        <article eId="art_43B">
+          <num><noteRef href="#art_43B__insertion" marker="1"/>43B.</num>
+          <heading>Promotion of co-operative societies.</heading>
+          <content eId="art_43B__content">
+            <p eId="art_43B__operative">The State shall endeavour to promote voluntary formation, autonomous functioning, democratic control and professional management of co-operative societies.</p>
+          </content>
+        </article>
+      </part>
+    </portionBody>
+  </portion>
+</akomaNtoso>

@@ -1,0 +1,171 @@
+<?xml version='1.0' encoding='utf-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec">
+  <lrml:LegalSources>
+    <lrml:LegalSource key="art_10__2026_09_10__body" sameAs="article-10.akn.xml#art_10__2026_09_10__body" />
+    <lrml:LegalSource key="art_394__2026_09_10__body" sameAs="context-article-394.akn.xml#art_394__2026_09_10__body" />
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_10__2026_09_10__body" />
+      <lrml:toTarget keyref="#a10-continuation-continues" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_394__2026_09_10__body" />
+      <lrml:toTarget keyref="#a10-continuation-continues" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_10__2026_09_10__body" />
+      <lrml:toTarget keyref="#a10-continuation-doesNotContinue" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_394__2026_09_10__body" />
+      <lrml:toTarget keyref="#a10-continuation-doesNotContinue" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_10__2026_09_10__body" />
+      <lrml:toTarget keyref="#a10-continuation-evidenceGap" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_394__2026_09_10__body" />
+      <lrml:toTarget keyref="#a10-continuation-evidenceGap" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_10__2026_09_10__body" />
+      <lrml:toTarget keyref="#a10-continuation-authorityDecisionPending" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_394__2026_09_10__body" />
+      <lrml:toTarget keyref="#a10-continuation-authorityDecisionPending" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Statements key="a10-2026-09-10">
+    <lrml:ConstitutiveStatement key="a10-continuation-continues">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:evidence:article10:held-and-governing-effect" />
+            <ruleml:Var>scenario</ruleml:Var>
+            <ruleml:Ind>yes</ruleml:Ind>
+            <ruleml:Ind>continues</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:finding:article10:part-ii-continuation" />
+            <ruleml:Var>scenario</ruleml:Var>
+            <ruleml:Ind>continues</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a10-continuation-doesNotContinue">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Or>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:evidence:article10:held-and-governing-effect" />
+              <ruleml:Var>scenario</ruleml:Var>
+              <ruleml:Ind>no</ruleml:Ind>
+              <ruleml:Ind>continues</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:evidence:article10:held-and-governing-effect" />
+              <ruleml:Var>scenario</ruleml:Var>
+              <ruleml:Ind>no</ruleml:Ind>
+              <ruleml:Ind>doesNotContinue</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:evidence:article10:held-and-governing-effect" />
+              <ruleml:Var>scenario</ruleml:Var>
+              <ruleml:Ind>no</ruleml:Ind>
+              <ruleml:Ind>evidenceGap</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:evidence:article10:held-and-governing-effect" />
+              <ruleml:Var>scenario</ruleml:Var>
+              <ruleml:Ind>no</ruleml:Ind>
+              <ruleml:Ind>authorityDecisionPending</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:evidence:article10:held-and-governing-effect" />
+              <ruleml:Var>scenario</ruleml:Var>
+              <ruleml:Ind>yes</ruleml:Ind>
+              <ruleml:Ind>doesNotContinue</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:evidence:article10:held-and-governing-effect" />
+              <ruleml:Var>scenario</ruleml:Var>
+              <ruleml:Ind>unknown</ruleml:Ind>
+              <ruleml:Ind>doesNotContinue</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:Or>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:finding:article10:part-ii-continuation" />
+            <ruleml:Var>scenario</ruleml:Var>
+            <ruleml:Ind>doesNotContinue</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a10-continuation-evidenceGap">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Or>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:evidence:article10:held-and-governing-effect" />
+              <ruleml:Var>scenario</ruleml:Var>
+              <ruleml:Ind>yes</ruleml:Ind>
+              <ruleml:Ind>evidenceGap</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:evidence:article10:held-and-governing-effect" />
+              <ruleml:Var>scenario</ruleml:Var>
+              <ruleml:Ind>unknown</ruleml:Ind>
+              <ruleml:Ind>continues</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:evidence:article10:held-and-governing-effect" />
+              <ruleml:Var>scenario</ruleml:Var>
+              <ruleml:Ind>unknown</ruleml:Ind>
+              <ruleml:Ind>evidenceGap</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:evidence:article10:held-and-governing-effect" />
+              <ruleml:Var>scenario</ruleml:Var>
+              <ruleml:Ind>unknown</ruleml:Ind>
+              <ruleml:Ind>authorityDecisionPending</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:Or>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:finding:article10:part-ii-continuation" />
+            <ruleml:Var>scenario</ruleml:Var>
+            <ruleml:Ind>evidenceGap</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a10-continuation-authorityDecisionPending">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:evidence:article10:held-and-governing-effect" />
+            <ruleml:Var>scenario</ruleml:Var>
+            <ruleml:Ind>yes</ruleml:Ind>
+            <ruleml:Ind>authorityDecisionPending</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:finding:article10:part-ii-continuation" />
+            <ruleml:Var>scenario</ruleml:Var>
+            <ruleml:Ind>authorityDecisionPending</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

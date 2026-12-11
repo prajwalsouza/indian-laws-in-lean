@@ -1,0 +1,284 @@
+<?xml version='1.0' encoding='utf-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec">
+  <!--Conditional evidence expression projection; interpretation and limitations in source-rules.json and REPORT.md. No closed-world absence or present-citizenship conclusions.-->
+  <lrml:LegalSources>
+    <lrml:LegalSource key="art_6__2026_09_10__chapeau" sameAs="article-6.akn.xml#art_6__2026_09_10__chapeau" />
+    <lrml:LegalSource key="art_6__2026_09_10__a" sameAs="article-6.akn.xml#art_6__2026_09_10__a" />
+    <lrml:LegalSource key="art_6__2026_09_10__b_i" sameAs="article-6.akn.xml#art_6__2026_09_10__b_i" />
+    <lrml:LegalSource key="art_6__2026_09_10__b_ii" sameAs="article-6.akn.xml#art_6__2026_09_10__b_ii" />
+    <lrml:LegalSource key="art_6__2026_09_10__proviso" sameAs="article-6.akn.xml#art_6__2026_09_10__proviso" />
+    <lrml:LegalSource key="art_8__2026_09_10__body" sameAs="article-8.akn.xml#art_8__2026_09_10__body" />
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_6__2026_09_10__chapeau" />
+      <lrml:appliesSource keyref="#art_6__2026_09_10__b_ii" />
+      <lrml:appliesSource keyref="#art_6__2026_09_10__proviso" />
+      <lrml:toTarget keyref="#a6-registration" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_6__2026_09_10__proviso" />
+      <lrml:toTarget keyref="#a6-six-month-proviso" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_6__2026_09_10__b_i" />
+      <lrml:appliesSource keyref="#art_6__2026_09_10__b_ii" />
+      <lrml:toTarget keyref="#a6-migration-branch" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_6__2026_09_10__chapeau" />
+      <lrml:appliesSource keyref="#art_6__2026_09_10__a" />
+      <lrml:appliesSource keyref="#art_6__2026_09_10__b_i" />
+      <lrml:toTarget keyref="#a6-route-beforeJuly19" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_6__2026_09_10__chapeau" />
+      <lrml:appliesSource keyref="#art_6__2026_09_10__a" />
+      <lrml:appliesSource keyref="#art_6__2026_09_10__b_ii" />
+      <lrml:appliesSource keyref="#art_6__2026_09_10__proviso" />
+      <lrml:toTarget keyref="#a6-route-onOrAfterJuly19" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_6__2026_09_10__chapeau" />
+      <lrml:appliesSource keyref="#art_6__2026_09_10__a" />
+      <lrml:appliesSource keyref="#art_6__2026_09_10__b_i" />
+      <lrml:appliesSource keyref="#art_6__2026_09_10__b_ii" />
+      <lrml:toTarget keyref="#a6-route-unknown" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_8__2026_09_10__body" />
+      <lrml:toTarget keyref="#a8-route" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Statements key="citizenship-6-8-2026-09-10">
+    <lrml:ConstitutiveStatement key="a6-registration">
+      <!--Existing executable finding: IndianConstitution.CitizenshipMigration.Registration6.qualifies; Actual registration and effective-for-commencement finding are independent of application timing. Effective finding is a contract safeguard, not an extra printed registration deadline; retrospective effect unresolved.-->
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:evidence:a6-registration" />
+            <ruleml:Var>assessment</ruleml:Var>
+            <ruleml:Var>registeredAsCitizen</ruleml:Var>
+            <ruleml:Var>registrationEffectiveForCommencementAssessment</ruleml:Var>
+            <ruleml:Var>byAppointedDominionOfficer</ruleml:Var>
+            <ruleml:Var>applicationByPersonToThatOfficer</ruleml:Var>
+            <ruleml:Var>applicationBeforeCommencement</ruleml:Var>
+            <ruleml:Var>prescribedFormAndManner</ruleml:Var>
+            <ruleml:Var>precedingResidenceMonths</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:frozen-lean:finding:IndianConstitution.CitizenshipMigration.Registration6.qualifies" />
+            <ruleml:Var>assessment</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:frozen-lean:IndianConstitution.CitizenshipMigration.Finding.both" />
+              <ruleml:Var>registeredAsCitizen</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:frozen-lean:IndianConstitution.CitizenshipMigration.Finding.both" />
+                <ruleml:Var>registrationEffectiveForCommencementAssessment</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:frozen-lean:IndianConstitution.CitizenshipMigration.Finding.both" />
+                  <ruleml:Var>byAppointedDominionOfficer</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:frozen-lean:IndianConstitution.CitizenshipMigration.Finding.both" />
+                    <ruleml:Var>applicationByPersonToThatOfficer</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:frozen-lean:IndianConstitution.CitizenshipMigration.Finding.both" />
+                      <ruleml:Var>applicationBeforeCommencement</ruleml:Var>
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:frozen-lean:IndianConstitution.CitizenshipMigration.Finding.both" />
+                        <ruleml:Var>prescribedFormAndManner</ruleml:Var>
+                        <ruleml:Expr>
+                          <ruleml:Fun iri="urn:frozen-lean:IndianConstitution.CitizenshipMigration.sixMonths" />
+                          <ruleml:Var>precedingResidenceMonths</ruleml:Var>
+                        </ruleml:Expr>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a6-six-month-proviso">
+      <!--Existing executable finding: IndianConstitution.CitizenshipMigration.sixMonths; Necessary residence condition only. Externally classified qualifying calendar months immediately preceding application; not ordinary residence since migration, not sufficient for registration.-->
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:evidence:a6-six-month-proviso" />
+            <ruleml:Var>assessment</ruleml:Var>
+            <ruleml:Var>precedingResidenceMonths</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:frozen-lean:finding:IndianConstitution.CitizenshipMigration.sixMonths" />
+            <ruleml:Var>assessment</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:frozen-lean:IndianConstitution.CitizenshipMigration.sixMonths" />
+              <ruleml:Var>precedingResidenceMonths</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a6-migration-branch">
+      <!--Existing executable finding: IndianConstitution.CitizenshipMigration.migrationBranch; Valid supplied YYYYMMDD date; before 19480719 versus on/after. None stays unknown. Article7 deemed-date effect is external, not joined here to an actual Route6.-->
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:evidence:a6-migration-branch" />
+            <ruleml:Var>assessment</ruleml:Var>
+            <ruleml:Var>applicableMigrationDate</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:frozen-lean:finding:IndianConstitution.CitizenshipMigration.migrationBranch" />
+            <ruleml:Var>assessment</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:frozen-lean:IndianConstitution.CitizenshipMigration.migrationBranch" />
+              <ruleml:Var>applicableMigrationDate</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a6-route-beforeJuly19">
+      <!--Existing executable finding: IndianConstitution.CitizenshipMigration.article6; Branch guard=beforeJuly19. Result is Article6 deemed-at-commencement ground, subject to separate Articles7 and9. No Article5 domicile condition imported.-->
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:evidence:a6-route-beforeJuly19" />
+            <ruleml:Var>assessment</ruleml:Var>
+            <ruleml:Var>migratedFromSpecifiedPakistanTerritoryToIndia</ruleml:Var>
+            <ruleml:Var>qualifyingAncestralBirth1935</ruleml:Var>
+            <ruleml:Ind>beforeJuly19</ruleml:Ind>
+            <ruleml:Var>ordinaryResidenceSinceMigration</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:frozen-lean:finding:IndianConstitution.CitizenshipMigration.article6" />
+            <ruleml:Var>assessment</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:frozen-lean:IndianConstitution.CitizenshipMigration.Finding.both" />
+              <ruleml:Var>migratedFromSpecifiedPakistanTerritoryToIndia</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:frozen-lean:IndianConstitution.CitizenshipMigration.Finding.both" />
+                <ruleml:Var>qualifyingAncestralBirth1935</ruleml:Var>
+                <ruleml:Var>ordinaryResidenceSinceMigration</ruleml:Var>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a6-route-onOrAfterJuly19">
+      <!--Existing executable finding: IndianConstitution.CitizenshipMigration.article6; Branch guard=onOrAfterJuly19. Result is Article6 deemed-at-commencement ground, subject to separate Articles7 and9. No Article5 domicile condition imported.-->
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:evidence:a6-route-onOrAfterJuly19" />
+            <ruleml:Var>assessment</ruleml:Var>
+            <ruleml:Var>migratedFromSpecifiedPakistanTerritoryToIndia</ruleml:Var>
+            <ruleml:Var>qualifyingAncestralBirth1935</ruleml:Var>
+            <ruleml:Ind>onOrAfterJuly19</ruleml:Ind>
+            <ruleml:Var>registrationFinding</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:frozen-lean:finding:IndianConstitution.CitizenshipMigration.article6" />
+            <ruleml:Var>assessment</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:frozen-lean:IndianConstitution.CitizenshipMigration.Finding.both" />
+              <ruleml:Var>migratedFromSpecifiedPakistanTerritoryToIndia</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:frozen-lean:IndianConstitution.CitizenshipMigration.Finding.both" />
+                <ruleml:Var>qualifyingAncestralBirth1935</ruleml:Var>
+                <ruleml:Var>registrationFinding</ruleml:Var>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a6-route-unknown">
+      <!--Existing executable finding: IndianConstitution.CitizenshipMigration.article6; Branch guard=unknown. Result is Article6 deemed-at-commencement ground, subject to separate Articles7 and9. No Article5 domicile condition imported.-->
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:evidence:a6-route-unknown" />
+            <ruleml:Var>assessment</ruleml:Var>
+            <ruleml:Var>migratedFromSpecifiedPakistanTerritoryToIndia</ruleml:Var>
+            <ruleml:Var>qualifyingAncestralBirth1935</ruleml:Var>
+            <ruleml:Ind>unknown</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:frozen-lean:finding:IndianConstitution.CitizenshipMigration.article6" />
+            <ruleml:Var>assessment</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:frozen-lean:IndianConstitution.CitizenshipMigration.Finding.both" />
+              <ruleml:Var>migratedFromSpecifiedPakistanTerritoryToIndia</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:frozen-lean:IndianConstitution.CitizenshipMigration.Finding.both" />
+                <ruleml:Var>qualifyingAncestralBirth1935</ruleml:Var>
+                <ruleml:Ind>unknown</ruleml:Ind>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a8-route">
+      <!--Existing executable finding: IndianConstitution.CitizenshipMigration.article8; Origin: self OR either parent OR any grandparent. Overseas ordinary residence uses original 1935 India definition. Registration by representative in current residence country on own application, before OR after commencement, with form/manner prescribed by Dominion Government OR Government of India. No Article6 six-month/pre-commencement gate. No current status or registration chronology inferred.-->
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:evidence:a8-route" />
+            <ruleml:Var>assessment</ruleml:Var>
+            <ruleml:Var>qualifyingAncestralBirth1935</ruleml:Var>
+            <ruleml:Var>ordinarilyResidingOutsideIndiaAs1935Defined</ruleml:Var>
+            <ruleml:Var>registeredAsCitizen</ruleml:Var>
+            <ruleml:Var>byIndianDiplomaticOrConsularRepresentativeInResidenceCountry</ruleml:Var>
+            <ruleml:Var>applicationByPersonToThatRepresentative</ruleml:Var>
+            <ruleml:Var>prescribedFormAndManner</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:frozen-lean:finding:IndianConstitution.CitizenshipMigration.article8" />
+            <ruleml:Var>assessment</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:frozen-lean:IndianConstitution.CitizenshipMigration.Finding.both" />
+              <ruleml:Var>qualifyingAncestralBirth1935</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:frozen-lean:IndianConstitution.CitizenshipMigration.Finding.both" />
+                <ruleml:Var>ordinarilyResidingOutsideIndiaAs1935Defined</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:frozen-lean:IndianConstitution.CitizenshipMigration.Finding.both" />
+                  <ruleml:Var>registeredAsCitizen</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:frozen-lean:IndianConstitution.CitizenshipMigration.Finding.both" />
+                    <ruleml:Var>byIndianDiplomaticOrConsularRepresentativeInResidenceCountry</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:frozen-lean:IndianConstitution.CitizenshipMigration.Finding.both" />
+                      <ruleml:Var>applicationByPersonToThatRepresentative</ruleml:Var>
+                      <ruleml:Var>prescribedFormAndManner</ruleml:Var>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

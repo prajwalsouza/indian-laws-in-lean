@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <portion includedIn="#official-pdf">
+    <meta>
+      <identification source="#project">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/main" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution" />
+          <FRBRdate date="1949-11-26" name="adoption" />
+          <FRBRauthor href="#constituent-assembly" />
+          <FRBRcountry value="in" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/main" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10" />
+          <FRBRdate date="2026-09-10" name="source-consolidation" />
+          <FRBRauthor href="#legislative-department" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/portion/Article7.xml" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10" />
+          <FRBRdate date="2026-12-10" name="excerpt-encoded" />
+          <FRBRauthor href="#project" />
+          <FRBRformat value="application/xml" />
+        </FRBRManifestation>
+      </identification>
+      <references source="#project">
+        <original eId="official-pdf" href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=35" showAs="Legislative Department consolidation, 10 September 2026" />
+        <original eId="official-pdf-proviso" href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=36" showAs="Legislative Department consolidation, 10 September 2026" />
+        <TLCOrganization eId="project" href="https://github.com/prajwalsouza/indian-laws-in-lean" showAs="Indian Laws in Lean (research project)" />
+        <TLCOrganization eId="constituent-assembly" href="https://sansad.in/" showAs="Constituent Assembly of India" />
+        <TLCOrganization eId="legislative-department" href="https://www.legislative.gov.in/" showAs="Legislative Department, Government of India" />
+      </references>
+    </meta>
+    <portionBody>
+      <article eId="art_7">
+        <num>7</num>
+        <heading>Rights of citizenship of certain migrants to Pakistan</heading>
+        <paragraph eId="art_7__para_body">
+          <content>
+            <p>Notwithstanding anything in articles 5 and 6, a person who has after the first day of March, 1947, migrated from the territory of India to the territory now included in Pakistan shall not be deemed to be a citizen of India:</p>
+          </content>
+        </paragraph>
+        <paragraph eId="art_7__para_proviso">
+          <content>
+            <p>Provided that nothing in this article shall apply to a person who, after having so migrated to the territory now included in Pakistan, has returned to the territory of India under a permit for resettlement or permanent return issued by or under the authority of any law and every such person shall for the purposes of clause (b) of article 6 be deemed to have migrated to the territory of India after the nineteenth day of July, 1948.</p>
+          </content>
+        </paragraph>
+      </article>
+    </portionBody>
+  </portion>
+</akomaNtoso>

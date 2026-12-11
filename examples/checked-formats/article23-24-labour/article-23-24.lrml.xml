@@ -1,0 +1,369 @@
+<?xml version='1.0' encoding='utf-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec">
+  <!-- Conditional evidence projection from the two articles. Each finding is evaluated under supplied text. -->
+  <lrml:LegalSources>
+    <lrml:LegalSource key="src-prohibition" sameAs="article-23-24.akn.xml#art_23__2026_09_10__clause_1__prohibition" />
+    <lrml:LegalSource key="src-offence" sameAs="article-23-24.akn.xml#art_23__2026_09_10__clause_1__offence" />
+    <lrml:LegalSource key="src-public-service" sameAs="article-23-24.akn.xml#art_23__2026_09_10__clause_2__public_service" />
+    <lrml:LegalSource key="src-discrimination" sameAs="article-23-24.akn.xml#art_23__2026_09_10__clause_2__discrimination" />
+    <lrml:LegalSource key="src-age" sameAs="article-23-24.akn.xml#art_24__2026_09_10__age" />
+    <lrml:LegalSource key="src-factory-mine" sameAs="article-23-24.akn.xml#art_24__2026_09_10__factory_mine" />
+    <lrml:LegalSource key="src-other-hazard" sameAs="article-23-24.akn.xml#art_24__2026_09_10__other_hazard" />
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-prohibition" />
+      <lrml:toTarget keyref="#a23-contravention" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-offence" />
+      <lrml:toTarget keyref="#a23-offence" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-public-service" />
+      <lrml:toTarget keyref="#a23-public-service" />
+      <lrml:toTarget keyref="#a23-discrimination-breach" />
+      <lrml:toTarget keyref="#a23-saving-independent" />
+      <lrml:toTarget keyref="#a23-saving-limited" />
+      <lrml:toTarget keyref="#a23-contravention" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-discrimination" />
+      <lrml:toTarget keyref="#a23-listed-only" />
+      <lrml:toTarget keyref="#a23-listed-discrimination" />
+      <lrml:toTarget keyref="#a23-discrimination-breach" />
+      <lrml:toTarget keyref="#a23-saving-independent" />
+      <lrml:toTarget keyref="#a23-saving-limited" />
+      <lrml:toTarget keyref="#a23-contravention" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-age" />
+      <lrml:toTarget keyref="#a24-age" />
+      <lrml:toTarget keyref="#a24-prohibition" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-factory-mine" />
+      <lrml:toTarget keyref="#a24-factory-mine" />
+      <lrml:toTarget keyref="#a24-prohibition" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-other-hazard" />
+      <lrml:toTarget keyref="#a24-other-hazard" />
+      <lrml:toTarget keyref="#a24-prohibition" />
+    </lrml:Association>
+  </lrml:Associations>
+  <!-- Textual alternatives selected separately for identical service facts. No priority is assigned. -->
+  <lrml:Alternatives key="a23-saving-readings">
+    <lrml:hasAlternative keyref="#a23-saving-independent" />
+    <lrml:hasAlternative keyref="#a23-saving-limited" />
+  </lrml:Alternatives>
+  <lrml:Statements key="articles23-24-2026-09-10">
+    <lrml:ConstitutiveStatement key="a23-public-service">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles23-24:a23-public-service-inputs" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Var>imposedByState</ruleml:Var>
+            <ruleml:Var>compulsoryService</ruleml:Var>
+            <ruleml:Var>publicPurpose</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles23-24:publicServiceBasis" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:articles23-24:and" />
+              <ruleml:Var>imposedByState</ruleml:Var>
+              <ruleml:Var>compulsoryService</ruleml:Var>
+              <ruleml:Var>publicPurpose</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a23-listed-only">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles23-24:a23-listed-only-inputs" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Var>religion</ruleml:Var>
+            <ruleml:Var>race</ruleml:Var>
+            <ruleml:Var>caste</ruleml:Var>
+            <ruleml:Var>classGround</ruleml:Var>
+            <ruleml:Var>otherGround</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles23-24:listedOnly" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:articles23-24:and" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:articles23-24:or" />
+                <ruleml:Var>religion</ruleml:Var>
+                <ruleml:Var>race</ruleml:Var>
+                <ruleml:Var>caste</ruleml:Var>
+                <ruleml:Var>classGround</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:articles23-24:not" />
+                <ruleml:Var>otherGround</ruleml:Var>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a23-listed-discrimination">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles23-24:a23-listed-discrimination-inputs" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Var>discrimination</ruleml:Var>
+            <ruleml:Var>listedOnly</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles23-24:listedDiscrimination" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:articles23-24:and" />
+              <ruleml:Var>discrimination</ruleml:Var>
+              <ruleml:Var>listedOnly</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a23-discrimination-breach">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles23-24:a23-discrimination-breach-inputs" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Var>publicServiceBasis</ruleml:Var>
+            <ruleml:Var>listedDiscrimination</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles23-24:clause2DiscriminationBreach" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:articles23-24:and" />
+              <ruleml:Var>publicServiceBasis</ruleml:Var>
+              <ruleml:Var>listedDiscrimination</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a23-saving-independent">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles23-24:a23-saving-independent-inputs" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Var>publicServiceBasis</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles23-24:savingForLabour" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Var>publicServiceBasis</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a23-saving-limited">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles23-24:a23-saving-limited-inputs" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Var>publicServiceBasis</ruleml:Var>
+            <ruleml:Var>listedDiscrimination</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles23-24:savingForLabour" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:articles23-24:and" />
+              <ruleml:Var>publicServiceBasis</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:articles23-24:not" />
+                <ruleml:Var>listedDiscrimination</ruleml:Var>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a23-contravention">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles23-24:a23-contravention-inputs" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Var>humanTrafficking</ruleml:Var>
+            <ruleml:Var>begar</ruleml:Var>
+            <ruleml:Var>similarForcedLabour</ruleml:Var>
+            <ruleml:Var>savingForLabour</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles23-24:clause1Contravention" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:articles23-24:or" />
+              <ruleml:Var>humanTrafficking</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:articles23-24:and" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:articles23-24:or" />
+                  <ruleml:Var>begar</ruleml:Var>
+                  <ruleml:Var>similarForcedLabour</ruleml:Var>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:articles23-24:not" />
+                  <ruleml:Var>savingForLabour</ruleml:Var>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a23-offence">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles23-24:a23-offence-inputs" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Var>clause1Contravention</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles23-24:offencePunishableAccordingToLaw" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Var>clause1Contravention</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a24-age">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles23-24:a24-age-inputs" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Var>ageLower</ruleml:Var>
+            <ruleml:Var>ageUpper</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles23-24:belowAgeThreshold" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:articles23-24:age-below" />
+              <ruleml:Var>ageLower</ruleml:Var>
+              <ruleml:Var>ageUpper</ruleml:Var>
+              <ruleml:Data>14</ruleml:Data>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a24-factory-mine">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles23-24:a24-factory-mine-inputs" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Var>employedToWork</ruleml:Var>
+            <ruleml:Var>factory</ruleml:Var>
+            <ruleml:Var>mine</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles23-24:factoryOrMineWork" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:articles23-24:and" />
+              <ruleml:Var>employedToWork</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:articles23-24:or" />
+                <ruleml:Var>factory</ruleml:Var>
+                <ruleml:Var>mine</ruleml:Var>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a24-other-hazard">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles23-24:a24-other-hazard-inputs" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Var>engagedInEmployment</ruleml:Var>
+            <ruleml:Var>otherHazardousEmployment</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles23-24:otherHazardWork" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:articles23-24:and" />
+              <ruleml:Var>engagedInEmployment</ruleml:Var>
+              <ruleml:Var>otherHazardousEmployment</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a24-prohibition">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles23-24:a24-prohibition-inputs" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Var>belowAgeThreshold</ruleml:Var>
+            <ruleml:Var>factoryOrMineWork</ruleml:Var>
+            <ruleml:Var>otherHazardWork</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles23-24:prohibited" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:articles23-24:and" />
+              <ruleml:Var>belowAgeThreshold</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:articles23-24:or" />
+                <ruleml:Var>factoryOrMineWork</ruleml:Var>
+                <ruleml:Var>otherHazardWork</ruleml:Var>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

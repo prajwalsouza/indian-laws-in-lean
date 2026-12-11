@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <portion includedIn="#official-pdf">
+    <meta>
+      <identification source="#project">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/main" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution" />
+          <FRBRdate date="1949-11-26" name="adoption" />
+          <FRBRauthor href="#constituent-assembly" />
+          <FRBRcountry value="in" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/main" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10" />
+          <FRBRdate date="2026-09-10" name="source-consolidation" />
+          <FRBRauthor href="#legislative-department" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/portion/Article59.xml" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10" />
+          <FRBRdate date="2026-12-10" name="excerpt-encoded" />
+          <FRBRauthor href="#project" />
+          <FRBRformat value="application/xml" />
+        </FRBRManifestation>
+      </identification>
+      <references source="#project">
+        <original eId="official-pdf" href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=59" showAs="Legislative Department consolidation, 10 September 2026" />
+        <TLCOrganization eId="project" href="https://github.com/prajwalsouza/indian-laws-in-lean" showAs="Indian Laws in Lean (research project)" />
+        <TLCOrganization eId="constituent-assembly" href="https://sansad.in/" showAs="Constituent Assembly of India" />
+        <TLCOrganization eId="legislative-department" href="https://www.legislative.gov.in/" showAs="Legislative Department, Government of India" />
+      </references>
+    </meta>
+    <portionBody>
+      <article eId="art_59">
+        <num>59</num>
+        <heading>Conditions of President's office</heading>
+        <subsection eId="art_59__subsec_1">
+          <num>(1)</num>
+          <content>
+            <p>The President shall not be a member of either House of Parliament or of a House of the Legislature of any State, and if a member of either House of Parliament or of a House of the Legislature of any State be elected President, he shall be deemed to have vacated his seat in that House on the date on which he enters upon his office as President.</p>
+          </content>
+        </subsection>
+      </article>
+    </portionBody>
+  </portion>
+</akomaNtoso>

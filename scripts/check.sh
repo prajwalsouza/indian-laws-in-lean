@@ -12,3 +12,8 @@ for file in models/*.lean; do
   "$lean_bin" "$file"
 done
 printf 'All seven checked models compiled.\n'
+python3 -B scripts/check_format_catalog.py
+for file in examples/checked-formats/*/*.lean; do
+  printf 'Checking released format model %s\n' "$file"
+  "$lean_bin" --error=warning "$file"
+done

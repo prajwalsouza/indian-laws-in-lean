@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec">
+  <lrml:LegalSources>
+    <lrml:LegalSource key="art_19__2026_09_10__clause_1__former_f" sameAs="article-19-former-f.akn.xml#art_19__2026_09_10__clause_1__former_f" />
+    <lrml:LegalSource key="art_19__2026_09_10__clause_1__former_f__note_2" sameAs="article-19-former-f.akn.xml#art_19__2026_09_10__clause_1__former_f__note_2" />
+    <lrml:LegalSource key="art_19__2026_09_10__clause_1__former_f__ref_note_1" sameAs="article-19-former-f.akn.xml#art_19__2026_09_10__clause_1__former_f__ref_note_1" />
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_19__2026_09_10__clause_1__former_f" />
+      <lrml:toTarget keyref="#omission-date" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_19__2026_09_10__clause_1__former_f__note_2" />
+      <lrml:toTarget keyref="#omission-date" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_19__2026_09_10__clause_1__former_f__ref_note_1" />
+      <lrml:toTarget keyref="#omission-date" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_19__2026_09_10__clause_1__former_f" />
+      <lrml:toTarget keyref="#right-under19" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_19__2026_09_10__clause_1__former_f__note_2" />
+      <lrml:toTarget keyref="#right-under19" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_19__2026_09_10__clause_1__former_f__ref_note_1" />
+      <lrml:toTarget keyref="#right-under19" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Statements key="art19-former-f-2026-09-10">
+    <lrml:ConstitutiveStatement key="omission-date">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article19:former-f:omission-date-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>date</ruleml:Var>
+            <ruleml:Var>inForce</ruleml:Var>
+            <ruleml:Var>citizen</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article19:former-f:omission-date-finding" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article19:former-f:from-1979-06-20-inclusive" />
+              <ruleml:Var>date</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="right-under19">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article19:former-f:right-under19-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>date</ruleml:Var>
+            <ruleml:Var>inForce</ruleml:Var>
+            <ruleml:Var>citizen</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article19:former-f:right-under19-finding" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article19:former-f:and" />
+              <ruleml:Var>inForce</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article19:former-f:and" />
+                <ruleml:Var>citizen</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article19:former-f:needs-edition-through-2026-09-10" />
+                  <ruleml:Var>date</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:article19:former-f:no-if-omitted-else-source-gap" />
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:article19:former-f:from-1979-06-20-inclusive" />
+                      <ruleml:Var>date</ruleml:Var>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

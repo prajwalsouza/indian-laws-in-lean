@@ -161,10 +161,10 @@ function overview() {
       el("span", {}, "Try ", SEARCH_EXAMPLES.map((example, i) => [
         i ? " · " : "", el("button", { type: "button", onclick: () => openSearch(example) }, example)]))),
     el("div", { class: "figures" },
-      figure(D.totals.covered, "Constitution articles covered in part", "#/constitution"),
+      figure(D.totals.publicLabels, "Constitution articles covered in part", "#/constitution/map"),
       figure(D.totals.actSections, "section of the Right to Education Act", "#/laws"),
       figure(D.modules.length, "Lean files whose checks passed", "#/progress")),
-    el("a", { class: "strip", href: "#/constitution/map", "aria-label": `Article map: ${D.totals.covered} article labels in the public edition` },
+    el("a", { class: "strip", href: "#/constitution/map", "aria-label": `Article map: ${D.totals.publicLabels} article labels in the public edition` },
       D.parts.flatMap((p) => p.articles).map((a) => el("i", { class: covered.has(a) ? "has" : "" }))),
     finding ? el("section", {},
       el("h2", {}, finding.title),
@@ -174,7 +174,64 @@ function overview() {
   ];
 }
 
+function checkedFormatCatalogue(selected) {
+  const entries = D.checkedFormats || [];
+  const item = entries.find((x) => x.id === selected);
+  const base = REPO + "/blob/main/examples/checked-formats/";
+  const list = (files, pkg, labels) => files.map((name, j) =>
+    el("li", {}, linkIcon("link", labels[j] || name, base + pkg + "/" + name, true)));
+  if (item) {
+    const explain = [
+      ["Akoma Ntoso · Read the words", "This file marks the parts we used and links to the official text.", item.akn, item.akn.map((_, i) => item.akn.length > 1 ? "Read source file " + (i + 1) : "Read the source file")],
+      ["LegalRuleML · See the rule", "This file describes the facts the rule uses and links its rules to those words.", [item.lrml], ["Open the rules file"]],
+      ["Lean · See what we checked", "This is code for the modeled parts. The check tests whether it gives the same answer for the facts we supplied.", [item.lean], ["Open the checked Lean model"]],
+    ];
+    return [
+      el("p", { class: "prose" }, el("a", { href: "#/formats" }, "← All checked examples")),
+      head(item.title, item.summary),
+      el("p", { class: "status" }, item.comparisons.toLocaleString("en") + " " + (item.metric || "comparisons passed") +
+        (item.controls ? " · " + item.controls + " deliberately wrong versions caught" : "")),
+      el("section", { class: "format-steps", "aria-label": "Compare the three formats" },
+        explain.map(([title, summary, files, labels], i) => el("div", { class: "format-step" },
+          el("h2", {}, (i + 1) + ". " + title), el("p", { class: "prose" }, summary),
+          el("ul", { class: "list" }, list(files, item.id, labels))))),
+      el("h2", {}, "Read the official pages"),
+      el("p", { class: "prose" }, item.pages.map((p) => linkIcon("link", "PDF page " + p, D.constitutionPdf + "#page=" + p, true))),
+      el("h2", {}, "What we did not check"),
+      el("p", { class: "note" }, item.limits),
+    ];
+  }
+  const tally = new Set(entries.flatMap((x) => x.articles)).size;
+  const results = el("ul", { class: "list", id: "checked-format-results" });
+  const resultCount = el("p", { class: "status", "aria-live": "polite" });
+  const input = el("input", { id: "checked-format-search", type: "search", placeholder: "Try 56 or President", autocomplete: "off", "aria-controls": "checked-format-results" });
+  function filter() {
+    const query = input.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+    const matches = entries.filter((x) => {
+      const field = (x.title + " " + x.summary + " " + x.articles.join(" ")).toLowerCase();
+      return query.every((q) => field.includes(q));
+    });
+    resultCount.textContent = matches.length === 0 ? "No matching examples." :
+      matches.length + (matches.length === 1 ? " matching example" : " matching examples");
+    results.replaceChildren(...matches.map((x) => el("li", {},
+      el("div", { class: "format-step" },
+        el("h3", {}, el("a", { href: "#/formats/" + x.id }, x.title)),
+        el("p", { class: "prose" }, x.summary),
+        el("p", { class: "status" }, x.comparisons.toLocaleString("en") + " " + (x.metric || "comparisons passed"))))));
+  }
+  input.addEventListener("input", filter);
+  filter();
+  return [
+    head("Constitution in three formats", "Read the official words, see how we wrote down the rule, and look at the check. We model only the listed parts, not whole articles by default."),
+    el("p", { class: "prose" }, el("a", { href: "#/formats/54" }, "Try the interactive Article 100 example: is 54 enough to hold a vote?")),
+    el("p", { class: "status" }, tally + " article labels in the checked library below."),
+    el("label", { for: "checked-format-search" }, "Find a checked example"), input, resultCount, results,
+    el("p", { class: "note" }, "These checks use examples we made up. They don't decide real cases or settle disagreements about what the law means."),
+  ];
+}
+
 function threeFormats(selected) {
+  if (!["54", "55", "unknown"].includes(selected)) return checkedFormatCatalogue(selected);
   const d = D.threeFormats;
   const keys = ["54", "55", "unknown"];
   const i = keys.includes(selected) ? keys.indexOf(selected) : 0;
@@ -191,6 +248,7 @@ function threeFormats(selected) {
     unresolved: ["We can't tell yet.", "We haven't established that the one-tenth rule applies. The check leaves both the attendance answer and the next step open."],
   }[f.quorum];
   return [
+    el("p", { class: "prose" }, el("a", { href: "#/formats" }, "← All checked examples")),
     head("One rule, three formats", "A quorum is the smallest number of people needed for a meeting. Try three examples from Article 100(3)–(4) to see how we go from the words on the page to a result you can check."),
     el("nav", { class: "tabs format-cases", "aria-label": "Choose a prepared example" },
       keys.map((k, j) => el("a", { href: "#/formats/" + k, class: i === j ? "on" : "", "aria-current": i === j ? "page" : null }, d.labels[j]))),
@@ -214,7 +272,8 @@ function constitution(view) {
   const tabs = el("div", { class: "tabs" },
     el("a", { href: "#/constitution", class: map ? "" : "on", "aria-current": map ? null : "page" }, "Models"),
     el("a", { href: "#/constitution/map", class: map ? "on" : "", "aria-current": map ? "page" : null }, "Article map"));
-  const top = [head("Constitution", `We cover parts of ${D.totals.covered} articles here. Pick an article to see what the model checks and read the official page. The map is not the whole Constitution.`), tabs];
+  const top = [head("Constitution", `The public explorer covers parts of ${D.totals.publicLabels} articles. Pick an article to see what we checked and read the official page. This is not the whole Constitution.`), tabs,
+    el("p", { class: "prose" }, el("a", { href: "#/formats" }, "Browse the checked articles in all three formats."))];
   if (!map) {
     const used = D.parts.filter((p) => CONSTITUTION.some((m) => m.group === p.id));
     return [...top, used.map((p) => el("section", { id: `part-${p.id}` },
@@ -223,12 +282,15 @@ function constitution(view) {
       TOOLS.length ? el("section", { id: "part-tools" }, el("h2", {}, "How the checking works"), el("ul", { class: "list" }, TOOLS.map(moduleRow))) : null];
   }
   const covered = new Map(CONSTITUTION.flatMap((m) => m.articles.map((a) => [a, m])));
+  const formatPages = new Map((D.checkedFormats || []).flatMap((f) => f.articles.map((a) => [a, f])));
   return [...top,
     el("p", { class: "legend" }, el("span", { class: "has" }, "Has a model"), el("span", {}, "Not yet"), el("span", { class: "gone" }, "Omitted from the text")),
     D.parts.map((p) => el("section", { class: "mappart", id: `part-${p.id}` },
       el("h2", {}, el("span", { class: "eyebrow" }, `Part ${p.id}`), p.name),
       el("div", { class: "map" }, p.articles.map((a) => {
         const m = covered.get(a);
+        const f = formatPages.get(a);
+        if (f) return el("a", { href: `#/formats/${f.id}`, class: "has", title: `Article ${a}: ${f.title}`, "aria-label": `Article ${a}: three checked formats` }, a);
         return m ? el("a", { href: `#/m/${m.id}`, class: "has", title: `Article ${a}: ${m.title}`, "aria-label": `Article ${a}: ${m.title}` }, a)
           : el("span", { class: OMITTED.has(a) ? "gone" : "", title: OMITTED.has(a) ? `Article ${a}: omitted` : `Article ${a}: no model yet` }, a);
       }))))];
@@ -312,7 +374,7 @@ function declaration(m, d, focus) {
 function findings() {
   return [
     head("Coverage & checks", "What this public edition checks and what it leaves open."),
-    el("p", {class:"status"}, `${D.modules.length} Lean modules · ${D.totals.covered} article labels · ${D.totals.actSections} Central Act section`),
+    el("p", {class:"status"}, `${D.totals.publicLabels} Constitution article labels · ${D.checkedFormats.length} three-format entries · ${D.totals.actSections} Central Act section`),
     el("p", {class:"prose"}, "A source check compares the part we modeled with the official text. A Lean check verifies that the code follows the rules and assumptions we gave it. This page lets you inspect our work. It does not run Lean or tell you what would happen in a real legal case."),
     el("ul", {class:"list"}, D.modules.map(moduleRow)),
     el("p", {class:"note"}, "Not covered here: the remaining articles and clauses, the Schedules, most Acts and a complete timeline of amendments."),
@@ -388,7 +450,7 @@ const NAV = [
   { route: "/", label: "Overview", icon: "house" },
   { route: "/constitution", label: "Constitution", icon: "book" },
   { route: "/laws", label: "Other laws", icon: "scale-balanced" },
-  { route: "/formats", label: "Three-format demo", icon: "link" },
+  { route: "/formats", label: "Three formats", icon: "link" },
   { route: "/progress", label: "Coverage & checks", icon: "list-check" },
   { route: "/reviews", label: "Source notes", icon: "link" },
 ];
@@ -446,6 +508,12 @@ const terms = (text) => normal(text).split(" ").filter((word) => word && !STOP_W
   .map((word) => WORDS[word] || word);
 const compact = (text) => text.trim().toLowerCase();
 const INDEX = [
+  ...(D.checkedFormats || []).map((x) => ({
+    type: "three checked formats", title: x.title, description: x.summary,
+    sub: "Words, rules and Lean checks", href: `#/formats/${x.id}`,
+    fields: [x.title, x.summary, x.limits], refs: x.articles.map((a) => `article:${a}`),
+    kind: "rule", priority: 12,
+  })),
   ...D.modules.flatMap((m) => m.outline.filter((g) => g.article).map((g) => ({
     type: "rule from the source", title: g.heading, description: g.guide.title,
     sub: m.area === "law" ? "Right to Education Act" : m.title,
@@ -618,7 +686,7 @@ function render(moved = true) {
     const marked = m.outline.map((g, i) => [g, i]).filter(([g]) => g.article);
     if (third !== "file") contents = ["In this file", marked.map(([g, i]) => [g.guide.title, `g-${i}`, g.article])];
   } else if (first === "formats") {
-    section = "/formats"; title = "One rule, three formats";
+    section = "/formats"; title = "Constitution in three formats";
     body = threeFormats(second);
   } else if (first === "findings" || first === "progress") {
     section = "/progress"; title = "Coverage & checks";

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <portion includedIn="#official-pdf">
+    <meta>
+      <identification source="#encoder">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/portion/part-iv/articles-41-43"/>
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution"/>
+          <FRBRdate date="1949-11-26" name="adoption"/>
+          <FRBRauthor href="#constituent-assembly"/>
+          <FRBRcountry value="in"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/portion/part-iv/articles-41-43"/>
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10"/>
+          <FRBRdate date="2026-09-10" name="source-consolidation"/>
+          <FRBRauthor href="#legislative-department"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/portion/part-iv/articles-41-43/constitution.xml"/>
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/portion/part-iv/articles-41-43/constitution.xml"/>
+          <FRBRdate date="2026-12-11" name="excerpt-encoded"/>
+          <FRBRauthor href="#encoder"/>
+          <FRBRformat value="application/xml"/>
+        </FRBRManifestation>
+      </identification>
+      <references source="#encoder">
+        <original eId="official-pdf" href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=53" showAs="Official consolidation of 10 September 2026, physical PDF page 53, printed page 22"/>
+        <TLCOrganization eId="encoder" href="urn:indian-law:xml:part-iv:articles-41-43" showAs="Articles 41–43 XML transcription"/>
+        <TLCOrganization eId="constituent-assembly" href="https://sansad.in/" showAs="Constituent Assembly of India"/>
+        <TLCOrganization eId="legislative-department" href="https://www.legislative.gov.in/" showAs="Legislative Department, Government of India"/>
+      </references>
+      <notes source="#encoder">
+        <note eId="editorial_history"><p>Editorial note. The supplied extract gives no commencement or amendment note for Articles 41–43. The text applicable on other dates and any determination affecting applicability remain open. The adjoining provisions and their printed footnotes are outside this portion.</p></note>
+      </notes>
+    </meta>
+    <portionBody>
+      <part eId="part_IV">
+        <num>Part IV</num>
+        <heading>Directive Principles of State Policy</heading>
+        <article eId="art_41">
+          <num>41.</num>
+          <heading>Right to work, to education and to public assistance in certain cases.—</heading>
+          <content>
+            <p>The State shall, within the limits of its <span eId="art_41__capacity">economic capacity</span> and <span eId="art_41__development">development</span>, <span eId="art_41__provision">make effective provision</span> for securing <span eId="art_41__rights">the right to work, to education and to public assistance</span> <span eId="art_41__cases">in cases of unemployment, old age, sickness and disablement, and in other cases of undeserved want</span>.</p>
+          </content>
+        </article>
+        <article eId="art_42">
+          <num>42.</num>
+          <heading>Provision for just and humane conditions of work and maternity relief.—</heading>
+          <content>
+            <p>The State shall make provision for <span eId="art_42__conditions">securing just and humane conditions of work</span> and for <span eId="art_42__relief">maternity relief</span>.</p>
+          </content>
+        </article>
+        <article eId="art_43">
+          <num>43.</num>
+          <heading>Living wage, etc., for workers.—</heading>
+          <content>
+            <p>The State shall <span eId="art_43__workers">endeavour to secure, by suitable legislation or economic organisation or in any other way, to all workers, agricultural, industrial or otherwise, work, a living wage, conditions of work ensuring a decent standard of life and full enjoyment of leisure and social and cultural opportunities</span> and, in particular, the State shall <span eId="art_43__cottage">endeavour to promote cottage industries on an individual or co-operative basis in rural areas</span>.</p>
+          </content>
+        </article>
+      </part>
+    </portionBody>
+  </portion>
+</akomaNtoso>

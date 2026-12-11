@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <portion includedIn="#official-pdf">
+    <meta>
+      <identification source="#project">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/main" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution" />
+          <FRBRdate date="1949-11-26" name="adoption" />
+          <FRBRauthor href="#constituent-assembly" />
+          <FRBRcountry value="in" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/main" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10" />
+          <FRBRdate date="2026-09-10" name="source-consolidation" />
+          <FRBRauthor href="#legislative-department" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/portion/Article19FormerF.xml" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10" />
+          <FRBRdate date="2026-12-11" name="excerpt-encoded" />
+          <FRBRauthor href="#project" />
+          <FRBRformat value="application/xml" />
+        </FRBRManifestation>
+      </identification>
+      <references source="#project">
+        <original eId="official-pdf" href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=41" showAs="Legislative Department consolidation, 10 September 2026; supplied PDF p41" />
+        <TLCOrganization eId="project" href="urn:indian-laws:isolated-xml-catchup:2026-12-10" showAs="Isolated XML catch-up projection" />
+        <TLCOrganization eId="constituent-assembly" href="https://sansad.in/" showAs="Constituent Assembly of India" />
+        <TLCOrganization eId="legislative-department" href="https://www.legislative.gov.in/" showAs="Legislative Department, Government of India" />
+      </references>
+    </meta>
+    <portionBody>
+      <article eId="art_19__2026_09_10">
+        <num>19.</num>
+        <heading>Protection of certain rights regarding freedom of speech, etc.—</heading>
+        <paragraph eId="art_19__2026_09_10__clause_1">
+          <num>(1)</num>
+          <subparagraph eId="art_19__2026_09_10__clause_1__former_f">
+            <num>(f)</num>
+            <content>
+              <p>[* * * * *]<authorialNote eId="art_19__2026_09_10__clause_1__former_f__note_2" marker="2" placement="bottom">
+                  <p>Sub-clause (f) omitted by s.2, ibid. (w.e.f. 20-6-1979).</p>
+                </authorialNote>
+                <authorialNote eId="art_19__2026_09_10__clause_1__former_f__ref_note_1" marker="1" placement="bottom">
+                  <p>Ins. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 2 (w.e.f. 20-6-1979).</p>
+                </authorialNote>
+                <authorialNote eId="art_19__2026_09_10__clause_1__former_f__context_note_5" marker="5" placement="bottom">
+                  <p>Subs. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 2, for “sub-clauses (d), (e) and (f)” (w.e.f. 20-6-1979).</p>
+                </authorialNote>
+              </p>
+            </content>
+          </subparagraph>
+        </paragraph>
+      </article>
+    </portionBody>
+  </portion>
+</akomaNtoso>

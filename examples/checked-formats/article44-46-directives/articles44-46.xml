@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <portion includedIn="#official-extract">
+    <meta>
+      <identification source="#encoder">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/!art44-46"/>
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution"/>
+          <FRBRdate date="1949-11-26" name="adoption"/>
+          <FRBRauthor href="#constituent-assembly"/>
+          <FRBRcountry value="in"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/!art44-46"/>
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10"/>
+          <FRBRdate date="2026-09-10" name="source-consolidation"/>
+          <FRBRauthor href="#legislative-department"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/!art44-46.xml"/>
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10"/>
+          <FRBRdate date="2026-12-11" name="excerpt-encoded"/>
+          <FRBRauthor href="#encoder"/>
+          <FRBRformat value="application/xml"/>
+        </FRBRManifestation>
+      </identification>
+      <references source="#encoder">
+        <original eId="official-extract" href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=54" showAs="Constitution of India, Part IV, 10 September 2026 consolidation, supplied extract, physical page 54 (printed page 23)"/>
+        <TLCOrganization eId="constituent-assembly" href="urn:in:constituent-assembly" showAs="Constituent Assembly of India"/>
+        <TLCOrganization eId="legislative-department" href="urn:in:legislative-department" showAs="Legislative Department, Government of India"/>
+        <TLCOrganization eId="encoder" href="urn:in:constitution:isolated-xml:articles44-46" showAs="Isolated XML encoding"/>
+      </references>
+      <notes source="#official-extract">
+        <note eId="art_45__note_2" marker="2">
+          <p>Subs. by the Constitution (Eighty-sixth Amendment) Act, 2002, s. 3, for art. 45 (w.e.f. 1-4-2010).</p>
+        </note>
+      </notes>
+    </meta>
+    <portionBody>
+      <part eId="part_IV">
+        <num>Part IV.</num>
+        <heading>Directive Principles of State Policy</heading>
+        <article eId="art_44">
+          <num>44.</num>
+          <heading>Uniform civil code for the citizens.—</heading>
+          <content>
+            <p eId="art_44__text"><span eId="art_44__endeavour">The State shall endeavour</span> to <span eId="art_44__objective">secure for the citizens a uniform civil code throughout the territory of India</span>.</p>
+          </content>
+        </article>
+        <article eId="art_45">
+          <num>45.<noteRef href="#art_45__note_2" marker="2"/></num>
+          <heading>Provision for early childhood care and education to children below the age of six years.—</heading>
+          <content>
+            <p eId="art_45__text"><span eId="art_45__endeavour">The State shall endeavour</span> to <span eId="art_45__objective">provide early childhood care and education for all children <span eId="art_45__age">until they complete the age of six years</span></span>.</p>
+          </content>
+        </article>
+        <article eId="art_46">
+          <num>46.</num>
+          <heading>Promotion of educational and economic interests of Scheduled Castes, Scheduled Tribes and other weaker sections.—</heading>
+          <content>
+            <p eId="art_46__text">The State shall <span eId="art_46__promotion">promote with special care the educational and economic interests</span> of <span eId="art_46__weaker">the weaker sections of the people</span>, and, <span eId="art_46__named">in particular, of the Scheduled Castes and the Scheduled Tribes</span>, and <span eId="art_46__protection">shall protect them from social injustice and all forms of exploitation</span>.</p>
+          </content>
+        </article>
+      </part>
+    </portionBody>
+  </portion>
+</akomaNtoso>

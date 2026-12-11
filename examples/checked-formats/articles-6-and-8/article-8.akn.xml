@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <portion includedIn="#official-pdf">
+    <meta>
+      <identification source="#project">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/main" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution" />
+          <FRBRdate date="1949-11-26" name="adoption" />
+          <FRBRauthor href="#constituent-assembly" />
+          <FRBRcountry value="in" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/main" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10" />
+          <FRBRdate date="2026-09-10" name="source-consolidation" />
+          <FRBRauthor href="#legislative-department" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/portion/Article8.xml" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10" />
+          <FRBRdate date="2026-12-10" name="excerpt-encoded" />
+          <FRBRauthor href="#project" />
+          <FRBRformat value="application/xml" />
+        </FRBRManifestation>
+      </identification>
+      <references source="#project">
+        <original eId="official-pdf" href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=36" showAs="Legislative Department consolidation, 10 September 2026; supplied extraction" />
+        <TLCOrganization eId="project" href="urn:indian-laws:isolated-xml-catchup:2026-12-10" showAs="Isolated XML catch-up projection" />
+        <TLCOrganization eId="constituent-assembly" href="https://sansad.in/" showAs="Constituent Assembly of India" />
+        <TLCOrganization eId="legislative-department" href="https://www.legislative.gov.in/" showAs="Legislative Department, Government of India" />
+      </references>
+    </meta>
+    <portionBody>
+      <article eId="art_8__2026_09_10">
+        <num>8.</num>
+        <heading>Rights of citizenship of certain persons of Indian origin residing outside India.—</heading>
+        <paragraph eId="art_8__2026_09_10__body">
+          <content>
+            <p>Notwithstanding anything in article 5, any person who or either of whose parents or any of whose grand-parents was born in India as defined in the Government of India Act, 1935 (as originally enacted), and who is ordinarily residing in any country outside India as so defined shall be deemed to be a citizen of India if he has been registered as a citizen of India by the diplomatic or consular representative of India in the country where he is for the time being residing on an application made by him therefor to such diplomatic or consular representative, whether before or after the commencement of this Constitution, in the form and manner prescribed by the Government of the Dominion of India or the Government of India.</p>
+          </content>
+        </paragraph>
+      </article>
+    </portionBody>
+  </portion>
+</akomaNtoso>

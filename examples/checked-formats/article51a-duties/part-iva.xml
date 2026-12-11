@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akn:akomaNtoso xmlns:akn="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <akn:portion includedIn="#supplied-extract">
+    <akn:meta>
+      <akn:identification source="#projection">
+        <akn:FRBRWork>
+          <akn:FRBRthis value="/akn/in/act/1977-01-03/constitution-part-iva" />
+          <akn:FRBRuri value="/akn/in/act/1977-01-03/constitution-part-iva" />
+          <akn:FRBRdate date="1977-01-03" name="part-iva-insertion-effective-date" />
+          <akn:FRBRauthor href="#parliament" />
+          <akn:FRBRcountry value="in" />
+        </akn:FRBRWork>
+        <akn:FRBRExpression>
+          <akn:FRBRthis value="/akn/in/act/1977-01-03/constitution-part-iva/eng@2026-09-10" />
+          <akn:FRBRuri value="/akn/in/act/1977-01-03/constitution-part-iva/eng@2026-09-10" />
+          <akn:FRBRdate date="2026-09-10" name="source-consolidation" />
+          <akn:FRBRauthor href="#department" />
+          <akn:FRBRlanguage language="eng" />
+        </akn:FRBRExpression>
+        <akn:FRBRManifestation>
+          <akn:FRBRthis value="/akn/in/act/1977-01-03/constitution-part-iva/eng@2026-09-10/part-iva.xml" />
+          <akn:FRBRuri value="/akn/in/act/1977-01-03/constitution-part-iva/eng@2026-09-10/part-iva.xml" />
+          <akn:FRBRdate date="2026-12-11" name="encoding" />
+          <akn:FRBRauthor href="#projection" />
+          <akn:FRBRformat value="application/xml" />
+        </akn:FRBRManifestation>
+      </akn:identification>
+      <akn:references source="#projection">
+        <akn:original eId="supplied-extract" href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=56" showAs="Legislative Department consolidation, 10 September 2026, physical PDF page 56 (printed page 25)" />
+        <akn:TLCOrganization eId="projection" href="urn:indian-constitution:article51a:xml-pilot" showAs="Article 51A XML pilot" />
+        <akn:TLCOrganization eId="parliament" href="urn:in:parliament" showAs="Parliament of India" />
+        <akn:TLCOrganization eId="department" href="urn:in:legislative-department" showAs="Legislative Department, Government of India" />
+      </akn:references>
+      <akn:notes source="#department">
+        <akn:note eId="fn_1" marker="1" placementBase="#part_IVA">
+          <akn:p>Ins. by the Constitution (Forty-second Amendment) Act, 1976, s. 11 (w.e.f. 3-1-1977).</akn:p>
+        </akn:note>
+        <akn:note eId="fn_2" marker="2" placementBase="#part_IVA__art_51A__para_k">
+          <akn:p>Ins. by the Constitution (Eighty-sixth Amendment) Act, 2002, s. 4 (w.e.f. 1-4-2010).</akn:p>
+        </akn:note>
+      </akn:notes>
+    </akn:meta>
+    <akn:portionBody>
+      <akn:part eId="part_IVA">
+        <akn:num>PART IVA</akn:num>
+        <akn:heading>FUNDAMENTAL DUTIES</akn:heading>
+        <akn:article eId="part_IVA__art_51A">
+          <akn:num>51A.</akn:num>
+          <akn:heading>Fundamental duties.—</akn:heading>
+          <akn:intro eId="part_IVA__art_51A__intro">
+            <akn:p>It shall be the duty of every citizen of India—</akn:p>
+          </akn:intro>
+          <akn:paragraph eId="part_IVA__art_51A__para_a">
+            <akn:num>(a)</akn:num>
+            <akn:content>
+              <akn:p>to abide by the Constitution and respect its ideals and institutions, the National Flag and the National Anthem;</akn:p>
+            </akn:content>
+          </akn:paragraph>
+          <akn:paragraph eId="part_IVA__art_51A__para_b">
+            <akn:num>(b)</akn:num>
+            <akn:content>
+              <akn:p>to cherish and follow the noble ideals which inspired our national struggle for freedom;</akn:p>
+            </akn:content>
+          </akn:paragraph>
+          <akn:paragraph eId="part_IVA__art_51A__para_c">
+            <akn:num>(c)</akn:num>
+            <akn:content>
+              <akn:p>to uphold and protect the sovereignty, unity and integrity of India;</akn:p>
+            </akn:content>
+          </akn:paragraph>
+          <akn:paragraph eId="part_IVA__art_51A__para_d">
+            <akn:num>(d)</akn:num>
+            <akn:content>
+              <akn:p>to defend the country and render national service when called upon to do so;</akn:p>
+            </akn:content>
+          </akn:paragraph>
+          <akn:paragraph eId="part_IVA__art_51A__para_e">
+            <akn:num>(e)</akn:num>
+            <akn:content>
+              <akn:p>to promote harmony and the spirit of common brotherhood amongst all the people of India transcending religious, linguistic and regional or sectional diversities; to renounce practices derogatory to the dignity of women;</akn:p>
+            </akn:content>
+          </akn:paragraph>
+          <akn:paragraph eId="part_IVA__art_51A__para_f">
+            <akn:num>(f)</akn:num>
+            <akn:content>
+              <akn:p>to value and preserve the rich heritage of our composite culture;</akn:p>
+            </akn:content>
+          </akn:paragraph>
+          <akn:paragraph eId="part_IVA__art_51A__para_g">
+            <akn:num>(g)</akn:num>
+            <akn:content>
+              <akn:p>to protect and improve the natural environment including forests, lakes, rivers and wild life, and to have compassion for living creatures;</akn:p>
+            </akn:content>
+          </akn:paragraph>
+          <akn:paragraph eId="part_IVA__art_51A__para_h">
+            <akn:num>(h)</akn:num>
+            <akn:content>
+              <akn:p>to develop the scientific temper, humanism and the spirit of inquiry and reform;</akn:p>
+            </akn:content>
+          </akn:paragraph>
+          <akn:paragraph eId="part_IVA__art_51A__para_i">
+            <akn:num>(i)</akn:num>
+            <akn:content>
+              <akn:p>to safeguard public property and to abjure violence;</akn:p>
+            </akn:content>
+          </akn:paragraph>
+          <akn:paragraph eId="part_IVA__art_51A__para_j">
+            <akn:num>(j)</akn:num>
+            <akn:content>
+              <akn:p>to strive towards excellence in all spheres of individual and collective activity so that the nation constantly rises to higher levels of endeavour and achievement;</akn:p>
+            </akn:content>
+          </akn:paragraph>
+          <akn:paragraph eId="part_IVA__art_51A__para_k">
+            <akn:num>(k)</akn:num>
+            <akn:content>
+              <akn:p>who is a parent or guardian to provide opportunities for education to his child or, as the case may be, ward between the age of six and fourteen years.</akn:p>
+            </akn:content>
+          </akn:paragraph>
+        </akn:article>
+      </akn:part>
+    </akn:portionBody>
+  </akn:portion>
+</akn:akomaNtoso>

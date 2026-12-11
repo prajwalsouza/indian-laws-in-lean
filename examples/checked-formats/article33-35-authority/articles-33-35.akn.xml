@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <portion includedIn="#official-pdf">
+    <meta>
+      <identification source="#project">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/main" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution" />
+          <FRBRdate date="1949-11-26" name="adoption" />
+          <FRBRauthor href="#constituent-assembly" />
+          <FRBRcountry value="in" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/main" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10" />
+          <FRBRdate date="2026-09-10" name="source-consolidation" />
+          <FRBRauthor href="#legislative-department" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/portion/Articles33To35.xml" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10" />
+          <FRBRdate date="2026-12-11" name="excerpt-encoded" />
+          <FRBRauthor href="#project" />
+          <FRBRformat value="application/xml" />
+        </FRBRManifestation>
+      </identification>
+      <references source="#project">
+        <original eId="official-pdf" href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=50" showAs="Legislative Department consolidation, 10 September 2026, PDF pages 50–51, supplied text extraction" />
+        <TLCOrganization eId="project" href="urn:indian-laws:part-iii:articles-33-35:projection" showAs="Isolated Articles 33–35 interoperability projection" />
+        <TLCOrganization eId="constituent-assembly" href="https://sansad.in/" showAs="Constituent Assembly of India" />
+        <TLCOrganization eId="legislative-department" href="https://www.legislative.gov.in/" showAs="Legislative Department, Government of India" />
+      </references>
+      <notes source="#legislative-department">
+        <note marker="2" placement="bottom" eId="art_33__2026_09_10__note_2">
+          <p>Subs. by the Constitution (Fiftieth Amendment) Act, 1984, s. 2, for art. 33 (w.e.f. <date date="1984-09-11">11-9-1984</date>).</p>
+        </note>
+      </notes>
+    </meta>
+    <portionBody>
+      <part eId="part_III__2026_09_10">
+        <article eId="art_33__2026_09_10">
+          <num eId="art_33__2026_09_10__num"><noteRef href="#art_33__2026_09_10__note_2" marker="2" />[33.</num>
+          <heading eId="art_33__2026_09_10__heading">Power of Parliament to modify the rights conferred by this Part in their application to Forces, etc.—</heading>
+          <intro>
+            <p eId="art_33__2026_09_10__lead">Parliament may, by law, determine to what extent any of the rights conferred by this Part shall, in their application to,—</p>
+          </intro>
+          <paragraph eId="art_33__2026_09_10__a">
+            <num>(a)</num>
+            <content>
+              <p>the members of the Armed Forces; or</p>
+            </content>
+          </paragraph>
+          <paragraph eId="art_33__2026_09_10__b">
+            <num>(b)</num>
+            <content>
+              <p>the members of the Forces charged with the maintenance of public order; or</p>
+            </content>
+          </paragraph>
+          <paragraph eId="art_33__2026_09_10__c">
+            <num>(c)</num>
+            <content>
+              <p>persons employed in any bureau or other organisation established by the State for purposes of intelligence or counter intelligence; or</p>
+            </content>
+          </paragraph>
+          <paragraph eId="art_33__2026_09_10__d">
+            <num>(d)</num>
+            <content>
+              <p>person employed in, or in connection with, the telecommunication systems set up for the purposes of any Force, bureau or organisation referred to in clauses (a) to (c),</p>
+            </content>
+          </paragraph>
+          <wrapUp>
+            <p eId="art_33__2026_09_10__end">be restricted or abrogated so as to ensure the proper discharge of their duties and the maintenance of discipline among them.]</p>
+          </wrapUp>
+        </article>
+        <article eId="art_34__2026_09_10">
+          <num eId="art_34__2026_09_10__num">34.</num>
+          <heading eId="art_34__2026_09_10__heading">Restriction on rights conferred by this Part while martial law is in force in any area.—</heading>
+          <content>
+            <p eId="art_34__2026_09_10__priority">Notwithstanding anything in the foregoing provisions of this Part,</p>
+            <p eId="art_34__2026_09_10__by_law">Parliament may by law</p>
+            <p eId="art_34__2026_09_10__indemnity">indemnify any person in the service of the Union or of a State or any other person in respect of any act done by him in connection with the maintenance or restoration of order in any area within the territory of India where martial law was in force</p>
+            <p eId="art_34__2026_09_10__validation">or validate any sentence passed, punishment inflicted, forfeiture ordered or other act done under martial law in such area.</p>
+          </content>
+        </article>
+        <article eId="art_35__2026_09_10">
+          <num eId="art_35__2026_09_10__num">35.</num>
+          <heading eId="art_35__2026_09_10__heading">Legislation to give effect to the provisions of this Part.—</heading>
+          <intro>
+            <p eId="art_35__2026_09_10__priority">Notwithstanding anything in this Constitution,—</p>
+          </intro>
+          <paragraph eId="art_35__2026_09_10__a__lead">
+            <num>(a)</num>
+            <intro>
+              <p>Parliament shall have, and the Legislature of a State shall not have, power to make laws—</p>
+            </intro>
+            <subparagraph eId="art_35__2026_09_10__a__i">
+              <num>(i)</num>
+              <content>
+                <p>with respect to any of the matters which under clause (3) of article 16, clause (3) of article 32, article 33 and article 34 may be provided for by law made by Parliament; and</p>
+              </content>
+            </subparagraph>
+            <subparagraph eId="art_35__2026_09_10__a__ii">
+              <num>(ii)</num>
+              <content>
+                <p>for prescribing punishment for those acts which are declared to be offences under this Part,</p>
+              </content>
+            </subparagraph>
+            <wrapUp>
+              <p eId="art_35__2026_09_10__a__duty">and Parliament shall, as soon as may be after the commencement of this Constitution, make laws for prescribing punishment for the acts referred to in sub-clause (ii);</p>
+            </wrapUp>
+          </paragraph>
+          <paragraph eId="art_35__2026_09_10__b">
+            <num>(b)</num>
+            <content>
+              <p>any law in force immediately before the commencement of this Constitution in the territory of India with respect to any of the matters referred to in sub-clause (i) of clause (a) or providing for punishment for any act referred to in sub-clause (ii) of that clause shall, subject to the terms thereof and to any adaptations and modifications that may be made therein under article 372, continue in force until altered or repealed or amended by Parliament.</p>
+            </content>
+          </paragraph>
+          <wrapUp>
+            <p eId="art_35__2026_09_10__explanation">Explanation.—In this article, the expression “law in force” has the same meaning as in article 372.</p>
+          </wrapUp>
+        </article>
+      </part>
+    </portionBody>
+  </portion>
+</akomaNtoso>

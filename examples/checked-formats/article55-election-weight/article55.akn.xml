@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <portion includedIn="#official-extract">
+    <meta>
+      <identification source="#encoder">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/portion/article-55"/>
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution"/>
+          <FRBRdate date="1949-11-26" name="adoption"/>
+          <FRBRauthor href="#constituent-assembly"/>
+          <FRBRcountry value="in"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/portion/article-55"/>
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10"/>
+          <FRBRdate date="2026-09-10" name="source-consolidation"/>
+          <FRBRauthor href="#legislative-department"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/portion/article-55.xml"/>
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/portion/article-55.xml"/>
+          <FRBRdate date="2026-12-11" name="excerpt-encoded"/>
+          <FRBRauthor href="#encoder"/>
+          <FRBRformat value="application/xml"/>
+        </FRBRManifestation>
+      </identification>
+      <references source="#encoder">
+        <original eId="official-extract" href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=57" showAs="Legislative Department consolidation of 10 September 2026, physical PDF pages 57–58 (printed pages 26–27)"/>
+        <TLCOrganization eId="constituent-assembly" href="urn:in:constituent-assembly" showAs="Constituent Assembly of India"/>
+        <TLCOrganization eId="legislative-department" href="urn:in:government:legislative-department" showAs="Legislative Department, Government of India"/>
+        <TLCOrganization eId="encoder" href="urn:in:constitution:article-55:xml-encoding" showAs="Article 55 XML encoding"/>
+      </references>
+      <notes source="#official-extract">
+        <note eId="art_55__note_1" marker="1"><p>Subs. by the Constitution (Forty-second Amendment) Act, 1976, s. 12, for the Explanation (w.e.f. 3-1-1977).</p></note>
+        <note eId="art_55__note_2" marker="2"><p>Subs. by the Constitution (Eighty-fourth Amendment) Act, 2001, s. 2, for “2000” (w.e.f. 21-2-2002).</p></note>
+      </notes>
+    </meta>
+    <portionBody>
+      <article eId="art_55">
+        <num>55.</num>
+        <heading>Manner of election of President.—</heading>
+        <paragraph eId="art_55__1">
+          <num>(1)</num>
+          <content><p>As far as practicable, there shall be uniformity in the scale of representation of the different States at the election of the President.</p></content>
+        </paragraph>
+        <paragraph eId="art_55__2">
+          <num>(2)</num>
+          <intro><p>For the purpose of securing such uniformity among the States inter se as well as parity between the States as a whole and the Union, the number of votes which each elected member of Parliament and of the Legislative Assembly of each State is entitled to cast at such election shall be determined in the following manner:—</p></intro>
+          <subparagraph eId="art_55__2__a">
+            <num>(a)</num>
+            <content><p>every elected member of the Legislative Assembly of a State shall have as many votes as there are multiples of one thousand in the quotient obtained by dividing the population of the State by the total number of the elected members of the Assembly;</p></content>
+          </subparagraph>
+          <subparagraph eId="art_55__2__b">
+            <num>(b)</num>
+            <content><p>if, after taking the said multiples of one thousand, the remainder is not less than five hundred, then the vote of each member referred to in sub-clause (a) shall be further increased by one;</p></content>
+          </subparagraph>
+          <subparagraph eId="art_55__2__c">
+            <num>(c)</num>
+            <content><p>each elected member of either House of Parliament shall have such number of votes as may be obtained by dividing the total number of votes assigned to the members of the Legislative Assemblies of the States under sub-clauses (a) and (b) by the total number of the elected members of both Houses of Parliament, fractions exceeding one-half being counted as one and other fractions being disregarded.</p></content>
+          </subparagraph>
+        </paragraph>
+        <paragraph eId="art_55__3">
+          <num>(3)</num>
+          <content><p>The election of the President shall be held in accordance with the system of proportional representation by means of the single transferable vote and the voting at such election shall be by secret ballot.</p></content>
+        </paragraph>
+        <hcontainer name="explanation" eId="art_55__explanation">
+          <heading><noteRef href="#art_55__note_1" marker="1"/>Explanation.—</heading>
+          <intro><p>In this article, the expression “population” means the population as ascertained at the last preceding census of which the relevant figures have been published:</p></intro>
+          <hcontainer name="proviso" eId="art_55__explanation__proviso">
+            <content><p>Provided that the reference in this Explanation to the last preceding census of which the relevant figures have been published shall, until the relevant figures for the first census taken after the year <inline name="amended-year"><noteRef href="#art_55__note_2" marker="2"/>2026</inline> have been published, be construed as a reference to the 1971 census.</p></content>
+          </hcontainer>
+        </hcontainer>
+      </article>
+    </portionBody>
+  </portion>
+</akomaNtoso>

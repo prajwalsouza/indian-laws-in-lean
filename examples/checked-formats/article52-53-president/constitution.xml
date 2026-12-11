@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <act name="constitution-extract">
+    <meta>
+      <identification source="#editor">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/2026/constitution-extract/portion/arts-52-53"/>
+          <FRBRuri value="/akn/in/act/2026/constitution-extract/portion/arts-52-53"/>
+          <FRBRdate date="2026-09-10" name="source-consolidation"/>
+          <FRBRauthor href="#editor"/>
+          <FRBRcountry value="in"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/2026/constitution-extract/portion/arts-52-53/eng@2026-09-10"/>
+          <FRBRuri value="/akn/in/act/2026/constitution-extract/portion/arts-52-53/eng@2026-09-10"/>
+          <FRBRdate date="2026-09-10" name="consolidation"/>
+          <FRBRauthor href="#edition"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/2026/constitution-extract/portion/arts-52-53/eng@2026-09-10/constitution.xml"/>
+          <FRBRuri value="/akn/in/act/2026/constitution-extract/portion/arts-52-53/eng@2026-09-10/constitution.xml"/>
+          <FRBRdate date="2026-12-11" name="transcription"/>
+          <FRBRauthor href="#editor"/>
+          <FRBRformat value="application/xml"/>
+        </FRBRManifestation>
+      </identification>
+      <references source="#editor">
+        <TLCOrganization eId="edition" href="urn:in:constitution:official-edition" showAs="Official consolidation"/>
+        <TLCOrganization eId="editor" href="urn:local:editor:arts-52-53" showAs="Extract editor"/>
+        <TLCReference eId="extract" name="sourceExtract" href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=57" showAs="Official consolidation dated 10 September 2026, physical PDF page 57, printed page 26"/>
+      </references>
+      <notes source="#editor">
+        <note eId="edition-note"><p>Editorial provenance. This transcription covers Articles 52 and 53 of the supplied English extract. Earlier versions, amendment history and legal operation after the supplied consolidation remain open.</p></note>
+      </notes>
+    </meta>
+    <body>
+      <part eId="part_V">
+        <num>PART V</num>
+        <heading>THE UNION</heading>
+        <chapter eId="part_V__chp_I">
+          <num>CHAPTER I.</num>
+          <heading>THE EXECUTIVE</heading>
+          <crossHeading eId="president-vp-heading">The President and Vice-President</crossHeading>
+          <article eId="art_52">
+            <num>52.</num>
+            <heading>The President of India.</heading>
+            <content><p>There shall be a President of India.</p></content>
+          </article>
+          <article eId="art_53">
+            <num>53.</num>
+            <heading>Executive power of the Union.</heading>
+            <clause eId="art_53__cl_1">
+              <num>(1)</num>
+              <content><p>The executive power of the Union shall be vested in the President and shall be exercised by him either directly or through officers subordinate to him in accordance with this Constitution.</p></content>
+            </clause>
+            <clause eId="art_53__cl_2">
+              <num>(2)</num>
+              <content><p>Without prejudice to the generality of the foregoing provision, the supreme command of the Defence Forces of the Union shall be vested in the President and the exercise thereof shall be regulated by law.</p></content>
+            </clause>
+            <clause eId="art_53__cl_3">
+              <num>(3)</num>
+              <intro><p>Nothing in this article shall—</p></intro>
+              <paragraph eId="art_53__cl_3__para_a">
+                <num>(a)</num>
+                <content><p>be deemed to transfer to the President any functions conferred by any existing law on the Government of any State or other authority; or</p></content>
+              </paragraph>
+              <paragraph eId="art_53__cl_3__para_b">
+                <num>(b)</num>
+                <content><p>prevent Parliament from conferring by law functions on authorities other than the President.</p></content>
+              </paragraph>
+            </clause>
+          </article>
+        </chapter>
+      </part>
+    </body>
+  </act>
+</akomaNtoso>

@@ -1,0 +1,596 @@
+<?xml version='1.0' encoding='utf-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec">
+  <lrml:Comment>This model projection records State directives and illustrative assessments. For a supplied case it preserves outside scope, unresolved scope and in-scope assessments, including evidence gaps and pending authority judgment. Finding heads give the conduct assessment key followed by the findings for yes, no and unknown conditions, respectively. The verifier interprets the conditions using three-valued evidence and applies the matching outcome from each head. These outcomes express modeled assessments of State conduct. Application to an actual measure and its validity or enforcement remain open.</lrml:Comment>
+  <lrml:Comment>Article 47 has two competing grammatical readings. The qualifier “which are injurious to health” can attach to drugs alone or to intoxicating drinks and drugs alike. The medicinal-purpose exception applies under both. The supplied page leaves the choice of reading, the factual injury and purpose, and any evidentiary threshold open.</lrml:Comment>
+  <lrml:Comment>Articles 47 and 48 use the consolidation date and otherwise require operative-date evidence. Article 48A uses the inclusive insertion-to-consolidation interval and requires later operation evidence. The supplied page leaves other amendment history, judicial interpretation and later operation open.</lrml:Comment>
+  <lrml:Comment>Article 48 uses legal cattle classifications and an independent slaughter input. Article 48A requires a country connection for forests and wild life. These facts and the adequacy of State conduct require supplied evidence or evaluation.</lrml:Comment>
+  <lrml:LegalSources>
+    <lrml:LegalSource key="source_art_47__nutrition" sameAs="constitution.xml#art_47__nutrition" />
+    <lrml:LegalSource key="source_art_47__living" sameAs="constitution.xml#art_47__living" />
+    <lrml:LegalSource key="source_art_47__health" sameAs="constitution.xml#art_47__health" />
+    <lrml:LegalSource key="source_art_47__prohibition" sameAs="constitution.xml#art_47__prohibition" />
+    <lrml:LegalSource key="source_art_48__organisation" sameAs="constitution.xml#art_48__organisation" />
+    <lrml:LegalSource key="source_art_48__steps" sameAs="constitution.xml#art_48__steps" />
+    <lrml:LegalSource key="source_art_48A__environment" sameAs="constitution.xml#art_48A__environment" />
+    <lrml:LegalSource key="source_art_48A__fn_3" sameAs="constitution.xml#art_48A__fn_3" />
+    <lrml:LegalSource key="source_art_48A__safeguards" sameAs="constitution.xml#art_48A__safeguards" />
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association key="association_a47_nutrition">
+      <lrml:appliesSource keyref="#source_art_47__nutrition" />
+      <lrml:toTarget keyref="#a47_nutrition" />
+    </lrml:Association>
+    <lrml:Association key="association_a47_living">
+      <lrml:appliesSource keyref="#source_art_47__living" />
+      <lrml:toTarget keyref="#a47_living" />
+    </lrml:Association>
+    <lrml:Association key="association_a47_health">
+      <lrml:appliesSource keyref="#source_art_47__health" />
+      <lrml:toTarget keyref="#a47_health" />
+    </lrml:Association>
+    <lrml:Association key="association_a47_prohibition">
+      <lrml:appliesSource keyref="#source_art_47__prohibition" />
+      <lrml:toTarget keyref="#a47_prohibition" />
+    </lrml:Association>
+    <lrml:Association key="association_a47_drugsOnly">
+      <lrml:appliesSource keyref="#source_art_47__prohibition" />
+      <lrml:toTarget keyref="#a47_drugsOnly" />
+    </lrml:Association>
+    <lrml:Association key="association_a47_bothCategories">
+      <lrml:appliesSource keyref="#source_art_47__prohibition" />
+      <lrml:toTarget keyref="#a47_bothCategories" />
+    </lrml:Association>
+    <lrml:Association key="association_a48_agriculture">
+      <lrml:appliesSource keyref="#source_art_48__organisation" />
+      <lrml:toTarget keyref="#a48_agriculture" />
+    </lrml:Association>
+    <lrml:Association key="association_a48_husbandry">
+      <lrml:appliesSource keyref="#source_art_48__organisation" />
+      <lrml:toTarget keyref="#a48_husbandry" />
+    </lrml:Association>
+    <lrml:Association key="association_a48_preserve">
+      <lrml:appliesSource keyref="#source_art_48__steps" />
+      <lrml:toTarget keyref="#a48_preserve" />
+    </lrml:Association>
+    <lrml:Association key="association_a48_improve">
+      <lrml:appliesSource keyref="#source_art_48__steps" />
+      <lrml:toTarget keyref="#a48_improve" />
+    </lrml:Association>
+    <lrml:Association key="association_a48_slaughter">
+      <lrml:appliesSource keyref="#source_art_48__steps" />
+      <lrml:toTarget keyref="#a48_slaughter" />
+    </lrml:Association>
+    <lrml:Association key="association_a48_target_preserve">
+      <lrml:appliesSource keyref="#source_art_48__steps" />
+      <lrml:toTarget keyref="#a48_target_preserve" />
+    </lrml:Association>
+    <lrml:Association key="association_a48_target_improve">
+      <lrml:appliesSource keyref="#source_art_48__steps" />
+      <lrml:toTarget keyref="#a48_target_improve" />
+    </lrml:Association>
+    <lrml:Association key="association_a48_target_slaughter">
+      <lrml:appliesSource keyref="#source_art_48__steps" />
+      <lrml:toTarget keyref="#a48_target_slaughter" />
+    </lrml:Association>
+    <lrml:Association key="association_a48a_protect">
+      <lrml:appliesSource keyref="#source_art_48A__environment" />
+      <lrml:appliesSource keyref="#source_art_48A__fn_3" />
+      <lrml:toTarget keyref="#a48a_protect" />
+    </lrml:Association>
+    <lrml:Association key="association_a48a_subject_protect">
+      <lrml:appliesSource keyref="#source_art_48A__environment" />
+      <lrml:appliesSource keyref="#source_art_48A__fn_3" />
+      <lrml:toTarget keyref="#a48a_subject_protect" />
+    </lrml:Association>
+    <lrml:Association key="association_a48a_improve">
+      <lrml:appliesSource keyref="#source_art_48A__environment" />
+      <lrml:appliesSource keyref="#source_art_48A__fn_3" />
+      <lrml:toTarget keyref="#a48a_improve" />
+    </lrml:Association>
+    <lrml:Association key="association_a48a_subject_improve">
+      <lrml:appliesSource keyref="#source_art_48A__environment" />
+      <lrml:appliesSource keyref="#source_art_48A__fn_3" />
+      <lrml:toTarget keyref="#a48a_subject_improve" />
+    </lrml:Association>
+    <lrml:Association key="association_a48a_forests">
+      <lrml:appliesSource keyref="#source_art_48A__safeguards" />
+      <lrml:appliesSource keyref="#source_art_48A__fn_3" />
+      <lrml:toTarget keyref="#a48a_forests" />
+    </lrml:Association>
+    <lrml:Association key="association_a48a_subject_forests">
+      <lrml:appliesSource keyref="#source_art_48A__safeguards" />
+      <lrml:appliesSource keyref="#source_art_48A__fn_3" />
+      <lrml:toTarget keyref="#a48a_subject_forests" />
+    </lrml:Association>
+    <lrml:Association key="association_a48a_wildlife">
+      <lrml:appliesSource keyref="#source_art_48A__safeguards" />
+      <lrml:appliesSource keyref="#source_art_48A__fn_3" />
+      <lrml:toTarget keyref="#a48a_wildlife" />
+    </lrml:Association>
+    <lrml:Association key="association_a48a_subject_wildlife">
+      <lrml:appliesSource keyref="#source_art_48A__safeguards" />
+      <lrml:appliesSource keyref="#source_art_48A__fn_3" />
+      <lrml:toTarget keyref="#a48a_subject_wildlife" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Statements>
+    <lrml:ConstitutiveStatement key="a47_nutrition">
+      <lrml:Comment>Assessment of the stated State directive.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>dateEquals</ruleml:Rel><ruleml:Ind>2026-09-10</ruleml:Ind></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>otherDateOperation</ruleml:Ind></ruleml:Atom>
+            </ruleml:Or>
+            <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>stateActor</ruleml:Ind></ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom><ruleml:Rel>finding</ruleml:Rel><ruleml:Ind>prioritizeRaisingNutrition</ruleml:Ind><ruleml:Ind>inScope</ruleml:Ind><ruleml:Ind>outsideScope</ruleml:Ind><ruleml:Ind>scopeUnknown</ruleml:Ind></ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a47_living">
+      <lrml:Comment>Assessment of the stated State directive.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>dateEquals</ruleml:Rel><ruleml:Ind>2026-09-10</ruleml:Ind></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>otherDateOperation</ruleml:Ind></ruleml:Atom>
+            </ruleml:Or>
+            <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>stateActor</ruleml:Ind></ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom><ruleml:Rel>finding</ruleml:Rel><ruleml:Ind>prioritizeRaisingLivingStandards</ruleml:Ind><ruleml:Ind>inScope</ruleml:Ind><ruleml:Ind>outsideScope</ruleml:Ind><ruleml:Ind>scopeUnknown</ruleml:Ind></ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a47_health">
+      <lrml:Comment>Assessment of the stated State directive.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>dateEquals</ruleml:Rel><ruleml:Ind>2026-09-10</ruleml:Ind></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>otherDateOperation</ruleml:Ind></ruleml:Atom>
+            </ruleml:Or>
+            <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>stateActor</ruleml:Ind></ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom><ruleml:Rel>finding</ruleml:Rel><ruleml:Ind>prioritizeImprovingPublicHealth</ruleml:Ind><ruleml:Ind>inScope</ruleml:Ind><ruleml:Ind>outsideScope</ruleml:Ind><ruleml:Ind>scopeUnknown</ruleml:Ind></ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a47_prohibition">
+      <lrml:Comment>Assessment of the stated State directive.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>dateEquals</ruleml:Rel><ruleml:Ind>2026-09-10</ruleml:Ind></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>otherDateOperation</ruleml:Ind></ruleml:Atom>
+            </ruleml:Or>
+            <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>stateActor</ruleml:Ind></ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom><ruleml:Rel>finding</ruleml:Rel><ruleml:Ind>endeavourTowardProhibition</ruleml:Ind><ruleml:Ind>inScope</ruleml:Ind><ruleml:Ind>outsideScope</ruleml:Ind><ruleml:Ind>scopeUnknown</ruleml:Ind></ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a47_drugsOnly">
+      <lrml:Comment>Illustrative reading of qualifier attachment. Comparison preserves both results when they differ.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>dateEquals</ruleml:Rel><ruleml:Ind>2026-09-10</ruleml:Ind></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>otherDateOperation</ruleml:Ind></ruleml:Atom>
+            </ruleml:Or>
+            <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>stateActor</ruleml:Ind></ruleml:Atom>
+            <ruleml:And>
+              <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>consumption</ruleml:Ind></ruleml:Atom>
+              <ruleml:Neg>
+                <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>medicinal</ruleml:Ind></ruleml:Atom>
+              </ruleml:Neg>
+            </ruleml:And>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>intoxicatingDrink</ruleml:Ind></ruleml:Atom>
+              <ruleml:And>
+                <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>drug</ruleml:Ind></ruleml:Atom>
+                <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>injury</ruleml:Ind></ruleml:Atom>
+              </ruleml:And>
+            </ruleml:Or>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom><ruleml:Rel>readingFinding</ruleml:Rel><ruleml:Ind>drugsOnly</ruleml:Ind><ruleml:Ind>endeavourTowardProhibition</ruleml:Ind><ruleml:Ind>inScope</ruleml:Ind><ruleml:Ind>outsideScope</ruleml:Ind><ruleml:Ind>scopeUnknown</ruleml:Ind></ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a47_bothCategories">
+      <lrml:Comment>Illustrative reading of qualifier attachment. Comparison preserves both results when they differ.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>dateEquals</ruleml:Rel><ruleml:Ind>2026-09-10</ruleml:Ind></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>otherDateOperation</ruleml:Ind></ruleml:Atom>
+            </ruleml:Or>
+            <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>stateActor</ruleml:Ind></ruleml:Atom>
+            <ruleml:And>
+              <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>consumption</ruleml:Ind></ruleml:Atom>
+              <ruleml:Neg>
+                <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>medicinal</ruleml:Ind></ruleml:Atom>
+              </ruleml:Neg>
+            </ruleml:And>
+            <ruleml:And>
+              <ruleml:Or>
+                <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>intoxicatingDrink</ruleml:Ind></ruleml:Atom>
+                <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>drug</ruleml:Ind></ruleml:Atom>
+              </ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>injury</ruleml:Ind></ruleml:Atom>
+            </ruleml:And>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom><ruleml:Rel>readingFinding</ruleml:Rel><ruleml:Ind>bothCategories</ruleml:Ind><ruleml:Ind>endeavourTowardProhibition</ruleml:Ind><ruleml:Ind>inScope</ruleml:Ind><ruleml:Ind>outsideScope</ruleml:Ind><ruleml:Ind>scopeUnknown</ruleml:Ind></ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a48_agriculture">
+      <lrml:Comment>Endeavour to organise on modern and scientific lines.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>dateEquals</ruleml:Rel><ruleml:Ind>2026-09-10</ruleml:Ind></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>otherDateOperation</ruleml:Ind></ruleml:Atom>
+            </ruleml:Or>
+            <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>stateActor</ruleml:Ind></ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom><ruleml:Rel>finding</ruleml:Rel><ruleml:Ind>agriculture</ruleml:Ind><ruleml:Ind>inScope</ruleml:Ind><ruleml:Ind>outsideScope</ruleml:Ind><ruleml:Ind>scopeUnknown</ruleml:Ind></ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a48_husbandry">
+      <lrml:Comment>Endeavour to organise on modern and scientific lines.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>dateEquals</ruleml:Rel><ruleml:Ind>2026-09-10</ruleml:Ind></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>otherDateOperation</ruleml:Ind></ruleml:Atom>
+            </ruleml:Or>
+            <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>stateActor</ruleml:Ind></ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom><ruleml:Rel>finding</ruleml:Rel><ruleml:Ind>animalHusbandry</ruleml:Ind><ruleml:Ind>inScope</ruleml:Ind><ruleml:Ind>outsideScope</ruleml:Ind><ruleml:Ind>scopeUnknown</ruleml:Ind></ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a48_preserve">
+      <lrml:Comment>Take steps directed at the stated aim.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>dateEquals</ruleml:Rel><ruleml:Ind>2026-09-10</ruleml:Ind></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>otherDateOperation</ruleml:Ind></ruleml:Atom>
+            </ruleml:Or>
+            <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>stateActor</ruleml:Ind></ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom><ruleml:Rel>finding</ruleml:Rel><ruleml:Ind>preserveBreeds</ruleml:Ind><ruleml:Ind>inScope</ruleml:Ind><ruleml:Ind>outsideScope</ruleml:Ind><ruleml:Ind>scopeUnknown</ruleml:Ind></ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a48_improve">
+      <lrml:Comment>Take steps directed at the stated aim.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>dateEquals</ruleml:Rel><ruleml:Ind>2026-09-10</ruleml:Ind></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>otherDateOperation</ruleml:Ind></ruleml:Atom>
+            </ruleml:Or>
+            <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>stateActor</ruleml:Ind></ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom><ruleml:Rel>finding</ruleml:Rel><ruleml:Ind>improveBreeds</ruleml:Ind><ruleml:Ind>inScope</ruleml:Ind><ruleml:Ind>outsideScope</ruleml:Ind><ruleml:Ind>scopeUnknown</ruleml:Ind></ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a48_slaughter">
+      <lrml:Comment>Take steps directed at the stated aim.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>dateEquals</ruleml:Rel><ruleml:Ind>2026-09-10</ruleml:Ind></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>otherDateOperation</ruleml:Ind></ruleml:Atom>
+            </ruleml:Or>
+            <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>stateActor</ruleml:Ind></ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom><ruleml:Rel>finding</ruleml:Rel><ruleml:Ind>prohibitSlaughter</ruleml:Ind><ruleml:Ind>inScope</ruleml:Ind><ruleml:Ind>outsideScope</ruleml:Ind><ruleml:Ind>scopeUnknown</ruleml:Ind></ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a48_target_preserve">
+      <lrml:Comment>Illustrative assessment with a proposed target for the State steps.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>dateEquals</ruleml:Rel><ruleml:Ind>2026-09-10</ruleml:Ind></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>otherDateOperation</ruleml:Ind></ruleml:Atom>
+            </ruleml:Or>
+            <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>stateActor</ruleml:Ind></ruleml:Atom>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>cow</ruleml:Ind></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>calf</ruleml:Ind></ruleml:Atom>
+              <ruleml:And>
+                <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>cattle</ruleml:Ind></ruleml:Atom>
+                <ruleml:Or>
+                  <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>milch</ruleml:Ind></ruleml:Atom>
+                  <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>draught</ruleml:Ind></ruleml:Atom>
+                </ruleml:Or>
+              </ruleml:And>
+            </ruleml:Or>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom><ruleml:Rel>finding</ruleml:Rel><ruleml:Ind>preserveBreeds</ruleml:Ind><ruleml:Ind>inScope</ruleml:Ind><ruleml:Ind>outsideScope</ruleml:Ind><ruleml:Ind>scopeUnknown</ruleml:Ind></ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a48_target_improve">
+      <lrml:Comment>Illustrative assessment with a proposed target for the State steps.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>dateEquals</ruleml:Rel><ruleml:Ind>2026-09-10</ruleml:Ind></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>otherDateOperation</ruleml:Ind></ruleml:Atom>
+            </ruleml:Or>
+            <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>stateActor</ruleml:Ind></ruleml:Atom>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>cow</ruleml:Ind></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>calf</ruleml:Ind></ruleml:Atom>
+              <ruleml:And>
+                <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>cattle</ruleml:Ind></ruleml:Atom>
+                <ruleml:Or>
+                  <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>milch</ruleml:Ind></ruleml:Atom>
+                  <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>draught</ruleml:Ind></ruleml:Atom>
+                </ruleml:Or>
+              </ruleml:And>
+            </ruleml:Or>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom><ruleml:Rel>finding</ruleml:Rel><ruleml:Ind>improveBreeds</ruleml:Ind><ruleml:Ind>inScope</ruleml:Ind><ruleml:Ind>outsideScope</ruleml:Ind><ruleml:Ind>scopeUnknown</ruleml:Ind></ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a48_target_slaughter">
+      <lrml:Comment>Illustrative assessment with a proposed target for the State steps.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>dateEquals</ruleml:Rel><ruleml:Ind>2026-09-10</ruleml:Ind></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>otherDateOperation</ruleml:Ind></ruleml:Atom>
+            </ruleml:Or>
+            <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>stateActor</ruleml:Ind></ruleml:Atom>
+            <ruleml:And>
+              <ruleml:Or>
+                <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>cow</ruleml:Ind></ruleml:Atom>
+                <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>calf</ruleml:Ind></ruleml:Atom>
+                <ruleml:And>
+                  <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>cattle</ruleml:Ind></ruleml:Atom>
+                  <ruleml:Or>
+                    <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>milch</ruleml:Ind></ruleml:Atom>
+                    <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>draught</ruleml:Ind></ruleml:Atom>
+                  </ruleml:Or>
+                </ruleml:And>
+              </ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>slaughter</ruleml:Ind></ruleml:Atom>
+            </ruleml:And>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom><ruleml:Rel>finding</ruleml:Rel><ruleml:Ind>prohibitSlaughter</ruleml:Ind><ruleml:Ind>inScope</ruleml:Ind><ruleml:Ind>outsideScope</ruleml:Ind><ruleml:Ind>scopeUnknown</ruleml:Ind></ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a48a_protect">
+      <lrml:Comment>Assessment of the stated State endeavour.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>dateBetweenInclusive</ruleml:Rel><ruleml:Ind>1977-01-03</ruleml:Ind><ruleml:Ind>2026-09-10</ruleml:Ind></ruleml:Atom>
+              <ruleml:And>
+                <ruleml:Atom><ruleml:Rel>dateAfter</ruleml:Rel><ruleml:Ind>2026-09-10</ruleml:Ind></ruleml:Atom>
+                <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>otherDateOperation</ruleml:Ind></ruleml:Atom>
+              </ruleml:And>
+            </ruleml:Or>
+            <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>stateActor</ruleml:Ind></ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom><ruleml:Rel>finding</ruleml:Rel><ruleml:Ind>protectEnvironment</ruleml:Ind><ruleml:Ind>inScope</ruleml:Ind><ruleml:Ind>outsideScope</ruleml:Ind><ruleml:Ind>scopeUnknown</ruleml:Ind></ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a48a_subject_protect">
+      <lrml:Comment>Illustrative assessment of a proposed subject for the State endeavour.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:And>
+              <ruleml:Or>
+                <ruleml:Atom><ruleml:Rel>dateBetweenInclusive</ruleml:Rel><ruleml:Ind>1977-01-03</ruleml:Ind><ruleml:Ind>2026-09-10</ruleml:Ind></ruleml:Atom>
+                <ruleml:And>
+                  <ruleml:Atom><ruleml:Rel>dateAfter</ruleml:Rel><ruleml:Ind>2026-09-10</ruleml:Ind></ruleml:Atom>
+                  <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>otherDateOperation</ruleml:Ind></ruleml:Atom>
+                </ruleml:And>
+              </ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>stateActor</ruleml:Ind></ruleml:Atom>
+            </ruleml:And>
+            <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>namedSubject</ruleml:Ind></ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom><ruleml:Rel>finding</ruleml:Rel><ruleml:Ind>protectEnvironment</ruleml:Ind><ruleml:Ind>inScope</ruleml:Ind><ruleml:Ind>outsideScope</ruleml:Ind><ruleml:Ind>scopeUnknown</ruleml:Ind></ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a48a_improve">
+      <lrml:Comment>Assessment of the stated State endeavour.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>dateBetweenInclusive</ruleml:Rel><ruleml:Ind>1977-01-03</ruleml:Ind><ruleml:Ind>2026-09-10</ruleml:Ind></ruleml:Atom>
+              <ruleml:And>
+                <ruleml:Atom><ruleml:Rel>dateAfter</ruleml:Rel><ruleml:Ind>2026-09-10</ruleml:Ind></ruleml:Atom>
+                <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>otherDateOperation</ruleml:Ind></ruleml:Atom>
+              </ruleml:And>
+            </ruleml:Or>
+            <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>stateActor</ruleml:Ind></ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom><ruleml:Rel>finding</ruleml:Rel><ruleml:Ind>improveEnvironment</ruleml:Ind><ruleml:Ind>inScope</ruleml:Ind><ruleml:Ind>outsideScope</ruleml:Ind><ruleml:Ind>scopeUnknown</ruleml:Ind></ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a48a_subject_improve">
+      <lrml:Comment>Illustrative assessment of a proposed subject for the State endeavour.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:And>
+              <ruleml:Or>
+                <ruleml:Atom><ruleml:Rel>dateBetweenInclusive</ruleml:Rel><ruleml:Ind>1977-01-03</ruleml:Ind><ruleml:Ind>2026-09-10</ruleml:Ind></ruleml:Atom>
+                <ruleml:And>
+                  <ruleml:Atom><ruleml:Rel>dateAfter</ruleml:Rel><ruleml:Ind>2026-09-10</ruleml:Ind></ruleml:Atom>
+                  <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>otherDateOperation</ruleml:Ind></ruleml:Atom>
+                </ruleml:And>
+              </ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>stateActor</ruleml:Ind></ruleml:Atom>
+            </ruleml:And>
+            <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>namedSubject</ruleml:Ind></ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom><ruleml:Rel>finding</ruleml:Rel><ruleml:Ind>improveEnvironment</ruleml:Ind><ruleml:Ind>inScope</ruleml:Ind><ruleml:Ind>outsideScope</ruleml:Ind><ruleml:Ind>scopeUnknown</ruleml:Ind></ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a48a_forests">
+      <lrml:Comment>Assessment of the stated State endeavour.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>dateBetweenInclusive</ruleml:Rel><ruleml:Ind>1977-01-03</ruleml:Ind><ruleml:Ind>2026-09-10</ruleml:Ind></ruleml:Atom>
+              <ruleml:And>
+                <ruleml:Atom><ruleml:Rel>dateAfter</ruleml:Rel><ruleml:Ind>2026-09-10</ruleml:Ind></ruleml:Atom>
+                <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>otherDateOperation</ruleml:Ind></ruleml:Atom>
+              </ruleml:And>
+            </ruleml:Or>
+            <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>stateActor</ruleml:Ind></ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom><ruleml:Rel>finding</ruleml:Rel><ruleml:Ind>safeguardForests</ruleml:Ind><ruleml:Ind>inScope</ruleml:Ind><ruleml:Ind>outsideScope</ruleml:Ind><ruleml:Ind>scopeUnknown</ruleml:Ind></ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a48a_subject_forests">
+      <lrml:Comment>Illustrative assessment of a proposed subject for the State endeavour.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:And>
+              <ruleml:Or>
+                <ruleml:Atom><ruleml:Rel>dateBetweenInclusive</ruleml:Rel><ruleml:Ind>1977-01-03</ruleml:Ind><ruleml:Ind>2026-09-10</ruleml:Ind></ruleml:Atom>
+                <ruleml:And>
+                  <ruleml:Atom><ruleml:Rel>dateAfter</ruleml:Rel><ruleml:Ind>2026-09-10</ruleml:Ind></ruleml:Atom>
+                  <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>otherDateOperation</ruleml:Ind></ruleml:Atom>
+                </ruleml:And>
+              </ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>stateActor</ruleml:Ind></ruleml:Atom>
+            </ruleml:And>
+            <ruleml:And>
+              <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>namedSubject</ruleml:Ind></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>ofCountry</ruleml:Ind></ruleml:Atom>
+            </ruleml:And>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom><ruleml:Rel>finding</ruleml:Rel><ruleml:Ind>safeguardForests</ruleml:Ind><ruleml:Ind>inScope</ruleml:Ind><ruleml:Ind>outsideScope</ruleml:Ind><ruleml:Ind>scopeUnknown</ruleml:Ind></ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a48a_wildlife">
+      <lrml:Comment>Assessment of the stated State endeavour.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>dateBetweenInclusive</ruleml:Rel><ruleml:Ind>1977-01-03</ruleml:Ind><ruleml:Ind>2026-09-10</ruleml:Ind></ruleml:Atom>
+              <ruleml:And>
+                <ruleml:Atom><ruleml:Rel>dateAfter</ruleml:Rel><ruleml:Ind>2026-09-10</ruleml:Ind></ruleml:Atom>
+                <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>otherDateOperation</ruleml:Ind></ruleml:Atom>
+              </ruleml:And>
+            </ruleml:Or>
+            <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>stateActor</ruleml:Ind></ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom><ruleml:Rel>finding</ruleml:Rel><ruleml:Ind>safeguardWildLife</ruleml:Ind><ruleml:Ind>inScope</ruleml:Ind><ruleml:Ind>outsideScope</ruleml:Ind><ruleml:Ind>scopeUnknown</ruleml:Ind></ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a48a_subject_wildlife">
+      <lrml:Comment>Illustrative assessment of a proposed subject for the State endeavour.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:And>
+              <ruleml:Or>
+                <ruleml:Atom><ruleml:Rel>dateBetweenInclusive</ruleml:Rel><ruleml:Ind>1977-01-03</ruleml:Ind><ruleml:Ind>2026-09-10</ruleml:Ind></ruleml:Atom>
+                <ruleml:And>
+                  <ruleml:Atom><ruleml:Rel>dateAfter</ruleml:Rel><ruleml:Ind>2026-09-10</ruleml:Ind></ruleml:Atom>
+                  <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>otherDateOperation</ruleml:Ind></ruleml:Atom>
+                </ruleml:And>
+              </ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>stateActor</ruleml:Ind></ruleml:Atom>
+            </ruleml:And>
+            <ruleml:And>
+              <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>namedSubject</ruleml:Ind></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>evidence</ruleml:Rel><ruleml:Ind>ofCountry</ruleml:Ind></ruleml:Atom>
+            </ruleml:And>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom><ruleml:Rel>finding</ruleml:Rel><ruleml:Ind>safeguardWildLife</ruleml:Ind><ruleml:Ind>inScope</ruleml:Ind><ruleml:Ind>outsideScope</ruleml:Ind><ruleml:Ind>scopeUnknown</ruleml:Ind></ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

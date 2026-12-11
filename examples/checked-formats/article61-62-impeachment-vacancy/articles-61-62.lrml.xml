@@ -1,0 +1,351 @@
+<?xml version='1.0' encoding='utf-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <lrml:Comment>Projection profile. Predicates in this document use the typed synthetic record and three-valued evaluation in the recorded replay. A finding can be yes, no, or unresolved. These rules describe evidence and model outcomes for synthetic records.</lrml:Comment>
+  <lrml:Comment>Article 61 evidence. The constitutional ground, applicable total membership at each step, identity of distinct signers or votes, sufficient legal notice days, causal link, and availability of both opportunities require supplied findings. Comparing votes cast or rounding the required share down would admit 8 of 13 votes and 3 of 13 signatures. The text uses total membership and an exact minimum fraction.</lrml:Comment>
+  <lrml:Comment>Article 61 interpretation. Where the other conditions hold, treating denial of an opportunity as defeating removal and treating it as leaving the effect of the resolution intact are competing readings. The model leaves that legal effect unresolved. Evidence of availability is distinct from exercise of the right.</lrml:Comment>
+  <lrml:Comment>Article 62 timing. The calendar endpoint and practicability are external findings. Strict event order allows a holding later on the vacancy day. The model counts the furnished last day as inclusive and leaves confirmed absence through that day unresolved for the cap until a later day is observed.</lrml:Comment>
+  <lrml:Comment>Article 62 tenure. The ordinary five-year measure uses entry upon office. A supplied Article 56 qualification stays attached to the measure. An adjusted endpoint, calendar interpretation, residual vacancy classification, and absent source history stay open.</lrml:Comment>
+  <lrml:LegalSources>
+    <lrml:LegalSource key="source_art_61__para_1" sameAs="articles-61-62.xml#art_61__para_1" />
+    <lrml:LegalSource key="source_art_61__para_2" sameAs="articles-61-62.xml#art_61__para_2" />
+    <lrml:LegalSource key="source_art_61__para_2__subpara_a" sameAs="articles-61-62.xml#art_61__para_2__subpara_a" />
+    <lrml:LegalSource key="source_art_61__para_2__subpara_b" sameAs="articles-61-62.xml#art_61__para_2__subpara_b" />
+    <lrml:LegalSource key="source_art_61__para_3" sameAs="articles-61-62.xml#art_61__para_3" />
+    <lrml:LegalSource key="source_art_61__para_4" sameAs="articles-61-62.xml#art_61__para_4" />
+    <lrml:LegalSource key="source_art_62__para_1" sameAs="articles-61-62.xml#art_62__para_1" />
+    <lrml:LegalSource key="source_art_62__para_2" sameAs="articles-61-62.xml#art_62__para_2" />
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association key="link_preference">
+      <lrml:appliesSource keyref="#source_art_61__para_1" />
+      <lrml:appliesSource keyref="#source_art_61__para_2" />
+      <lrml:appliesSource keyref="#source_art_61__para_2__subpara_a" />
+      <lrml:appliesSource keyref="#source_art_61__para_2__subpara_b" />
+      <lrml:toTarget keyref="#preference" />
+    </lrml:Association>
+    <lrml:Association key="link_investigation_duty">
+      <lrml:appliesSource keyref="#source_art_61__para_3" />
+      <lrml:toTarget keyref="#investigation_duty" />
+    </lrml:Association>
+    <lrml:Association key="link_investigation_rights">
+      <lrml:appliesSource keyref="#source_art_61__para_3" />
+      <lrml:toTarget keyref="#investigation_rights" />
+    </lrml:Association>
+    <lrml:Association key="link_removal">
+      <lrml:appliesSource keyref="#source_art_61__para_3" />
+      <lrml:appliesSource keyref="#source_art_61__para_4" />
+      <lrml:toTarget keyref="#removal" />
+    </lrml:Association>
+    <lrml:Association key="link_expiration">
+      <lrml:appliesSource keyref="#source_art_62__para_1" />
+      <lrml:toTarget keyref="#expiration" />
+    </lrml:Association>
+    <lrml:Association key="link_after_vacancy">
+      <lrml:appliesSource keyref="#source_art_62__para_2" />
+      <lrml:toTarget keyref="#after_vacancy" />
+    </lrml:Association>
+    <lrml:Association key="link_six_month_cap">
+      <lrml:appliesSource keyref="#source_art_62__para_2" />
+      <lrml:toTarget keyref="#six_month_cap" />
+    </lrml:Association>
+    <lrml:Association key="link_promptness">
+      <lrml:appliesSource keyref="#source_art_62__para_2" />
+      <lrml:toTarget keyref="#promptness" />
+    </lrml:Association>
+    <lrml:Association key="link_casual_timing">
+      <lrml:appliesSource keyref="#source_art_62__para_2" />
+      <lrml:toTarget keyref="#casual_timing" />
+    </lrml:Association>
+    <lrml:Association key="link_casual_term">
+      <lrml:appliesSource keyref="#source_art_62__para_2" />
+      <lrml:toTarget keyref="#casual_term" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Statements>
+    <lrml:ConstitutiveStatement key="preference">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>finding</ruleml:Rel>
+              <ruleml:Var>constitutionalViolationGround</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>finding</ruleml:Rel>
+              <ruleml:Var>proposalInResolution</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>finding</ruleml:Rel>
+              <ruleml:Var>writtenNotice</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>finding</ruleml:Rel>
+              <ruleml:Var>noticeStatesIntention</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>atLeastDays</ruleml:Rel>
+              <ruleml:Var>noticeDays</ruleml:Var>
+              <ruleml:Data xsi:type="xs:nonNegativeInteger" xmlns:xs="http://www.w3.org/2001/XMLSchema">14</ruleml:Data>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>atLeastShare</ruleml:Rel>
+              <ruleml:Var>signatures</ruleml:Var>
+              <ruleml:Ind>totalMembership</ruleml:Ind>
+              <ruleml:Data xsi:type="xs:nonNegativeInteger" xmlns:xs="http://www.w3.org/2001/XMLSchema">1</ruleml:Data>
+              <ruleml:Data xsi:type="xs:nonNegativeInteger" xmlns:xs="http://www.w3.org/2001/XMLSchema">4</ruleml:Data>
+              <ruleml:Ind>exact</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>strictlyBefore</ruleml:Rel>
+              <ruleml:Var>noticeGiven</ruleml:Var>
+              <ruleml:Var>motion</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>atOrBefore</ruleml:Rel>
+              <ruleml:Var>motion</ruleml:Var>
+              <ruleml:Var>preferencePassed</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>atLeastShare</ruleml:Rel>
+              <ruleml:Var>originVotes</ruleml:Var>
+              <ruleml:Ind>totalMembership</ruleml:Ind>
+              <ruleml:Data xsi:type="xs:nonNegativeInteger" xmlns:xs="http://www.w3.org/2001/XMLSchema">2</ruleml:Data>
+              <ruleml:Data xsi:type="xs:nonNegativeInteger" xmlns:xs="http://www.w3.org/2001/XMLSchema">3</ruleml:Data>
+              <ruleml:Ind>exact</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>validPreference</ruleml:Rel>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:PrescriptiveStatement key="investigation_duty">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>derivedFinding</ruleml:Rel>
+            <ruleml:Ind>preference</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <lrml:Obligation>
+            <ruleml:Atom>
+              <ruleml:Rel>investigationRequired</ruleml:Rel>
+              <ruleml:Var>originHouse</ruleml:Var>
+              <ruleml:Ind>otherHouse</ruleml:Ind>
+              <ruleml:Ind>conductOrCause</ruleml:Ind>
+            </ruleml:Atom>
+          </lrml:Obligation>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:PrescriptiveStatement>
+    <lrml:ConstitutiveStatement key="investigation_rights">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>finding</ruleml:Rel>
+              <ruleml:Var>appearanceOpportunity</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>finding</ruleml:Rel>
+              <ruleml:Var>representationOpportunity</ruleml:Var>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>rightsAvailable</ruleml:Rel>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="removal">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>derivedFinding</ruleml:Rel>
+              <ruleml:Ind>preference</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>houseRelation</ruleml:Rel>
+              <ruleml:Var>investigatingHouse</ruleml:Var>
+              <ruleml:Var>originHouse</ruleml:Var>
+              <ruleml:Ind>otherHouse</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>oneOf</ruleml:Rel>
+              <ruleml:Var>investigationMode</ruleml:Var>
+              <ruleml:Ind>conductedByHouse</ruleml:Ind>
+              <ruleml:Ind>causedByHouse</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>atOrBefore</ruleml:Rel>
+              <ruleml:Var>preferencePassed</ruleml:Var>
+              <ruleml:Var>investigationOpened</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>atOrBefore</ruleml:Rel>
+              <ruleml:Var>investigationOpened</ruleml:Var>
+              <ruleml:Var>investigationCompleted</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>finding</ruleml:Rel>
+              <ruleml:Var>resultedFromInvestigation</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>finding</ruleml:Rel>
+              <ruleml:Var>declaresChargeSustained</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>houseRelation</ruleml:Rel>
+              <ruleml:Var>sustainingHouse</ruleml:Var>
+              <ruleml:Var>investigatingHouse</ruleml:Var>
+              <ruleml:Ind>sameHouse</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>atOrBefore</ruleml:Rel>
+              <ruleml:Var>investigationCompleted</ruleml:Var>
+              <ruleml:Var>sustainingPassed</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>atLeastShare</ruleml:Rel>
+              <ruleml:Var>sustainingVotes</ruleml:Var>
+              <ruleml:Ind>totalMembership</ruleml:Ind>
+              <ruleml:Data xsi:type="xs:nonNegativeInteger" xmlns:xs="http://www.w3.org/2001/XMLSchema">2</ruleml:Data>
+              <ruleml:Data xsi:type="xs:nonNegativeInteger" xmlns:xs="http://www.w3.org/2001/XMLSchema">3</ruleml:Data>
+              <ruleml:Ind>exact</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>removalOnPassageDay</ruleml:Rel>
+            <ruleml:Var>sustainingPassed</ruleml:Var>
+            <ruleml:Ind>investigation_rights</ruleml:Ind>
+            <ruleml:Ind>unresolved</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="expiration">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>expirationCompletion</ruleml:Rel>
+            <ruleml:Var>completedElection</ruleml:Var>
+            <ruleml:Var>expiration</ruleml:Var>
+            <ruleml:Ind>strictlyBefore</ruleml:Ind>
+            <ruleml:Ind>absenceAtOrAfter</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>expirationTimely</ruleml:Rel>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="after_vacancy">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>holdingAfterVacancy</ruleml:Rel>
+            <ruleml:Var>heldElection</ruleml:Var>
+            <ruleml:Var>vacancy</ruleml:Var>
+            <ruleml:Ind>strictlyAfter</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>heldAfterVacancy</ruleml:Rel>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="six_month_cap">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>holdingDeadline</ruleml:Rel>
+            <ruleml:Var>heldElection</ruleml:Var>
+            <ruleml:Var>sixMonthLastDay</ruleml:Var>
+            <ruleml:Data xsi:type="xs:nonNegativeInteger" xmlns:xs="http://www.w3.org/2001/XMLSchema">6</ruleml:Data>
+            <ruleml:Ind>inclusive</ruleml:Ind>
+            <ruleml:Ind>absenceAfter</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>heldByLastDay</ruleml:Rel>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="promptness">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>finding</ruleml:Rel>
+            <ruleml:Var>promptnessAttestation</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>heldAsSoonAsPossible</ruleml:Rel>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="casual_timing">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>derivedFinding</ruleml:Rel>
+              <ruleml:Ind>after_vacancy</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>derivedFinding</ruleml:Rel>
+              <ruleml:Ind>six_month_cap</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>derivedFinding</ruleml:Rel>
+              <ruleml:Ind>promptness</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>casualTimingCompliance</ruleml:Rel>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="casual_term">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>electedAndEntered</ruleml:Rel>
+            <ruleml:Var>electionStatus</ruleml:Var>
+            <ruleml:Var>entry</ruleml:Var>
+            <ruleml:Ind>atOrAfterElection</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>ordinaryTerm</ruleml:Rel>
+            <ruleml:Var>entry</ruleml:Var>
+            <ruleml:Data xsi:type="xs:nonNegativeInteger" xmlns:xs="http://www.w3.org/2001/XMLSchema">5</ruleml:Data>
+            <ruleml:Ind>years</ruleml:Ind>
+            <ruleml:Var>article56Qualification</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

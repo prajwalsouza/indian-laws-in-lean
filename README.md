@@ -1,8 +1,8 @@
 # Indian Laws in Lean
 
-[**Open the Evidence Explorer**](https://prajwalsouza.github.io/indian-laws-in-lean/) · [Try the three-format demo](https://prajwalsouza.github.io/indian-laws-in-lean/#/formats) · [See what we checked](https://prajwalsouza.github.io/indian-laws-in-lean/#/progress)
+[**Open the Evidence Explorer**](https://prajwalsouza.github.io/indian-laws-in-lean/) · [Browse Constitution in three formats](https://prajwalsouza.github.io/indian-laws-in-lean/#/formats) · [See what we checked](https://prajwalsouza.github.io/indian-laws-in-lean/#/progress)
 
-**A work in progress, not legal advice.** This public edition covers parts of **11 articles of the Constitution and one section of the Right to Education Act**. It does not cover the whole Constitution or all Indian laws.
+**A work in progress, not legal advice.** This public edition covers parts of the Constitution and one section of the Right to Education Act. The [live coverage view](https://prajwalsouza.github.io/indian-laws-in-lean/#/progress) and the [three-format index](https://prajwalsouza.github.io/indian-laws-in-lean/#/formats) show what is available. It does not cover the whole Constitution or all Indian laws.
 
 ## What are we doing?
 
@@ -10,7 +10,7 @@ We take a small piece of law and write down the rule, the facts it needs and the
 
 **Try it:** Search for [Article 100](https://prajwalsouza.github.io/indian-laws-in-lean/#/evidence/parliament/100) or type “how many MPs need to be present to vote?” In the example, 54 out of 543 members is not enough to hold an ordinary vote under the default attendance rule. 55 is enough to meet that rule. A tied vote is a separate question: if the presiding officer has not cast the deciding vote, the model says one is needed. This is not a model of how a bill passes through both Houses.
 
-**One rule, three formats.** Pick **Three-format demo** in the sidebar. Akoma Ntoso shows the words on the official page, LegalRuleML shows the conditions we read from them, and Lean checks the answer for the same made-up facts. Try 54 members, 55, or a case where we don't know which rule applies. This is one checked example, not a conversion of the entire collection. [Example files and replay](examples/three-formats/README.md).
+**One rule, three formats.** Pick **Three formats** in the sidebar. For each entry, you can read the words on the official page (Akoma Ntoso), see the conditions we read from them (LegalRuleML), and see the code that checks the answer for the facts we give it (Lean). Every entry says what was checked and what was left out. Try [the Article 100 example](https://prajwalsouza.github.io/indian-laws-in-lean/#/formats/54) with 54 members, 55, or a case where we don’t know which rule applies. [Get the checked files](examples/checked-formats/README.md).
 
 You can also search by a section, a phrase like “late school admission” or a name used in the code. Results point to material already in the explorer. The site does not read a new legal case or run Lean in your browser.
 
@@ -41,7 +41,7 @@ Want to run the checks yourself? Install [Lean 4.19.0](https://github.com/leanpr
 bash scripts/check.sh
 ```
 
-All seven models and their shared support code use Lean’s built-in libraries. To rebuild the HTML after changing the public models, source map or explorer, run `python3 scripts/build_explorer.py`. Add `--check` to test that the HTML matches those inputs.
+The models use Lean’s built-in libraries. The checks verify package links and compile the released models. They do not replay every recorded comparison. To rebuild the HTML after changing the public models, source map or explorer, run `python3 scripts/build_explorer.py`. Add `--check` to test that the HTML matches those inputs.
 
 ## Other work
 

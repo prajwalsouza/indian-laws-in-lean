@@ -1,0 +1,304 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec">
+  <lrml:Comment key="interpretation">These constitutive rules describe conditional evidence assessments of directives. Body formulas for reviewScope and conduct are evaluated in a three-valued evidence profile. A conjunction is no if any operand is no, yes if all are yes, and unknown otherwise. A disjunction is yes if any operand is yes, no if all are no, and unknown otherwise. Scope and conduct are evaluated for one review period. The assessment rules match the resulting values exactly. Statuses are model outputs without findings of legal operativity, enforceability, or real performance.</lrml:Comment>
+  <lrml:Comment key="gaps50">Article 50 asks for steps toward separation in the public services of the State. Evidence that steps were taken, their direction, public-service setting, and their sufficiency concern the same course of conduct. The conduct test ends with the assessment of qualifying steps. Evidence of completed separation remains a separate question. An alternative reading treats public-service coverage as an applicability gate; the projection treats it as part of conduct. The excerpt gives no standard of sufficiency, timetable, or prescribed steps.</lrml:Comment>
+  <lrml:Comment key="gaps51">Article 51 assesses endeavour toward four objects. This projection tests both paired objects in (a), (b), and (c). A holistic appraisal could treat evidence of the paired language together. Each pair can be supported by common conduct. Both (c) inputs concern dealings of organised peoples with one another. Clause (d) concerns encouragement of arbitration for international disputes. The excerpt leaves the exclusivity of arbitration and the fact of any actual settlement open.</lrml:Comment>
+  <lrml:Comment key="meansEvidence">An authority's choice of means, if supplied, is copied as metadata. leftOpen records absence of a supplied choice. Proof of implementation, qualifying endeavour, and any legal mandate requires separate evidence.</lrml:Comment>
+  <lrml:Comment key="sourceGaps">The excerpt supplies no history or judicial readings for Articles 50 and 51. The review period, State-actor status, legal operativity, facts of conduct, and evaluative criteria must be supplied. The competing readings are analytic possibilities, with their authority and resolution open.</lrml:Comment>
+  <lrml:LegalSources>
+    <lrml:LegalSource key="source_art_50" sameAs="articles-50-51.akn.xml#art_50" />
+    <lrml:LegalSource key="source_art_51" sameAs="articles-50-51.akn.xml#art_51" />
+    <lrml:LegalSource key="source_art_51__para_a" sameAs="articles-50-51.akn.xml#art_51__para_a" />
+    <lrml:LegalSource key="source_art_51__para_b" sameAs="articles-50-51.akn.xml#art_51__para_b" />
+    <lrml:LegalSource key="source_art_51__para_c" sameAs="articles-50-51.akn.xml#art_51__para_c" />
+    <lrml:LegalSource key="source_art_51__para_d" sameAs="articles-50-51.akn.xml#art_51__para_d" />
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association key="link_art_50">
+      <lrml:appliesSource keyref="#source_art_50" />
+      <lrml:toTarget keyref="#test_art_50" />
+      <lrml:toTarget keyref="#review_scope" />
+      <lrml:toTarget keyref="#record_means" />
+      <lrml:toTarget keyref="#status_outOfScope" />
+      <lrml:toTarget keyref="#status_scopeUnknown" />
+      <lrml:toTarget keyref="#status_met" />
+      <lrml:toTarget keyref="#status_unmet" />
+      <lrml:toTarget keyref="#status_conductUnknown" />
+    </lrml:Association>
+    <lrml:Association key="link_art_51">
+      <lrml:appliesSource keyref="#source_art_51" />
+      <lrml:toTarget keyref="#review_scope" />
+      <lrml:toTarget keyref="#record_means" />
+      <lrml:toTarget keyref="#status_outOfScope" />
+      <lrml:toTarget keyref="#status_scopeUnknown" />
+      <lrml:toTarget keyref="#status_met" />
+      <lrml:toTarget keyref="#status_unmet" />
+      <lrml:toTarget keyref="#status_conductUnknown" />
+    </lrml:Association>
+    <lrml:Association key="link_art_51__para_a">
+      <lrml:appliesSource keyref="#source_art_51__para_a" />
+      <lrml:toTarget keyref="#test_art_51__para_a" />
+    </lrml:Association>
+    <lrml:Association key="link_art_51__para_b">
+      <lrml:appliesSource keyref="#source_art_51__para_b" />
+      <lrml:toTarget keyref="#test_art_51__para_b" />
+    </lrml:Association>
+    <lrml:Association key="link_art_51__para_c">
+      <lrml:appliesSource keyref="#source_art_51__para_c" />
+      <lrml:toTarget keyref="#test_art_51__para_c" />
+    </lrml:Association>
+    <lrml:Association key="link_art_51__para_d">
+      <lrml:appliesSource keyref="#source_art_51__para_d" />
+      <lrml:toTarget keyref="#test_art_51__para_d" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Statements>
+    <lrml:ConstitutiveStatement key="review_scope">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>evidence</ruleml:Rel>
+              <ruleml:Ind>stateActor</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>evidence</ruleml:Rel>
+              <ruleml:Ind>provisionOperative</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>reviewScope</ruleml:Rel>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="test_art_50">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>evidence</ruleml:Rel>
+              <ruleml:Ind>stepsTaken</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>evidence</ruleml:Rel>
+              <ruleml:Ind>towardJudiciaryExecutiveSeparation</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>evidence</ruleml:Rel>
+              <ruleml:Ind>inStatePublicServices</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>evidence</ruleml:Rel>
+              <ruleml:Ind>qualifiesAsTakingSteps</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>conductValue</ruleml:Rel>
+            <ruleml:Ind>art_50</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="test_art_51__para_a">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>evidence</ruleml:Rel>
+              <ruleml:Ind>promoteInternationalPeace</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>evidence</ruleml:Rel>
+              <ruleml:Ind>promoteInternationalSecurity</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>conductValue</ruleml:Rel>
+            <ruleml:Ind>art_51__para_a</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="test_art_51__para_b">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>evidence</ruleml:Rel>
+              <ruleml:Ind>maintainJustRelationsBetweenNations</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>evidence</ruleml:Rel>
+              <ruleml:Ind>maintainHonourableRelationsBetweenNations</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>conductValue</ruleml:Rel>
+            <ruleml:Ind>art_51__para_b</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="test_art_51__para_c">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>evidence</ruleml:Rel>
+              <ruleml:Ind>fosterRespectForInternationalLawInDealings</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>evidence</ruleml:Rel>
+              <ruleml:Ind>fosterRespectForTreatyObligationsInDealings</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>conductValue</ruleml:Rel>
+            <ruleml:Ind>art_51__para_c</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="test_art_51__para_d">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>evidence</ruleml:Rel>
+            <ruleml:Ind>encourageInternationalDisputeSettlementByArbitration</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>conductValue</ruleml:Rel>
+            <ruleml:Ind>art_51__para_d</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="status_outOfScope">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>reviewScope</ruleml:Rel>
+            <ruleml:Ind>no</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>assessment</ruleml:Rel>
+            <ruleml:Ind>outOfScope</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="status_scopeUnknown">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>reviewScope</ruleml:Rel>
+            <ruleml:Ind>unknown</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>assessment</ruleml:Rel>
+            <ruleml:Ind>scopeUnknown</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="status_met">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>reviewScope</ruleml:Rel>
+              <ruleml:Ind>yes</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>conductValue</ruleml:Rel>
+              <ruleml:Ind>yes</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>assessment</ruleml:Rel>
+            <ruleml:Ind>met</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="status_unmet">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>reviewScope</ruleml:Rel>
+              <ruleml:Ind>yes</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>conductValue</ruleml:Rel>
+              <ruleml:Ind>no</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>assessment</ruleml:Rel>
+            <ruleml:Ind>unmet</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="status_conductUnknown">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>reviewScope</ruleml:Rel>
+              <ruleml:Ind>yes</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>conductValue</ruleml:Rel>
+              <ruleml:Ind>unknown</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>assessment</ruleml:Rel>
+            <ruleml:Ind>conductUnknown</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="record_means">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>inputMeans</ruleml:Rel>
+            <ruleml:Var>m</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>recordedMeans</ruleml:Rel>
+            <ruleml:Var>m</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

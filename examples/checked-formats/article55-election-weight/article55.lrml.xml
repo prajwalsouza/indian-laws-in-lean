@@ -1,0 +1,652 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec">
+  <lrml:Comment key="scope">Article 55 of the supplied 10 September 2026 consolidation, physical PDF pages 57–58. These executable constitutive projections assess obligations or compute consequences from synthetic evidence. The supplied edition and fixture do not establish later legal operation. Missing history and source evidence remain open.</lrml:Comment>
+  <lrml:Comment key="evidence">Practicability, the election system used, ballot secrecy, relevant publication, and completeness of preceding census history require evidence. Population figures for the relevant jurisdictions and the official elected-seat weight basis require dated evidence. Zero denominators yield no computed weight. Quota, transfer, validity, and tie rules are outside these projections.</lrml:Comment>
+  <lrml:Comment key="competing-denominators">Competing readings for the elected-member denominators are the people on the electoral roll and the official elective-seat basis, which can differ with vacancies. The supplied Lean schedule uses a separately verified elective-seat basis. This XML projects the formulas on supplied denominators; it does not resolve a real vacancy or the authoritative basis.</lrml:Comment>
+  <lrml:Comment key="competing-census">The fixture orders censuses by taking and uses publication of the relevant figures of the first census taken after 2026 to lift the freeze. A later census published earlier does not lift it. The fixture treats taking as strictly before the election cutoff and publication at the cutoff as sufficient. These are scoped readings; incomplete history, tied taking order and uncertain publication are open evidence questions.</lrml:Comment>
+  <lrml:Comment key="execution">The given predicate supplies the ordered evidence arguments named by its variables. Each head computes the stated outcome. The local if function selects exactly one branch; comparison, date, and three-valued operations are interpreted by the scoped verification runner used for this release. Publication findings remain three-valued until evidence resolves them.</lrml:Comment>
+  <lrml:LegalReferences>
+    <lrml:LegalReference refersTo="ref_uniformity" refID="article55.akn.xml#art_55__1" />
+    <lrml:LegalReference refersTo="ref_assembly_base" refID="article55.akn.xml#art_55__2__a" />
+    <lrml:LegalReference refersTo="ref_assembly_increment" refID="article55.akn.xml#art_55__2__b" />
+    <lrml:LegalReference refersTo="ref_parliament" refID="article55.akn.xml#art_55__2__c" />
+    <lrml:LegalReference refersTo="ref_procedure" refID="article55.akn.xml#art_55__3" />
+    <lrml:LegalReference refersTo="ref_explanation" refID="article55.akn.xml#art_55__explanation" />
+    <lrml:LegalReference refersTo="ref_proviso" refID="article55.akn.xml#art_55__explanation__proviso" />
+  </lrml:LegalReferences>
+  <lrml:Associations>
+    <lrml:Association key="link_uniformity-duty">
+      <lrml:appliesSource keyref="#ref_uniformity" />
+      <lrml:toTarget keyref="#uniformity-duty" />
+    </lrml:Association>
+    <lrml:Association key="link_procedure-conforms">
+      <lrml:appliesSource keyref="#ref_procedure" />
+      <lrml:toTarget keyref="#procedure-conforms" />
+    </lrml:Association>
+    <lrml:Association key="link_assembly-base-votes">
+      <lrml:appliesSource keyref="#ref_assembly_base" />
+      <lrml:toTarget keyref="#assembly-base-votes" />
+    </lrml:Association>
+    <lrml:Association key="link_assembly-member-votes">
+      <lrml:appliesSource keyref="#ref_assembly_base" />
+      <lrml:appliesSource keyref="#ref_assembly_increment" />
+      <lrml:toTarget keyref="#assembly-member-votes" />
+    </lrml:Association>
+    <lrml:Association key="link_parliament-member-votes">
+      <lrml:appliesSource keyref="#ref_parliament" />
+      <lrml:toTarget keyref="#parliament-member-votes" />
+    </lrml:Association>
+    <lrml:Association key="link_applicable-census">
+      <lrml:appliesSource keyref="#ref_explanation" />
+      <lrml:appliesSource keyref="#ref_proviso" />
+      <lrml:toTarget keyref="#applicable-census" />
+    </lrml:Association>
+    <lrml:Association key="link_apply-census-proviso">
+      <lrml:appliesSource keyref="#ref_proviso" />
+      <lrml:toTarget keyref="#apply-census-proviso" />
+    </lrml:Association>
+    <lrml:Association key="link_first-census-publication-gate">
+      <lrml:appliesSource keyref="#ref_explanation" />
+      <lrml:appliesSource keyref="#ref_proviso" />
+      <lrml:toTarget keyref="#first-census-publication-gate" />
+    </lrml:Association>
+    <lrml:Association key="link_relevant-publication-by">
+      <lrml:appliesSource keyref="#ref_explanation" />
+      <lrml:appliesSource keyref="#ref_proviso" />
+      <lrml:toTarget keyref="#relevant-publication-by" />
+    </lrml:Association>
+    <lrml:Association key="link_publication-gate-outcome">
+      <lrml:appliesSource keyref="#ref_explanation" />
+      <lrml:appliesSource keyref="#ref_proviso" />
+      <lrml:toTarget keyref="#publication-gate-outcome" />
+    </lrml:Association>
+    <lrml:Association key="link_select-fallback-census">
+      <lrml:appliesSource keyref="#ref_proviso" />
+      <lrml:toTarget keyref="#select-fallback-census" />
+    </lrml:Association>
+    <lrml:Association key="link_unique-fallback-outcome">
+      <lrml:appliesSource keyref="#ref_proviso" />
+      <lrml:toTarget keyref="#unique-fallback-outcome" />
+    </lrml:Association>
+    <lrml:Association key="link_ordinary-census-outcome">
+      <lrml:appliesSource keyref="#ref_explanation" />
+      <lrml:toTarget keyref="#ordinary-census-outcome" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Statements>
+    <lrml:ConstitutiveStatement key="uniformity-duty">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>given</ruleml:Rel>
+            <ruleml:Var>uniformity-achieved</ruleml:Var>
+            <ruleml:Var>further-uniformity-practicable</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>uniformity-duty</ruleml:Rel>
+            <ruleml:Expr>
+              <ruleml:Fun>finding-or</ruleml:Fun>
+              <ruleml:Var>uniformity-achieved</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun>finding-not</ruleml:Fun>
+                <ruleml:Var>further-uniformity-practicable</ruleml:Var>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="procedure-conforms">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>given</ruleml:Rel>
+            <ruleml:Var>system-used</ruleml:Var>
+            <ruleml:Var>secret-ballot</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>procedure-conforms</ruleml:Rel>
+            <ruleml:Expr>
+              <ruleml:Fun>finding-and</ruleml:Fun>
+              <ruleml:Expr>
+                <ruleml:Fun>voting-system-finding</ruleml:Fun>
+                <ruleml:Var>system-used</ruleml:Var>
+                <ruleml:Ind>proportional-representation-by-single-transferable-vote</ruleml:Ind>
+              </ruleml:Expr>
+              <ruleml:Var>secret-ballot</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="assembly-base-votes">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>given</ruleml:Rel>
+            <ruleml:Var>population</ruleml:Var>
+            <ruleml:Var>elected-members</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>assembly-base-votes</ruleml:Rel>
+            <ruleml:Expr>
+              <ruleml:Fun>floor-divide</ruleml:Fun>
+              <ruleml:Expr>
+                <ruleml:Fun>floor-divide</ruleml:Fun>
+                <ruleml:Var>population</ruleml:Var>
+                <ruleml:Var>elected-members</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Ind>1000</ruleml:Ind>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="assembly-member-votes">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>given</ruleml:Rel>
+            <ruleml:Var>population</ruleml:Var>
+            <ruleml:Var>elected-members</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>assembly-member-votes</ruleml:Rel>
+            <ruleml:Expr>
+              <ruleml:Fun>if</ruleml:Fun>
+              <ruleml:Expr>
+                <ruleml:Fun>equal</ruleml:Fun>
+                <ruleml:Var>elected-members</ruleml:Var>
+                <ruleml:Ind>0</ruleml:Ind>
+              </ruleml:Expr>
+              <ruleml:Ind>undefined</ruleml:Ind>
+              <ruleml:Expr>
+                <ruleml:Fun>add</ruleml:Fun>
+                <ruleml:Expr>
+                  <ruleml:Fun>assembly-base-votes</ruleml:Fun>
+                  <ruleml:Var>population</ruleml:Var>
+                  <ruleml:Var>elected-members</ruleml:Var>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun>if</ruleml:Fun>
+                  <ruleml:Expr>
+                    <ruleml:Fun>ge</ruleml:Fun>
+                    <ruleml:Expr>
+                      <ruleml:Fun>remainder</ruleml:Fun>
+                      <ruleml:Expr>
+                        <ruleml:Fun>floor-divide</ruleml:Fun>
+                        <ruleml:Var>population</ruleml:Var>
+                        <ruleml:Var>elected-members</ruleml:Var>
+                      </ruleml:Expr>
+                      <ruleml:Ind>1000</ruleml:Ind>
+                    </ruleml:Expr>
+                    <ruleml:Ind>500</ruleml:Ind>
+                  </ruleml:Expr>
+                  <ruleml:Ind>1</ruleml:Ind>
+                  <ruleml:Ind>0</ruleml:Ind>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="parliament-member-votes">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>given</ruleml:Rel>
+            <ruleml:Var>assembly-votes</ruleml:Var>
+            <ruleml:Var>elected-members-of-both-houses</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>parliament-member-votes</ruleml:Rel>
+            <ruleml:Expr>
+              <ruleml:Fun>if</ruleml:Fun>
+              <ruleml:Expr>
+                <ruleml:Fun>equal</ruleml:Fun>
+                <ruleml:Var>elected-members-of-both-houses</ruleml:Var>
+                <ruleml:Ind>0</ruleml:Ind>
+              </ruleml:Expr>
+              <ruleml:Ind>undefined</ruleml:Ind>
+              <ruleml:Expr>
+                <ruleml:Fun>add</ruleml:Fun>
+                <ruleml:Expr>
+                  <ruleml:Fun>floor-divide</ruleml:Fun>
+                  <ruleml:Var>assembly-votes</ruleml:Var>
+                  <ruleml:Var>elected-members-of-both-houses</ruleml:Var>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun>if</ruleml:Fun>
+                  <ruleml:Expr>
+                    <ruleml:Fun>gt</ruleml:Fun>
+                    <ruleml:Expr>
+                      <ruleml:Fun>multiply</ruleml:Fun>
+                      <ruleml:Ind>2</ruleml:Ind>
+                      <ruleml:Expr>
+                        <ruleml:Fun>remainder</ruleml:Fun>
+                        <ruleml:Var>assembly-votes</ruleml:Var>
+                        <ruleml:Var>elected-members-of-both-houses</ruleml:Var>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                    <ruleml:Var>elected-members-of-both-houses</ruleml:Var>
+                  </ruleml:Expr>
+                  <ruleml:Ind>1</ruleml:Ind>
+                  <ruleml:Ind>0</ruleml:Ind>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="applicable-census">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>given</ruleml:Rel>
+            <ruleml:Var>census-history</ruleml:Var>
+            <ruleml:Var>election-cutoff</ruleml:Var>
+            <ruleml:Var>complete-history</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>applicable-census</ruleml:Rel>
+            <ruleml:Expr>
+              <ruleml:Fun>if</ruleml:Fun>
+              <ruleml:Expr>
+                <ruleml:Fun>equal</ruleml:Fun>
+                <ruleml:Var>complete-history</ruleml:Var>
+                <ruleml:Ind>yes</ruleml:Ind>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun>apply-census-proviso</ruleml:Fun>
+                <ruleml:Expr>
+                  <ruleml:Fun>taken-before</ruleml:Fun>
+                  <ruleml:Var>census-history</ruleml:Var>
+                  <ruleml:Var>election-cutoff</ruleml:Var>
+                </ruleml:Expr>
+                <ruleml:Var>election-cutoff</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun>issue</ruleml:Fun>
+                <ruleml:Ind>censusHistoryUnresolved</ruleml:Ind>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="apply-census-proviso">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>given</ruleml:Rel>
+            <ruleml:Var>preceding</ruleml:Var>
+            <ruleml:Var>election-cutoff</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>apply-census-proviso</ruleml:Rel>
+            <ruleml:Expr>
+              <ruleml:Fun>first-census-publication-gate</ruleml:Fun>
+              <ruleml:Var>preceding</ruleml:Var>
+              <ruleml:Var>election-cutoff</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun>earliest-taking</ruleml:Fun>
+                <ruleml:Expr>
+                  <ruleml:Fun>taken-after-year</ruleml:Fun>
+                  <ruleml:Var>preceding</ruleml:Var>
+                  <ruleml:Ind>2026</ruleml:Ind>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="first-census-publication-gate">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>given</ruleml:Rel>
+            <ruleml:Var>preceding</ruleml:Var>
+            <ruleml:Var>election-cutoff</ruleml:Var>
+            <ruleml:Var>first-after-year</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>first-census-publication-gate</ruleml:Rel>
+            <ruleml:Expr>
+              <ruleml:Fun>if</ruleml:Fun>
+              <ruleml:Expr>
+                <ruleml:Fun>empty</ruleml:Fun>
+                <ruleml:Var>first-after-year</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun>select-fallback-census</ruleml:Fun>
+                <ruleml:Var>preceding</ruleml:Var>
+                <ruleml:Ind>1971</ruleml:Ind>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun>if</ruleml:Fun>
+                <ruleml:Expr>
+                  <ruleml:Fun>singleton</ruleml:Fun>
+                  <ruleml:Var>first-after-year</ruleml:Var>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun>publication-gate-outcome</ruleml:Fun>
+                  <ruleml:Var>preceding</ruleml:Var>
+                  <ruleml:Var>election-cutoff</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun>relevant-publication-by</ruleml:Fun>
+                    <ruleml:Expr>
+                      <ruleml:Fun>first</ruleml:Fun>
+                      <ruleml:Var>first-after-year</ruleml:Var>
+                    </ruleml:Expr>
+                    <ruleml:Var>election-cutoff</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun>issue</ruleml:Fun>
+                  <ruleml:Ind>censusOrderUnresolved</ruleml:Ind>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="relevant-publication-by">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>given</ruleml:Rel>
+            <ruleml:Var>census</ruleml:Var>
+            <ruleml:Var>election-cutoff</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>relevant-publication-by</ruleml:Rel>
+            <ruleml:Expr>
+              <ruleml:Fun>if</ruleml:Fun>
+              <ruleml:Expr>
+                <ruleml:Fun>equal</ruleml:Fun>
+                <ruleml:Expr>
+                  <ruleml:Fun>publication-kind</ruleml:Fun>
+                  <ruleml:Var>census</ruleml:Var>
+                </ruleml:Expr>
+                <ruleml:Ind>publishedAt</ruleml:Ind>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun>if</ruleml:Fun>
+                <ruleml:Expr>
+                  <ruleml:Fun>instant-before</ruleml:Fun>
+                  <ruleml:Expr>
+                    <ruleml:Fun>publication-instant</ruleml:Fun>
+                    <ruleml:Var>census</ruleml:Var>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun>taking-instant</ruleml:Fun>
+                    <ruleml:Var>census</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+                <ruleml:Ind>unknown</ruleml:Ind>
+                <ruleml:Expr>
+                  <ruleml:Fun>if</ruleml:Fun>
+                  <ruleml:Expr>
+                    <ruleml:Fun>instant-before</ruleml:Fun>
+                    <ruleml:Var>election-cutoff</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun>publication-instant</ruleml:Fun>
+                      <ruleml:Var>census</ruleml:Var>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                  <ruleml:Ind>no</ruleml:Ind>
+                  <ruleml:Ind>yes</ruleml:Ind>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun>if</ruleml:Fun>
+                <ruleml:Expr>
+                  <ruleml:Fun>equal</ruleml:Fun>
+                  <ruleml:Expr>
+                    <ruleml:Fun>publication-kind</ruleml:Fun>
+                    <ruleml:Var>census</ruleml:Var>
+                  </ruleml:Expr>
+                  <ruleml:Ind>unpublishedThrough</ruleml:Ind>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun>if</ruleml:Fun>
+                  <ruleml:Expr>
+                    <ruleml:Fun>instant-before</ruleml:Fun>
+                    <ruleml:Expr>
+                      <ruleml:Fun>publication-instant</ruleml:Fun>
+                      <ruleml:Var>census</ruleml:Var>
+                    </ruleml:Expr>
+                    <ruleml:Var>election-cutoff</ruleml:Var>
+                  </ruleml:Expr>
+                  <ruleml:Ind>unknown</ruleml:Ind>
+                  <ruleml:Ind>no</ruleml:Ind>
+                </ruleml:Expr>
+                <ruleml:Ind>unknown</ruleml:Ind>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="publication-gate-outcome">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>given</ruleml:Rel>
+            <ruleml:Var>preceding</ruleml:Var>
+            <ruleml:Var>election-cutoff</ruleml:Var>
+            <ruleml:Var>first-publication-finding</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>publication-gate-outcome</ruleml:Rel>
+            <ruleml:Expr>
+              <ruleml:Fun>if</ruleml:Fun>
+              <ruleml:Expr>
+                <ruleml:Fun>equal</ruleml:Fun>
+                <ruleml:Var>first-publication-finding</ruleml:Var>
+                <ruleml:Ind>yes</ruleml:Ind>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun>ordinary-census-outcome</ruleml:Fun>
+                <ruleml:Var>preceding</ruleml:Var>
+                <ruleml:Var>election-cutoff</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun>latest-taking</ruleml:Fun>
+                  <ruleml:Expr>
+                    <ruleml:Fun>with-publication-finding</ruleml:Fun>
+                    <ruleml:Var>preceding</ruleml:Var>
+                    <ruleml:Var>election-cutoff</ruleml:Var>
+                    <ruleml:Ind>yes</ruleml:Ind>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun>if</ruleml:Fun>
+                <ruleml:Expr>
+                  <ruleml:Fun>equal</ruleml:Fun>
+                  <ruleml:Var>first-publication-finding</ruleml:Var>
+                  <ruleml:Ind>no</ruleml:Ind>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun>select-fallback-census</ruleml:Fun>
+                  <ruleml:Var>preceding</ruleml:Var>
+                  <ruleml:Ind>1971</ruleml:Ind>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun>issue</ruleml:Fun>
+                  <ruleml:Ind>publicationUnresolved</ruleml:Ind>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="select-fallback-census">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>given</ruleml:Rel>
+            <ruleml:Var>preceding</ruleml:Var>
+            <ruleml:Var>fallback-year</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>select-fallback-census</ruleml:Rel>
+            <ruleml:Expr>
+              <ruleml:Fun>unique-fallback-outcome</ruleml:Fun>
+              <ruleml:Expr>
+                <ruleml:Fun>taken-in-year</ruleml:Fun>
+                <ruleml:Var>preceding</ruleml:Var>
+                <ruleml:Var>fallback-year</ruleml:Var>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="unique-fallback-outcome">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>given</ruleml:Rel>
+            <ruleml:Var>fallback-matches</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>unique-fallback-outcome</ruleml:Rel>
+            <ruleml:Expr>
+              <ruleml:Fun>if</ruleml:Fun>
+              <ruleml:Expr>
+                <ruleml:Fun>singleton</ruleml:Fun>
+                <ruleml:Var>fallback-matches</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun>selected</ruleml:Fun>
+                <ruleml:Expr>
+                  <ruleml:Fun>first</ruleml:Fun>
+                  <ruleml:Var>fallback-matches</ruleml:Var>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun>issue</ruleml:Fun>
+                <ruleml:Ind>census1971Unresolved</ruleml:Ind>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="ordinary-census-outcome">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>given</ruleml:Rel>
+            <ruleml:Var>preceding</ruleml:Var>
+            <ruleml:Var>election-cutoff</ruleml:Var>
+            <ruleml:Var>latest-published</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>ordinary-census-outcome</ruleml:Rel>
+            <ruleml:Expr>
+              <ruleml:Fun>if</ruleml:Fun>
+              <ruleml:Expr>
+                <ruleml:Fun>singleton</ruleml:Fun>
+                <ruleml:Var>latest-published</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun>if</ruleml:Fun>
+                <ruleml:Expr>
+                  <ruleml:Fun>empty</ruleml:Fun>
+                  <ruleml:Expr>
+                    <ruleml:Fun>taken-at-or-after</ruleml:Fun>
+                    <ruleml:Expr>
+                      <ruleml:Fun>with-publication-finding</ruleml:Fun>
+                      <ruleml:Var>preceding</ruleml:Var>
+                      <ruleml:Var>election-cutoff</ruleml:Var>
+                      <ruleml:Ind>unknown</ruleml:Ind>
+                    </ruleml:Expr>
+                    <ruleml:Expr>
+                      <ruleml:Fun>first</ruleml:Fun>
+                      <ruleml:Var>latest-published</ruleml:Var>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun>selected</ruleml:Fun>
+                  <ruleml:Expr>
+                    <ruleml:Fun>first</ruleml:Fun>
+                    <ruleml:Var>latest-published</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun>issue</ruleml:Fun>
+                  <ruleml:Ind>publicationUnresolved</ruleml:Ind>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun>if</ruleml:Fun>
+                <ruleml:Expr>
+                  <ruleml:Fun>empty</ruleml:Fun>
+                  <ruleml:Var>latest-published</ruleml:Var>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun>if</ruleml:Fun>
+                  <ruleml:Expr>
+                    <ruleml:Fun>empty</ruleml:Fun>
+                    <ruleml:Expr>
+                      <ruleml:Fun>with-publication-finding</ruleml:Fun>
+                      <ruleml:Var>preceding</ruleml:Var>
+                      <ruleml:Var>election-cutoff</ruleml:Var>
+                      <ruleml:Ind>unknown</ruleml:Ind>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun>issue</ruleml:Fun>
+                    <ruleml:Ind>noPublishedPrecedingCensus</ruleml:Ind>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun>issue</ruleml:Fun>
+                    <ruleml:Ind>publicationUnresolved</ruleml:Ind>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun>issue</ruleml:Fun>
+                  <ruleml:Ind>censusOrderUnresolved</ruleml:Ind>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

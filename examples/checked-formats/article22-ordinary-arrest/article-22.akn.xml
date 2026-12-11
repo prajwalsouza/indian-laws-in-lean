@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <portion includedIn="#official-pdf">
+    <meta>
+      <identification source="#project">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/main" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution" />
+          <FRBRdate date="1949-11-26" name="adoption" />
+          <FRBRauthor href="#constituent-assembly" />
+          <FRBRcountry value="in" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/main" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10" />
+          <FRBRdate date="2026-09-10" name="source-consolidation" />
+          <FRBRauthor href="#legislative-department" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/portion/Article22.xml" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10" />
+          <FRBRdate date="2026-12-11" name="excerpt-encoded" />
+          <FRBRauthor href="#project" />
+          <FRBRformat value="application/xml" />
+        </FRBRManifestation>
+      </identification>
+      <references source="#project">
+        <original eId="official-pdf" href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=42" showAs="Supplied extraction of the Legislative Department consolidation, 10 September 2026, PDF pp. 42–43" />
+        <TLCOrganization eId="project" href="urn:indian-laws:article22:xml-projection" showAs="Article 22 XML projection" />
+        <TLCOrganization eId="constituent-assembly" href="https://sansad.in/" showAs="Constituent Assembly of India" />
+        <TLCOrganization eId="legislative-department" href="https://www.legislative.gov.in/" showAs="Legislative Department, Government of India" />
+      </references>
+    </meta>
+    <portionBody>
+      <article eId="art_22__2026_09_10">
+        <num>22.</num>
+        <heading>Protection against arrest and detention in certain cases.—</heading>
+        <paragraph eId="art_22__2026_09_10__clause_1">
+          <num>(1)</num>
+          <content>
+            <p><span eId="art_22__2026_09_10__clause_1__grounds">No person who is arrested shall be detained in custody without being informed, as soon as may be, of the grounds for such arrest</span>
+              <span eId="art_22__2026_09_10__clause_1__counsel">nor shall he be denied the right to consult, and to be defended by, a legal practitioner of his choice.</span></p>
+          </content>
+        </paragraph>
+        <paragraph eId="art_22__2026_09_10__clause_2">
+          <num>(2)</num>
+          <content>
+            <p><span eId="art_22__2026_09_10__clause_2__production">Every person who is arrested and detained in custody shall be produced before the nearest magistrate within a period of twenty-four hours of such arrest</span>
+              <span eId="art_22__2026_09_10__clause_2__journey">excluding the time necessary for the journey from the place of arrest to the court of the magistrate</span>
+              <span eId="art_22__2026_09_10__clause_2__authority">and no such person shall be detained in custody beyond the said period without the authority of a magistrate.</span></p>
+          </content>
+        </paragraph>
+        <paragraph eId="art_22__2026_09_10__clause_3">
+          <num>(3)</num>
+          <intro>
+            <p eId="art_22__2026_09_10__clause_3__scope">Nothing in clauses (1) and (2) shall apply—</p>
+          </intro>
+          <subparagraph eId="art_22__2026_09_10__clause_3__a">
+            <num>(a)</num>
+            <content>
+              <p>to any person who for the time being is an enemy alien; or</p>
+            </content>
+          </subparagraph>
+          <subparagraph eId="art_22__2026_09_10__clause_3__b">
+            <num>(b)</num>
+            <content>
+              <p>to any person who is arrested or detained under any law providing for preventive detention.</p>
+            </content>
+          </subparagraph>
+        </paragraph>
+      </article>
+    </portionBody>
+  </portion>
+</akomaNtoso>

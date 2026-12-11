@@ -228,3 +228,6 @@ th, td { text-align: left; vertical-align: top; padding: var(--sp-2) var(--sp-3)
 .format-step p { margin: var(--sp-2) 0; }
 .format-step summary { color: var(--link-ink); cursor: pointer; }
 .format-step pre { max-height: 18rem; white-space: pre; overflow: auto; }
+#checked-format-search { display:block; min-width:min(100%, 20rem); box-sizing:border-box; margin:.45rem 0 1rem; padding:.55rem .65rem; font:inherit; color:inherit; background:transparent; border:1px solid currentColor; border-radius:.4rem; }
+#checked-format-results .format-step { margin: .55rem 0; }
+#checked-format-results .format-step h3 { margin-top: .2rem; }

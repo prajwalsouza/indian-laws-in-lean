@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <portion includedIn="#official-pdf">
+    <meta>
+      <identification source="#project">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/main" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution" />
+          <FRBRdate date="1949-11-26" name="adoption" />
+          <FRBRauthor href="#constituent-assembly" />
+          <FRBRcountry value="in" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/main" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10" />
+          <FRBRdate date="2026-09-10" name="source-consolidation" />
+          <FRBRauthor href="#legislative-department" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/portion/Article6.xml" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10" />
+          <FRBRdate date="2026-12-10" name="excerpt-encoded" />
+          <FRBRauthor href="#project" />
+          <FRBRformat value="application/xml" />
+        </FRBRManifestation>
+      </identification>
+      <references source="#project">
+        <original eId="official-pdf" href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=35" showAs="Legislative Department consolidation, 10 September 2026; supplied extraction" />
+        <TLCOrganization eId="project" href="urn:indian-laws:isolated-xml-catchup:2026-12-10" showAs="Isolated XML catch-up projection" />
+        <TLCOrganization eId="constituent-assembly" href="https://sansad.in/" showAs="Constituent Assembly of India" />
+        <TLCOrganization eId="legislative-department" href="https://www.legislative.gov.in/" showAs="Legislative Department, Government of India" />
+      </references>
+    </meta>
+    <portionBody>
+      <article eId="art_6__2026_09_10">
+        <num>6.</num>
+        <heading>Rights of citizenship of certain persons who have migrated to India from Pakistan.—</heading>
+        <paragraph eId="art_6__2026_09_10__chapeau">
+          <content>
+            <p>Notwithstanding anything in article 5, a person who has migrated to the territory of India from the territory now included in Pakistan shall be deemed to be a citizen of India at the commencement of this Constitution if—</p>
+          </content>
+        </paragraph>
+        <paragraph eId="art_6__2026_09_10__a">
+          <num>(a)</num>
+          <content>
+            <p>he or either of his parents or any of his grand-parents was born in India as defined in the Government of India Act, 1935 (as originally enacted); and</p>
+          </content>
+        </paragraph>
+        <paragraph eId="art_6__2026_09_10__b_i">
+          <num>(b)(i)</num>
+          <content>
+            <p>in the case where such person has so migrated before the nineteenth day of July, 1948, he has been ordinarily resident in the territory of India since the date of his migration, or</p>
+          </content>
+        </paragraph>
+        <paragraph eId="art_6__2026_09_10__b_ii">
+          <num>(ii)</num>
+          <content>
+            <p>in the case where such person has so migrated on or after the nineteenth day of July, 1948, he has been registered as a citizen of India by an officer appointed in that behalf by the Government of the Dominion of India on an application made by him therefor to such officer before the commencement of this Constitution in the form and manner prescribed by that Government:</p>
+          </content>
+        </paragraph>
+        <paragraph eId="art_6__2026_09_10__proviso">
+          <content>
+            <p>Provided that no person shall be so registered unless he has been resident in the territory of India for at least six months immediately preceding the date of his application.</p>
+          </content>
+        </paragraph>
+      </article>
+    </portionBody>
+  </portion>
+</akomaNtoso>

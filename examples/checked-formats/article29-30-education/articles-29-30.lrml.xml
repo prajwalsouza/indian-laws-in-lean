@@ -1,0 +1,664 @@
+<?xml version='1.0' encoding='utf-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <lrml:LegalSources>
+    <lrml:LegalSource key="art_29__2026_09_10__clause_1" sameAs="articles-29-30.akn.xml#art_29__2026_09_10__clause_1" />
+    <lrml:LegalSource key="art_29__2026_09_10__clause_1__citizens_residence" sameAs="articles-29-30.akn.xml#art_29__2026_09_10__clause_1__citizens_residence" />
+    <lrml:LegalSource key="art_29__2026_09_10__clause_1__distinct_feature" sameAs="articles-29-30.akn.xml#art_29__2026_09_10__clause_1__distinct_feature" />
+    <lrml:LegalSource key="art_29__2026_09_10__clause_1__conservation" sameAs="articles-29-30.akn.xml#art_29__2026_09_10__clause_1__conservation" />
+    <lrml:LegalSource key="art_29__2026_09_10__clause_2" sameAs="articles-29-30.akn.xml#art_29__2026_09_10__clause_2" />
+    <lrml:LegalSource key="art_29__2026_09_10__clause_2__citizen_admission" sameAs="articles-29-30.akn.xml#art_29__2026_09_10__clause_2__citizen_admission" />
+    <lrml:LegalSource key="art_29__2026_09_10__clause_2__state_support" sameAs="articles-29-30.akn.xml#art_29__2026_09_10__clause_2__state_support" />
+    <lrml:LegalSource key="art_29__2026_09_10__clause_2__grounds" sameAs="articles-29-30.akn.xml#art_29__2026_09_10__clause_2__grounds" />
+    <lrml:LegalSource key="art_30__2026_09_10__clause_1" sameAs="articles-29-30.akn.xml#art_30__2026_09_10__clause_1" />
+    <lrml:LegalSource key="art_30__2026_09_10__clause_1__minority_bases" sameAs="articles-29-30.akn.xml#art_30__2026_09_10__clause_1__minority_bases" />
+    <lrml:LegalSource key="art_30__2026_09_10__clause_1__educational_choice" sameAs="articles-29-30.akn.xml#art_30__2026_09_10__clause_1__educational_choice" />
+    <lrml:LegalSource key="art_30__2026_09_10__clause_1A__note_1" sameAs="articles-29-30.akn.xml#art_30__2026_09_10__clause_1A__note_1" />
+    <lrml:LegalSource key="art_30__2026_09_10__clause_1A__effective_date" sameAs="articles-29-30.akn.xml#art_30__2026_09_10__clause_1A__effective_date" />
+    <lrml:LegalSource key="art_30__2026_09_10__clause_1A" sameAs="articles-29-30.akn.xml#art_30__2026_09_10__clause_1A" />
+    <lrml:LegalSource key="art_30__2026_09_10__clause_1A__acquisition_law" sameAs="articles-29-30.akn.xml#art_30__2026_09_10__clause_1A__acquisition_law" />
+    <lrml:LegalSource key="art_30__2026_09_10__clause_1A__institution_property" sameAs="articles-29-30.akn.xml#art_30__2026_09_10__clause_1A__institution_property" />
+    <lrml:LegalSource key="art_30__2026_09_10__clause_1A__amount" sameAs="articles-29-30.akn.xml#art_30__2026_09_10__clause_1A__amount" />
+    <lrml:LegalSource key="art_30__2026_09_10__clause_1A__preservation" sameAs="articles-29-30.akn.xml#art_30__2026_09_10__clause_1A__preservation" />
+    <lrml:LegalSource key="art_30__2026_09_10__clause_2" sameAs="articles-29-30.akn.xml#art_30__2026_09_10__clause_2" />
+    <lrml:LegalSource key="art_30__2026_09_10__clause_2__aid" sameAs="articles-29-30.akn.xml#art_30__2026_09_10__clause_2__aid" />
+    <lrml:LegalSource key="art_30__2026_09_10__clause_2__management_ground" sameAs="articles-29-30.akn.xml#art_30__2026_09_10__clause_2__management_ground" />
+    <lrml:LegalSource key="art_30__2026_09_10__clause_2__minority_bases" sameAs="articles-29-30.akn.xml#art_30__2026_09_10__clause_2__minority_bases" />
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_29__2026_09_10__clause_1" />
+      <lrml:toTarget keyref="#a29-1-conservation" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_29__2026_09_10__clause_1__citizens_residence" />
+      <lrml:toTarget keyref="#a29-1-conservation" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_29__2026_09_10__clause_1__distinct_feature" />
+      <lrml:toTarget keyref="#a29-1-conservation" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_29__2026_09_10__clause_1__conservation" />
+      <lrml:toTarget keyref="#a29-1-conservation" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_29__2026_09_10__clause_2" />
+      <lrml:toTarget keyref="#a29-2-admission" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_29__2026_09_10__clause_2__citizen_admission" />
+      <lrml:toTarget keyref="#a29-2-admission" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_29__2026_09_10__clause_2__state_support" />
+      <lrml:toTarget keyref="#a29-2-admission" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_29__2026_09_10__clause_2__grounds" />
+      <lrml:toTarget keyref="#a29-2-admission" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_30__2026_09_10__clause_1" />
+      <lrml:toTarget keyref="#a30-1-education" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_30__2026_09_10__clause_1__minority_bases" />
+      <lrml:toTarget keyref="#a30-1-education" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_30__2026_09_10__clause_1__educational_choice" />
+      <lrml:toTarget keyref="#a30-1-education" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_30__2026_09_10__clause_1A__note_1" />
+      <lrml:toTarget keyref="#a30-1a-timing" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_30__2026_09_10__clause_1A__effective_date" />
+      <lrml:toTarget keyref="#a30-1a-timing" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_30__2026_09_10__clause_1A" />
+      <lrml:toTarget keyref="#a30-1a-acquisition" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_30__2026_09_10__clause_1A__acquisition_law" />
+      <lrml:toTarget keyref="#a30-1a-acquisition" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_30__2026_09_10__clause_1A__institution_property" />
+      <lrml:toTarget keyref="#a30-1a-acquisition" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_30__2026_09_10__clause_1A__amount" />
+      <lrml:toTarget keyref="#a30-1a-acquisition" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_30__2026_09_10__clause_1A__preservation" />
+      <lrml:toTarget keyref="#a30-1a-acquisition" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_30__2026_09_10__clause_1__minority_bases" />
+      <lrml:toTarget keyref="#a30-1a-acquisition" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_30__2026_09_10__clause_1A__note_1" />
+      <lrml:toTarget keyref="#a30-1a-acquisition" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_30__2026_09_10__clause_1A__effective_date" />
+      <lrml:toTarget keyref="#a30-1a-acquisition" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_30__2026_09_10__clause_2" />
+      <lrml:toTarget keyref="#a30-2-aid" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_30__2026_09_10__clause_2__aid" />
+      <lrml:toTarget keyref="#a30-2-aid" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_30__2026_09_10__clause_2__management_ground" />
+      <lrml:toTarget keyref="#a30-2-aid" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_30__2026_09_10__clause_2__minority_bases" />
+      <lrml:toTarget keyref="#a30-2-aid" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Statements key="articles-29-30-2026-09-10">
+    <lrml:ConstitutiveStatement key="a29-1-conservation">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles-29-30:a29-1-conservation-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>sectionOfCitizens</ruleml:Var>
+            <ruleml:Var>residesInIndia</ruleml:Var>
+            <ruleml:Var>distinctLanguageOfItsOwn</ruleml:Var>
+            <ruleml:Var>distinctScriptOfItsOwn</ruleml:Var>
+            <ruleml:Var>distinctCultureOfItsOwn</ruleml:Var>
+            <ruleml:Var>feature</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles-29-30:a29-1-conservation-outcomes" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+              <ruleml:Var>sectionOfCitizens</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                <ruleml:Var>residesInIndia</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:articles-29-30:cultural-feature" />
+                  <ruleml:Var>feature</ruleml:Var>
+                  <ruleml:Var>distinctLanguageOfItsOwn</ruleml:Var>
+                  <ruleml:Var>distinctScriptOfItsOwn</ruleml:Var>
+                  <ruleml:Var>distinctCultureOfItsOwn</ruleml:Var>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a29-2-admission">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles-29-30:a29-2-admission-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>citizen</ruleml:Var>
+            <ruleml:Var>educationalInstitution</ruleml:Var>
+            <ruleml:Var>stateMaintained</ruleml:Var>
+            <ruleml:Var>stateFundedAid</ruleml:Var>
+            <ruleml:Var>admissionDenied</ruleml:Var>
+            <ruleml:Var>religion</ruleml:Var>
+            <ruleml:Var>race</ruleml:Var>
+            <ruleml:Var>caste</ruleml:Var>
+            <ruleml:Var>language</ruleml:Var>
+            <ruleml:Var>otherKind</ruleml:Var>
+            <ruleml:Var>otherGap</ruleml:Var>
+            <ruleml:Var>otherSufficient</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles-29-30:a29-2-admission-outcomes" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:articles-29-30:alternatives" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                  <ruleml:Var>citizen</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                    <ruleml:Var>educationalInstitution</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:articles-29-30:or" />
+                        <ruleml:Var>stateMaintained</ruleml:Var>
+                        <ruleml:Var>stateFundedAid</ruleml:Var>
+                      </ruleml:Expr>
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                        <ruleml:Var>admissionDenied</ruleml:Var>
+                        <ruleml:Expr>
+                          <ruleml:Fun iri="urn:indian-laws:articles-29-30:or" />
+                          <ruleml:Var>religion</ruleml:Var>
+                          <ruleml:Expr>
+                            <ruleml:Fun iri="urn:indian-laws:articles-29-30:or" />
+                            <ruleml:Var>race</ruleml:Var>
+                            <ruleml:Expr>
+                              <ruleml:Fun iri="urn:indian-laws:articles-29-30:or" />
+                              <ruleml:Var>caste</ruleml:Var>
+                              <ruleml:Var>language</ruleml:Var>
+                            </ruleml:Expr>
+                          </ruleml:Expr>
+                        </ruleml:Expr>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:articles-29-30:not" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:articles-29-30:other-ground" />
+                    <ruleml:Var>otherKind</ruleml:Var>
+                    <ruleml:Var>otherGap</ruleml:Var>
+                    <ruleml:Ind>yes</ruleml:Ind>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                  <ruleml:Var>citizen</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                    <ruleml:Var>educationalInstitution</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:articles-29-30:or" />
+                        <ruleml:Var>stateMaintained</ruleml:Var>
+                        <ruleml:Var>stateFundedAid</ruleml:Var>
+                      </ruleml:Expr>
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                        <ruleml:Var>admissionDenied</ruleml:Var>
+                        <ruleml:Expr>
+                          <ruleml:Fun iri="urn:indian-laws:articles-29-30:or" />
+                          <ruleml:Var>religion</ruleml:Var>
+                          <ruleml:Expr>
+                            <ruleml:Fun iri="urn:indian-laws:articles-29-30:or" />
+                            <ruleml:Var>race</ruleml:Var>
+                            <ruleml:Expr>
+                              <ruleml:Fun iri="urn:indian-laws:articles-29-30:or" />
+                              <ruleml:Var>caste</ruleml:Var>
+                              <ruleml:Var>language</ruleml:Var>
+                            </ruleml:Expr>
+                          </ruleml:Expr>
+                        </ruleml:Expr>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:articles-29-30:not" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:articles-29-30:other-ground" />
+                    <ruleml:Var>otherKind</ruleml:Var>
+                    <ruleml:Var>otherGap</ruleml:Var>
+                    <ruleml:Var>otherSufficient</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a30-1-education">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles-29-30:a30-1-education-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>religiousIndia</ruleml:Var>
+            <ruleml:Var>linguisticIndia</ruleml:Var>
+            <ruleml:Var>religiousStateUT</ruleml:Var>
+            <ruleml:Var>linguisticStateUT</ruleml:Var>
+            <ruleml:Var>educationalInstitution</ruleml:Var>
+            <ruleml:Var>establishmentOfChoice</ruleml:Var>
+            <ruleml:Var>administrationOfChoice</ruleml:Var>
+            <ruleml:Var>act</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles-29-30:a30-1-education-outcomes" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:articles-29-30:alternatives" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:articles-29-30:or" />
+                  <ruleml:Var>religiousIndia</ruleml:Var>
+                  <ruleml:Var>linguisticIndia</ruleml:Var>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                  <ruleml:Var>educationalInstitution</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:articles-29-30:educational-choice" />
+                    <ruleml:Var>act</ruleml:Var>
+                    <ruleml:Var>establishmentOfChoice</ruleml:Var>
+                    <ruleml:Var>administrationOfChoice</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:articles-29-30:or" />
+                  <ruleml:Var>religiousStateUT</ruleml:Var>
+                  <ruleml:Var>linguisticStateUT</ruleml:Var>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                  <ruleml:Var>educationalInstitution</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:articles-29-30:educational-choice" />
+                    <ruleml:Var>act</ruleml:Var>
+                    <ruleml:Var>establishmentOfChoice</ruleml:Var>
+                    <ruleml:Var>administrationOfChoice</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a30-1a-timing">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles-29-30:a30-1a-timing-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>lawMakingDate</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles-29-30:a30-1a-timing-outcomes" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:articles-29-30:acquisition-timing" />
+              <ruleml:Var>lawMakingDate</ruleml:Var>
+              <ruleml:Data xsi:type="xs:integer">19790620</ruleml:Data>
+              <ruleml:Data xsi:type="xs:integer">20260910</ruleml:Data>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a30-1a-acquisition">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles-29-30:a30-1a-acquisition-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>lawMakingDate</ruleml:Var>
+            <ruleml:Var>stateMakesLaw</ruleml:Var>
+            <ruleml:Var>lawProvidesCompulsoryAcquisition</ruleml:Var>
+            <ruleml:Var>propertyOfEducationalInstitution</ruleml:Var>
+            <ruleml:Var>establishedAndAdministeredByGroup</ruleml:Var>
+            <ruleml:Var>religiousIndia</ruleml:Var>
+            <ruleml:Var>linguisticIndia</ruleml:Var>
+            <ruleml:Var>religiousStateUT</ruleml:Var>
+            <ruleml:Var>linguisticStateUT</ruleml:Var>
+            <ruleml:Var>amountMethod</ruleml:Var>
+            <ruleml:Var>amountGap</ruleml:Var>
+            <ruleml:Var>effectKind</ruleml:Var>
+            <ruleml:Var>restricts</ruleml:Var>
+            <ruleml:Var>abrogates</ruleml:Var>
+            <ruleml:Var>amount</ruleml:Var>
+            <ruleml:Var>minimum</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles-29-30:a30-1a-acquisition-outcomes" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:articles-29-30:acquisition-timing" />
+                  <ruleml:Var>lawMakingDate</ruleml:Var>
+                  <ruleml:Data xsi:type="xs:integer">19790620</ruleml:Data>
+                  <ruleml:Data xsi:type="xs:integer">20260910</ruleml:Data>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                  <ruleml:Var>stateMakesLaw</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                    <ruleml:Var>lawProvidesCompulsoryAcquisition</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                      <ruleml:Var>propertyOfEducationalInstitution</ruleml:Var>
+                      <ruleml:Var>establishedAndAdministeredByGroup</ruleml:Var>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:articles-29-30:or" />
+                <ruleml:Var>religiousIndia</ruleml:Var>
+                <ruleml:Var>linguisticIndia</ruleml:Var>
+              </ruleml:Expr>
+            </ruleml:Expr>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:articles-29-30:acquisition-timing" />
+                  <ruleml:Var>lawMakingDate</ruleml:Var>
+                  <ruleml:Data xsi:type="xs:integer">19790620</ruleml:Data>
+                  <ruleml:Data xsi:type="xs:integer">20260910</ruleml:Data>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                  <ruleml:Var>stateMakesLaw</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                    <ruleml:Var>lawProvidesCompulsoryAcquisition</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                      <ruleml:Var>propertyOfEducationalInstitution</ruleml:Var>
+                      <ruleml:Var>establishedAndAdministeredByGroup</ruleml:Var>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:articles-29-30:or" />
+                <ruleml:Var>religiousStateUT</ruleml:Var>
+                <ruleml:Var>linguisticStateUT</ruleml:Var>
+              </ruleml:Expr>
+            </ruleml:Expr>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:articles-29-30:alternatives" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:articles-29-30:acquisition-timing" />
+                      <ruleml:Var>lawMakingDate</ruleml:Var>
+                      <ruleml:Data xsi:type="xs:integer">19790620</ruleml:Data>
+                      <ruleml:Data xsi:type="xs:integer">20260910</ruleml:Data>
+                    </ruleml:Expr>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                      <ruleml:Var>stateMakesLaw</ruleml:Var>
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                        <ruleml:Var>lawProvidesCompulsoryAcquisition</ruleml:Var>
+                        <ruleml:Expr>
+                          <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                          <ruleml:Var>propertyOfEducationalInstitution</ruleml:Var>
+                          <ruleml:Var>establishedAndAdministeredByGroup</ruleml:Var>
+                        </ruleml:Expr>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:articles-29-30:or" />
+                    <ruleml:Var>religiousIndia</ruleml:Var>
+                    <ruleml:Var>linguisticIndia</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:articles-29-30:not" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:articles-29-30:amount-preserves" />
+                    <ruleml:Var>amountMethod</ruleml:Var>
+                    <ruleml:Var>amountGap</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:articles-29-30:effect-preserves" />
+                      <ruleml:Var>effectKind</ruleml:Var>
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:articles-29-30:not" />
+                        <ruleml:Expr>
+                          <ruleml:Fun iri="urn:indian-laws:articles-29-30:or" />
+                          <ruleml:Var>restricts</ruleml:Var>
+                          <ruleml:Var>abrogates</ruleml:Var>
+                        </ruleml:Expr>
+                      </ruleml:Expr>
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:articles-29-30:at-least" />
+                        <ruleml:Var>amount</ruleml:Var>
+                        <ruleml:Var>minimum</ruleml:Var>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:articles-29-30:acquisition-timing" />
+                      <ruleml:Var>lawMakingDate</ruleml:Var>
+                      <ruleml:Data xsi:type="xs:integer">19790620</ruleml:Data>
+                      <ruleml:Data xsi:type="xs:integer">20260910</ruleml:Data>
+                    </ruleml:Expr>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                      <ruleml:Var>stateMakesLaw</ruleml:Var>
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                        <ruleml:Var>lawProvidesCompulsoryAcquisition</ruleml:Var>
+                        <ruleml:Expr>
+                          <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                          <ruleml:Var>propertyOfEducationalInstitution</ruleml:Var>
+                          <ruleml:Var>establishedAndAdministeredByGroup</ruleml:Var>
+                        </ruleml:Expr>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:articles-29-30:or" />
+                    <ruleml:Var>religiousStateUT</ruleml:Var>
+                    <ruleml:Var>linguisticStateUT</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:articles-29-30:not" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:articles-29-30:amount-preserves" />
+                    <ruleml:Var>amountMethod</ruleml:Var>
+                    <ruleml:Var>amountGap</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:articles-29-30:effect-preserves" />
+                      <ruleml:Var>effectKind</ruleml:Var>
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:articles-29-30:not" />
+                        <ruleml:Expr>
+                          <ruleml:Fun iri="urn:indian-laws:articles-29-30:or" />
+                          <ruleml:Var>restricts</ruleml:Var>
+                          <ruleml:Var>abrogates</ruleml:Var>
+                        </ruleml:Expr>
+                      </ruleml:Expr>
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:articles-29-30:at-least" />
+                        <ruleml:Var>amount</ruleml:Var>
+                        <ruleml:Var>minimum</ruleml:Var>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a30-2-aid">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles-29-30:a30-2-aid-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>stateAidDecision</ruleml:Var>
+            <ruleml:Var>educationalInstitution</ruleml:Var>
+            <ruleml:Var>managedByGroup</ruleml:Var>
+            <ruleml:Var>religiousIndia</ruleml:Var>
+            <ruleml:Var>linguisticIndia</ruleml:Var>
+            <ruleml:Var>religiousStateUT</ruleml:Var>
+            <ruleml:Var>linguisticStateUT</ruleml:Var>
+            <ruleml:Var>discriminatoryTreatment</ruleml:Var>
+            <ruleml:Var>groupManagementWasGround</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles-29-30:a30-2-aid-outcomes" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:articles-29-30:alternatives" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                <ruleml:Var>stateAidDecision</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                  <ruleml:Var>educationalInstitution</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                    <ruleml:Var>managedByGroup</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:articles-29-30:or" />
+                        <ruleml:Var>religiousIndia</ruleml:Var>
+                        <ruleml:Var>linguisticIndia</ruleml:Var>
+                      </ruleml:Expr>
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                        <ruleml:Var>discriminatoryTreatment</ruleml:Var>
+                        <ruleml:Var>groupManagementWasGround</ruleml:Var>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                <ruleml:Var>stateAidDecision</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                  <ruleml:Var>educationalInstitution</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                    <ruleml:Var>managedByGroup</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:articles-29-30:or" />
+                        <ruleml:Var>religiousStateUT</ruleml:Var>
+                        <ruleml:Var>linguisticStateUT</ruleml:Var>
+                      </ruleml:Expr>
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:articles-29-30:and" />
+                        <ruleml:Var>discriminatoryTreatment</ruleml:Var>
+                        <ruleml:Var>groupManagementWasGround</ruleml:Var>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

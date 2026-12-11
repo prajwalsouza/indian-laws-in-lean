@@ -1,0 +1,225 @@
+<?xml version='1.0' encoding='utf-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec">
+  <lrml:LegalSources>
+    <lrml:LegalSource key="art_21__2026_09_10__deprivation" sameAs="articles-21-21a.akn.xml#art_21__2026_09_10__deprivation" />
+    <lrml:LegalSource key="art_21__2026_09_10__procedure" sameAs="articles-21-21a.akn.xml#art_21__2026_09_10__procedure" />
+    <lrml:LegalSource key="art_21a__2026_09_10__note_2" sameAs="articles-21-21a.akn.xml#art_21a__2026_09_10__note_2" />
+    <lrml:LegalSource key="art_21a__2026_09_10__provision" sameAs="articles-21-21a.akn.xml#art_21a__2026_09_10__provision" />
+    <lrml:LegalSource key="art_21a__2026_09_10__age" sameAs="articles-21-21a.akn.xml#art_21a__2026_09_10__age" />
+    <lrml:LegalSource key="art_21a__2026_09_10__manner" sameAs="articles-21-21a.akn.xml#art_21a__2026_09_10__manner" />
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_21__2026_09_10__deprivation" />
+      <lrml:toTarget keyref="#a21-bar" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_21__2026_09_10__procedure" />
+      <lrml:toTarget keyref="#a21-bar" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_21a__2026_09_10__note_2" />
+      <lrml:toTarget keyref="#a21a-commencement" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_21a__2026_09_10__provision" />
+      <lrml:toTarget keyref="#a21a-duty" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_21a__2026_09_10__age" />
+      <lrml:toTarget keyref="#a21a-duty" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_21a__2026_09_10__note_2" />
+      <lrml:toTarget keyref="#a21a-duty" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_21a__2026_09_10__provision" />
+      <lrml:toTarget keyref="#a21a-delivery" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_21a__2026_09_10__age" />
+      <lrml:toTarget keyref="#a21a-delivery" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_21a__2026_09_10__manner" />
+      <lrml:toTarget keyref="#a21a-delivery" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_21a__2026_09_10__note_2" />
+      <lrml:toTarget keyref="#a21a-delivery" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Statements key="articles-21-21a-2026-09-10">
+    <lrml:ConstitutiveStatement key="a21-bar">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:constitution:21-21a:deprivation-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>eventTime</ruleml:Var>
+            <ruleml:Var>deprivedOfLife</ruleml:Var>
+            <ruleml:Var>deprivedOfPersonalLiberty</ruleml:Var>
+            <ruleml:Var>procedureAt</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:constitution:21-21a:deprivation-bar" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:constitution:21-21a:both" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:constitution:21-21a:either" />
+                <ruleml:Var>deprivedOfLife</ruleml:Var>
+                <ruleml:Var>deprivedOfPersonalLiberty</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:constitution:21-21a:procedure-exception-fails-over" />
+                <ruleml:Var>eventTime</ruleml:Var>
+                <ruleml:Var>procedureAt</ruleml:Var>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:FactualStatement key="a21a-commencement">
+      <lrml:hasTemplate>
+        <ruleml:Atom>
+          <ruleml:Rel iri="urn:indian-laws:constitution:21-21a:insertion-effective-date" />
+          <ruleml:Data>2010-04-01</ruleml:Data>
+        </ruleml:Atom>
+      </lrml:hasTemplate>
+    </lrml:FactualStatement>
+    <lrml:ConstitutiveStatement key="a21a-duty">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:constitution:21-21a:child-at-event" />
+              <ruleml:Var>case</ruleml:Var>
+              <ruleml:Var>eventDate</ruleml:Var>
+              <ruleml:Var>completedYears</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:constitution:21-21a:insertion-effective-date" />
+              <ruleml:Var>commencementDate</ruleml:Var>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:constitution:21-21a:education-duty" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:constitution:21-21a:both" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:constitution:21-21a:date-at-least" />
+                <ruleml:Var>eventDate</ruleml:Var>
+                <ruleml:Var>commencementDate</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:constitution:21-21a:age-within" />
+                <ruleml:Var>completedYears</ruleml:Var>
+                <ruleml:Data>6</ruleml:Data>
+                <ruleml:Data>14</ruleml:Data>
+              </ruleml:Expr>
+            </ruleml:Expr>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:constitution:21-21a:both" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:constitution:21-21a:date-at-least" />
+                <ruleml:Var>eventDate</ruleml:Var>
+                <ruleml:Var>commencementDate</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:constitution:21-21a:age-within" />
+                <ruleml:Var>completedYears</ruleml:Var>
+                <ruleml:Data>6</ruleml:Data>
+                <ruleml:Data>13</ruleml:Data>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a21a-delivery">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:constitution:21-21a:education-duty" />
+              <ruleml:Var>case</ruleml:Var>
+              <ruleml:Var>dutyFirst</ruleml:Var>
+              <ruleml:Var>dutySecond</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:constitution:21-21a:education-delivery-inputs" />
+              <ruleml:Var>case</ruleml:Var>
+              <ruleml:Var>providedByState</ruleml:Var>
+              <ruleml:Var>free</ruleml:Var>
+              <ruleml:Var>compulsory</ruleml:Var>
+              <ruleml:Var>manner</ruleml:Var>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:constitution:21-21a:education-delivery-assessment" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:constitution:21-21a:both" />
+              <ruleml:Var>dutyFirst</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:constitution:21-21a:negate" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:constitution:21-21a:both" />
+                  <ruleml:Var>providedByState</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:constitution:21-21a:both" />
+                    <ruleml:Var>free</ruleml:Var>
+                    <ruleml:Var>compulsory</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:constitution:21-21a:both" />
+              <ruleml:Var>dutySecond</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:constitution:21-21a:negate" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:constitution:21-21a:both" />
+                  <ruleml:Var>providedByState</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:constitution:21-21a:both" />
+                    <ruleml:Var>free</ruleml:Var>
+                    <ruleml:Var>compulsory</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:constitution:21-21a:both" />
+              <ruleml:Var>dutyFirst</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:constitution:21-21a:prescribed-manner-departure" />
+                <ruleml:Var>manner</ruleml:Var>
+              </ruleml:Expr>
+            </ruleml:Expr>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:constitution:21-21a:both" />
+              <ruleml:Var>dutySecond</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:constitution:21-21a:prescribed-manner-departure" />
+                <ruleml:Var>manner</ruleml:Var>
+              </ruleml:Expr>
+            </ruleml:Expr>
+            <ruleml:Var>manner</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

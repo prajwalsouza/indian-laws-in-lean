@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec">
+  <lrml:LegalSources>
+    <lrml:LegalSource key="src59-1" sameAs="article-59.akn.xml#art_59__subsec_1" />
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src59-1" />
+      <lrml:toTarget keyref="#art59-entry-instant-example" />
+      <lrml:toTarget keyref="#art59-entry-date-example" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Alternatives key="art59-illustrative-readings">
+    <lrml:hasAlternative keyref="#art59-entry-instant-example" />
+    <lrml:hasAlternative keyref="#art59-entry-date-example" />
+  </lrml:Alternatives>
+  <lrml:Statements key="pilot-rules">
+    <lrml:ConstitutiveStatement key="art59-entry-instant-example">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:ill:predicate:illustrative-instant-reading" />
+              <ruleml:Var>C</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:ill:predicate:qualifying-seat-same-day-before-entry" />
+              <ruleml:Var>C</ruleml:Var>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:ill:predicate:not-vacant-under-that-reading" />
+            <ruleml:Var>C</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="art59-entry-date-example">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:ill:predicate:illustrative-date-reading" />
+              <ruleml:Var>C</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:ill:predicate:qualifying-seat-same-day-before-entry" />
+              <ruleml:Var>C</ruleml:Var>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:ill:predicate:vacant-under-that-reading" />
+            <ruleml:Var>C</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

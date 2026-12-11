@@ -1,0 +1,311 @@
+<?xml version='1.0' encoding='utf-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec">
+  <lrml:Comment>Part IV policy-objective assessment over the supplied evidence scope. Article 37 describes the principles as fundamental to governance and directs the State to apply them in making laws, while excluding court enforcement. The outcomes here express evidence findings, with no case adjudication.</lrml:Comment>
+  <lrml:Comment>The assessment vocabulary is a local executable interpretation of evidence fields. Missing facts, imprecision and authority pending can coexist. An open review leaves the unreviewed remainder unknown. For 39A the denial inputs require disability-based causation. For 40 the steps and actual-conferral readings are textual alternatives. Necessity remains an evidence input. For 39(c) the combined and either concentration readings are textual alternatives. These alternatives have no adjudicated preference in the supplied extract.</lrml:Comment>
+  <lrml:Comment>Article 39(a), (b), (d), (e) and the substantive objective and policy direction of (f) are source-only in this projection. For 39(f) the supplied substitution note does not supply the earlier wording. Article 39A insertion is separate from evidentiary sufficiency. Earlier applicability of the supplied 39(c) and 40 wording requires historical confirmation. Later wording and undated applicability stay unverified.</lrml:Comment>
+  <lrml:LegalSources>
+    <lrml:LegalSource key="src_art_39A" sameAs="constitution.akn.xml#art_39A" />
+    <lrml:LegalSource key="src_note_39A" sameAs="constitution.akn.xml#note_39A" />
+    <lrml:LegalSource key="src_art_40" sameAs="constitution.akn.xml#art_40" />
+    <lrml:LegalSource key="src_art_39__clause_c" sameAs="constitution.akn.xml#art_39__clause_c" />
+    <lrml:LegalSource key="src_art_39" sameAs="constitution.akn.xml#art_39" />
+    <lrml:LegalSource key="src_art_39__clause_f" sameAs="constitution.akn.xml#art_39__clause_f" />
+    <lrml:LegalSource key="src_note_39_f" sameAs="constitution.akn.xml#note_39_f" />
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association key="link_article39A">
+      <lrml:appliesSource keyref="#src_art_39A" />
+      <lrml:appliesSource keyref="#src_note_39A" />
+      <lrml:toTarget keyref="#article39A" />
+    </lrml:Association>
+    <lrml:Association key="link_article40">
+      <lrml:appliesSource keyref="#src_art_40" />
+      <lrml:toTarget keyref="#article40" />
+    </lrml:Association>
+    <lrml:Association key="link_article39c">
+      <lrml:appliesSource keyref="#src_art_39__clause_c" />
+      <lrml:appliesSource keyref="#src_art_39" />
+      <lrml:toTarget keyref="#article39c" />
+    </lrml:Association>
+    <lrml:Association key="link_version39f">
+      <lrml:appliesSource keyref="#src_art_39__clause_f" />
+      <lrml:appliesSource keyref="#src_note_39_f" />
+      <lrml:toTarget keyref="#version39f" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Statements>
+    <lrml:ConstitutiveStatement key="article39A">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:directive-assessment:bindTextVersion" />
+            <ruleml:Var>textVersion</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:directive-assessment:amendedVersion" />
+              <ruleml:Var>date</ruleml:Var>
+              <ruleml:Ind>19770103</ruleml:Ind>
+              <ruleml:Ind>20260910</ruleml:Ind>
+              <ruleml:Ind>notYetInserted</ruleml:Ind>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:directive-assessment:article39A" />
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:directive-assessment:assessment" />
+              <ruleml:Var>textVersion</ruleml:Var>
+              <ruleml:Var>stateScope</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:directive-assessment:article39AFindings" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:directive-assessment:both" />
+                  <ruleml:Var>legalSystemPromotesJustice</ruleml:Var>
+                  <ruleml:Var>equalOpportunityBasis</ruleml:Var>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:directive-assessment:any" />
+                  <ruleml:Var>aidProvisions</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:directive-assessment:both" />
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-constitution:directive-assessment:select" />
+                      <ruleml:Var>route</ruleml:Var>
+                      <ruleml:Ind>legislation</ruleml:Ind>
+                      <ruleml:Var>suitable</ruleml:Var>
+                      <ruleml:Ind>scheme</ruleml:Ind>
+                      <ruleml:Var>suitable</ruleml:Var>
+                      <ruleml:Ind>otherWay</ruleml:Ind>
+                      <ruleml:Ind>yes</ruleml:Ind>
+                    </ruleml:Expr>
+                    <ruleml:Var>providesLegalAid</ruleml:Var>
+                    <ruleml:Var>freeOfCharge</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:directive-assessment:every" />
+                  <ruleml:Var>justiceOpportunities</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:directive-assessment:implies" />
+                    <ruleml:Var>citizen</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-constitution:directive-assessment:negate" />
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-constitution:directive-assessment:either" />
+                        <ruleml:Var>deniedBecauseOfEconomicDisability</ruleml:Var>
+                        <ruleml:Var>deniedBecauseOfOtherDisability</ruleml:Var>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:directive-assessment:both" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:directive-assessment:both" />
+                    <ruleml:Var>legalSystemPromotesJustice</ruleml:Var>
+                    <ruleml:Var>equalOpportunityBasis</ruleml:Var>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:directive-assessment:any" />
+                    <ruleml:Var>aidProvisions</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-constitution:directive-assessment:both" />
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-constitution:directive-assessment:select" />
+                        <ruleml:Var>route</ruleml:Var>
+                        <ruleml:Ind>legislation</ruleml:Ind>
+                        <ruleml:Var>suitable</ruleml:Var>
+                        <ruleml:Ind>scheme</ruleml:Ind>
+                        <ruleml:Var>suitable</ruleml:Var>
+                        <ruleml:Ind>otherWay</ruleml:Ind>
+                        <ruleml:Ind>yes</ruleml:Ind>
+                      </ruleml:Expr>
+                      <ruleml:Var>providesLegalAid</ruleml:Var>
+                      <ruleml:Var>freeOfCharge</ruleml:Var>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:directive-assessment:every" />
+                    <ruleml:Var>justiceOpportunities</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-constitution:directive-assessment:implies" />
+                      <ruleml:Var>citizen</ruleml:Var>
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-constitution:directive-assessment:negate" />
+                        <ruleml:Expr>
+                          <ruleml:Fun iri="urn:indian-constitution:directive-assessment:either" />
+                          <ruleml:Var>deniedBecauseOfEconomicDisability</ruleml:Var>
+                          <ruleml:Var>deniedBecauseOfOtherDisability</ruleml:Var>
+                        </ruleml:Expr>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="article40">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:directive-assessment:bindTextVersion" />
+            <ruleml:Var>textVersion</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:directive-assessment:editionVersion" />
+              <ruleml:Var>date</ruleml:Var>
+              <ruleml:Var>history</ruleml:Var>
+              <ruleml:Ind>20260910</ruleml:Ind>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:directive-assessment:article40" />
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:directive-assessment:assessment" />
+              <ruleml:Var>textVersion</ruleml:Var>
+              <ruleml:Var>stateScope</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:directive-assessment:compareReadings" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:directive-assessment:reading" />
+                  <ruleml:Ind>stepsForOrganisationAndEndowment</ruleml:Ind>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:directive-assessment:every" />
+                    <ruleml:Var>panchayats</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-constitution:directive-assessment:both" />
+                      <ruleml:Var>organisationStepsTaken</ruleml:Var>
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-constitution:directive-assessment:every" />
+                        <ruleml:Var>endowments</ruleml:Var>
+                        <ruleml:Expr>
+                          <ruleml:Fun iri="urn:indian-constitution:directive-assessment:implies" />
+                          <ruleml:Var>neededForSelfGovernment</ruleml:Var>
+                          <ruleml:Var>stepsToConfer</ruleml:Var>
+                        </ruleml:Expr>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:directive-assessment:reading" />
+                  <ruleml:Ind>organisationStepsAndActualEndowment</ruleml:Ind>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:directive-assessment:every" />
+                    <ruleml:Var>panchayats</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-constitution:directive-assessment:both" />
+                      <ruleml:Var>organisationStepsTaken</ruleml:Var>
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-constitution:directive-assessment:every" />
+                        <ruleml:Var>endowments</ruleml:Var>
+                        <ruleml:Expr>
+                          <ruleml:Fun iri="urn:indian-constitution:directive-assessment:implies" />
+                          <ruleml:Var>neededForSelfGovernment</ruleml:Var>
+                          <ruleml:Var>conferred</ruleml:Var>
+                        </ruleml:Expr>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="article39c">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:directive-assessment:bindTextVersion" />
+            <ruleml:Var>textVersion</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:directive-assessment:editionVersion" />
+              <ruleml:Var>date</ruleml:Var>
+              <ruleml:Var>history</ruleml:Var>
+              <ruleml:Ind>20260910</ruleml:Ind>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:directive-assessment:article39c" />
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:directive-assessment:assessment" />
+              <ruleml:Var>textVersion</ruleml:Var>
+              <ruleml:Var>stateScope</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:directive-assessment:policyObjective" />
+                <ruleml:Var>policyDirectedTowardsObjective</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:directive-assessment:compareReadings" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:directive-assessment:reading" />
+                    <ruleml:Ind>combinedConcentration</ruleml:Ind>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-constitution:directive-assessment:negate" />
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-constitution:directive-assessment:both" />
+                        <ruleml:Var>wealthFromEconomicOperation</ruleml:Var>
+                        <ruleml:Var>meansFromEconomicOperation</ruleml:Var>
+                        <ruleml:Var>combinedHarmsCommonGood</ruleml:Var>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:directive-assessment:reading" />
+                    <ruleml:Ind>eitherConcentration</ruleml:Ind>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-constitution:directive-assessment:negate" />
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-constitution:directive-assessment:either" />
+                        <ruleml:Expr>
+                          <ruleml:Fun iri="urn:indian-constitution:directive-assessment:both" />
+                          <ruleml:Var>wealthFromEconomicOperation</ruleml:Var>
+                          <ruleml:Var>wealthHarmsCommonGood</ruleml:Var>
+                        </ruleml:Expr>
+                        <ruleml:Expr>
+                          <ruleml:Fun iri="urn:indian-constitution:directive-assessment:both" />
+                          <ruleml:Var>meansFromEconomicOperation</ruleml:Var>
+                          <ruleml:Var>meansHarmsCommonGood</ruleml:Var>
+                        </ruleml:Expr>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="version39f">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:directive-assessment:bindTextVersion" />
+            <ruleml:Var>textVersion</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:directive-assessment:amendedVersion" />
+              <ruleml:Var>date</ruleml:Var>
+              <ruleml:Ind>19770103</ruleml:Ind>
+              <ruleml:Ind>20260910</ruleml:Ind>
+              <ruleml:Ind>earlierWordingUnavailable</ruleml:Ind>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:directive-assessment:version39f" />
+            <ruleml:Var>textVersion</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

@@ -1,0 +1,155 @@
+<?xml version='1.0' encoding='utf-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec">
+  <lrml:LegalSources>
+    <lrml:LegalSource key="art_5__intro" sameAs="article-5.akn.xml#art_5__intro" />
+    <lrml:LegalSource key="art_5__para_a" sameAs="article-5.akn.xml#art_5__para_a" />
+    <lrml:LegalSource key="art_5__para_b" sameAs="article-5.akn.xml#art_5__para_b" />
+    <lrml:LegalSource key="art_5__para_c" sameAs="article-5.akn.xml#art_5__para_c" />
+    <lrml:LegalSource key="art_5__wrap" sameAs="article-5.akn.xml#art_5__wrap" />
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_5__intro" />
+      <lrml:toTarget keyref="#art5-person-birth" />
+      <lrml:toTarget keyref="#art5-parent-birth" />
+      <lrml:toTarget keyref="#art5-residence" />
+      <lrml:toTarget keyref="#art5-no-domicile" />
+      <lrml:toTarget keyref="#art5-no-qualifying-route" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_5__para_a" />
+      <lrml:toTarget keyref="#art5-person-birth" />
+      <lrml:toTarget keyref="#art5-no-qualifying-route" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_5__para_b" />
+      <lrml:toTarget keyref="#art5-parent-birth" />
+      <lrml:toTarget keyref="#art5-no-qualifying-route" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_5__para_c" />
+      <lrml:toTarget keyref="#art5-residence" />
+      <lrml:toTarget keyref="#art5-no-qualifying-route" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_5__wrap" />
+      <lrml:toTarget keyref="#art5-person-birth" />
+      <lrml:toTarget keyref="#art5-parent-birth" />
+      <lrml:toTarget keyref="#art5-residence" />
+      <lrml:toTarget keyref="#art5-no-domicile" />
+      <lrml:toTarget keyref="#art5-no-qualifying-route" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Statements key="article5-research-conditions">
+    <lrml:ConstitutiveStatement key="art5-person-birth">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:ill:predicate:domicile-in-india-at-commencement" />
+              <ruleml:Var>P</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:ill:predicate:person-born-in-india" />
+              <ruleml:Var>P</ruleml:Var>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:ill:predicate:article5-ground" />
+            <ruleml:Var>P</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="art5-parent-birth">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:ill:predicate:domicile-in-india-at-commencement" />
+              <ruleml:Var>P</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:ill:predicate:one-parent-born-in-india" />
+              <ruleml:Var>P</ruleml:Var>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:ill:predicate:article5-ground" />
+            <ruleml:Var>P</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="art5-residence">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:ill:predicate:domicile-in-india-at-commencement" />
+              <ruleml:Var>P</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:ill:predicate:ordinary-residence-at-least-five-immediately-preceding-years" />
+              <ruleml:Var>P</ruleml:Var>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:ill:predicate:article5-ground" />
+            <ruleml:Var>P</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="art5-no-domicile">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:ill:predicate:affirmative-no-domicile-at-commencement" />
+              <ruleml:Var>P</ruleml:Var>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:ill:predicate:no-article5-ground" />
+            <ruleml:Var>P</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="art5-no-qualifying-route">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:ill:predicate:affirmative-person-not-born-in-india" />
+              <ruleml:Var>P</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:ill:predicate:affirmative-neither-parent-born-in-india" />
+              <ruleml:Var>P</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:ill:predicate:affirmative-ordinary-residence-under-five-preceding-years" />
+              <ruleml:Var>P</ruleml:Var>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:ill:predicate:no-article5-ground" />
+            <ruleml:Var>P</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

@@ -1,0 +1,648 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec">
+  <lrml:Comment>Article 54 of the supplied 10 September 2026 consolidation, physical PDF page 57. Findings are three-valued. The synthetic fixture contract and supplied edition do not establish later legal operation.</lrml:Comment>
+  <lrml:Comment>Before 1 June 1995, neither automatic exclusion based on the later insertion nor retroactive inclusion based on the consolidated wording is established for Delhi or Puducherry. The earlier texts and legal history needed to decide between readings were not supplied.</lrml:Comment>
+  <lrml:Comment>Elected status, seat, jurisdiction status and roster completeness require evidence at the snapshot cutoff. A complete roster covers both Houses and applicable elected assemblies. Completeness, resolution of eligibility and uniqueness of selected keys are model evidence conditions for constructing the college from a snapshot. The list alone cannot certify completeness. An established ineligible entry is discarded before checking selected keys.</lrml:Comment>
+  <lrml:Comment>Rule atoms share a subject x within each rule. Date predicates compare its cutoff civil day with the indicated date. Roster facts allEligibilityResolved and selectedKeysUnique are computed from the member eligibility findings and keys. When the rule returns selected, its payload is the ordered list of members found eligible.</lrml:Comment>
+  <lrml:LegalSources>
+    <lrml:LegalSource key="src_intro" sameAs="article54.akn.xml#art_54__intro" />
+    <lrml:LegalSource key="src_point_a" sameAs="article54.akn.xml#art_54__point_a" />
+    <lrml:LegalSource key="src_point_b" sameAs="article54.akn.xml#art_54__point_b" />
+    <lrml:LegalSource key="src_explanation" sameAs="article54.akn.xml#art_54__explanation" />
+    <lrml:LegalSource key="src_commencement_note" sameAs="article54.akn.xml#art_54__note_1" />
+    <lrml:LegalSource key="src_name_note" sameAs="article54.akn.xml#art_54__note_star">
+      <lrml:Comment>The 2006 footnote records the Pondicherry to Puducherry name change effective 1 October 2006. Both names refer to the same territory in the eligibility rules.</lrml:Comment>
+    </lrml:LegalSource>
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association key="link_intro">
+      <lrml:appliesSource keyref="#src_intro" />
+      <lrml:toTarget keyref="#roster_incomplete" />
+      <lrml:toTarget keyref="#roster_completeness_open" />
+      <lrml:toTarget keyref="#roster_eligibility_open" />
+      <lrml:toTarget keyref="#roster_duplicate_selected" />
+      <lrml:toTarget keyref="#roster_selected" />
+    </lrml:Association>
+    <lrml:Association key="link_point_a">
+      <lrml:appliesSource keyref="#src_point_a" />
+      <lrml:toTarget keyref="#seat_council" />
+      <lrml:toTarget keyref="#seat_house" />
+      <lrml:toTarget keyref="#seat_other" />
+      <lrml:toTarget keyref="#seat_unresolved" />
+      <lrml:toTarget keyref="#eligible_elected" />
+      <lrml:toTarget keyref="#ineligible_not_elected" />
+      <lrml:toTarget keyref="#ineligible_seat" />
+      <lrml:toTarget keyref="#open_election_evidence" />
+      <lrml:toTarget keyref="#open_seat_evidence" />
+      <lrml:toTarget keyref="#open_both_evidence" />
+      <lrml:toTarget keyref="#roster_incomplete" />
+      <lrml:toTarget keyref="#roster_completeness_open" />
+      <lrml:toTarget keyref="#roster_eligibility_open" />
+      <lrml:toTarget keyref="#roster_duplicate_selected" />
+      <lrml:toTarget keyref="#roster_selected" />
+    </lrml:Association>
+    <lrml:Association key="link_point_b">
+      <lrml:appliesSource keyref="#src_point_b" />
+      <lrml:toTarget keyref="#seat_other" />
+      <lrml:toTarget keyref="#seat_unresolved" />
+      <lrml:toTarget keyref="#state_ordinary" />
+      <lrml:toTarget keyref="#territory_other" />
+      <lrml:toTarget keyref="#jurisdiction_unresolved" />
+      <lrml:toTarget keyref="#seat_assembly_yes" />
+      <lrml:toTarget keyref="#seat_assembly_no" />
+      <lrml:toTarget keyref="#seat_assembly_unknown" />
+      <lrml:toTarget keyref="#eligible_elected" />
+      <lrml:toTarget keyref="#ineligible_not_elected" />
+      <lrml:toTarget keyref="#ineligible_seat" />
+      <lrml:toTarget keyref="#open_election_evidence" />
+      <lrml:toTarget keyref="#open_seat_evidence" />
+      <lrml:toTarget keyref="#open_both_evidence" />
+      <lrml:toTarget keyref="#roster_incomplete" />
+      <lrml:toTarget keyref="#roster_completeness_open" />
+      <lrml:toTarget keyref="#roster_eligibility_open" />
+      <lrml:toTarget keyref="#roster_duplicate_selected" />
+      <lrml:toTarget keyref="#roster_selected" />
+    </lrml:Association>
+    <lrml:Association key="link_explanation">
+      <lrml:appliesSource keyref="#src_explanation" />
+      <lrml:toTarget keyref="#territory_other" />
+      <lrml:toTarget keyref="#jurisdiction_unresolved" />
+      <lrml:toTarget keyref="#delhi_included" />
+      <lrml:toTarget keyref="#delhi_prior_open" />
+      <lrml:toTarget keyref="#puducherry_included" />
+      <lrml:toTarget keyref="#puducherry_prior_open" />
+      <lrml:toTarget keyref="#seat_assembly_yes" />
+      <lrml:toTarget keyref="#seat_assembly_no" />
+      <lrml:toTarget keyref="#seat_assembly_unknown" />
+      <lrml:toTarget keyref="#open_seat_evidence" />
+      <lrml:toTarget keyref="#open_both_evidence" />
+    </lrml:Association>
+    <lrml:Association key="link_commencement_note">
+      <lrml:appliesSource keyref="#src_commencement_note" />
+      <lrml:toTarget keyref="#delhi_included" />
+      <lrml:toTarget keyref="#delhi_prior_open" />
+      <lrml:toTarget keyref="#puducherry_included" />
+      <lrml:toTarget keyref="#puducherry_prior_open" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Statements>
+    <lrml:ConstitutiveStatement key="seat_council">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>seat</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>councilOfStates</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>qualifyingSeat</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>yes</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="seat_house">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>seat</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>houseOfThePeople</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>qualifyingSeat</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>yes</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="seat_other">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>seat</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>other</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>qualifyingSeat</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>no</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="seat_unresolved">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>seat</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>unresolved</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>qualifyingSeat</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>unknown</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="state_ordinary">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>jurisdiction</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>state</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>includedState</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>yes</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="territory_other">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>jurisdiction</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>otherTerritory</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>includedState</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>no</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="jurisdiction_unresolved">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>jurisdiction</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>unresolved</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>includedState</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>unknown</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="delhi_included">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>jurisdiction</ruleml:Rel>
+              <ruleml:Var>x</ruleml:Var>
+              <ruleml:Ind>delhi</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>onOrAfterDate</ruleml:Rel>
+              <ruleml:Var>x</ruleml:Var>
+              <ruleml:Ind>1995-06-01</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>includedState</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>yes</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="delhi_prior_open">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>jurisdiction</ruleml:Rel>
+              <ruleml:Var>x</ruleml:Var>
+              <ruleml:Ind>delhi</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>beforeDate</ruleml:Rel>
+              <ruleml:Var>x</ruleml:Var>
+              <ruleml:Ind>1995-06-01</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>includedState</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>unknown</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="puducherry_included">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>jurisdiction</ruleml:Rel>
+              <ruleml:Var>x</ruleml:Var>
+              <ruleml:Ind>puducherry</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>onOrAfterDate</ruleml:Rel>
+              <ruleml:Var>x</ruleml:Var>
+              <ruleml:Ind>1995-06-01</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>includedState</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>yes</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="puducherry_prior_open">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>jurisdiction</ruleml:Rel>
+              <ruleml:Var>x</ruleml:Var>
+              <ruleml:Ind>puducherry</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>beforeDate</ruleml:Rel>
+              <ruleml:Var>x</ruleml:Var>
+              <ruleml:Ind>1995-06-01</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>includedState</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>unknown</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="seat_assembly_yes">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>seat</ruleml:Rel>
+              <ruleml:Var>x</ruleml:Var>
+              <ruleml:Ind>assembly</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>includedState</ruleml:Rel>
+              <ruleml:Var>x</ruleml:Var>
+              <ruleml:Ind>yes</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>qualifyingSeat</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>yes</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="seat_assembly_no">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>seat</ruleml:Rel>
+              <ruleml:Var>x</ruleml:Var>
+              <ruleml:Ind>assembly</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>includedState</ruleml:Rel>
+              <ruleml:Var>x</ruleml:Var>
+              <ruleml:Ind>no</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>qualifyingSeat</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>no</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="seat_assembly_unknown">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>seat</ruleml:Rel>
+              <ruleml:Var>x</ruleml:Var>
+              <ruleml:Ind>assembly</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>includedState</ruleml:Rel>
+              <ruleml:Var>x</ruleml:Var>
+              <ruleml:Ind>unknown</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>qualifyingSeat</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>unknown</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="eligible_elected">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>elected</ruleml:Rel>
+              <ruleml:Var>x</ruleml:Var>
+              <ruleml:Ind>yes</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>qualifyingSeat</ruleml:Rel>
+              <ruleml:Var>x</ruleml:Var>
+              <ruleml:Ind>yes</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>eligible</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>yes</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="ineligible_not_elected">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>elected</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>no</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>eligible</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>no</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="ineligible_seat">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>qualifyingSeat</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>no</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>eligible</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>no</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="open_election_evidence">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>elected</ruleml:Rel>
+              <ruleml:Var>x</ruleml:Var>
+              <ruleml:Ind>unknown</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>qualifyingSeat</ruleml:Rel>
+              <ruleml:Var>x</ruleml:Var>
+              <ruleml:Ind>yes</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>eligible</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>unknown</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="open_seat_evidence">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>elected</ruleml:Rel>
+              <ruleml:Var>x</ruleml:Var>
+              <ruleml:Ind>yes</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>qualifyingSeat</ruleml:Rel>
+              <ruleml:Var>x</ruleml:Var>
+              <ruleml:Ind>unknown</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>eligible</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>unknown</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="open_both_evidence">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>elected</ruleml:Rel>
+              <ruleml:Var>x</ruleml:Var>
+              <ruleml:Ind>unknown</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>qualifyingSeat</ruleml:Rel>
+              <ruleml:Var>x</ruleml:Var>
+              <ruleml:Ind>unknown</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>eligible</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>unknown</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="roster_incomplete">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>complete</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>no</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>college</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>unknown</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="roster_completeness_open">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>complete</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>unknown</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>college</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>unknown</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="roster_eligibility_open">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>complete</ruleml:Rel>
+              <ruleml:Var>x</ruleml:Var>
+              <ruleml:Ind>yes</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>allEligibilityResolved</ruleml:Rel>
+              <ruleml:Var>x</ruleml:Var>
+              <ruleml:Ind>no</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>college</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>unknown</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="roster_duplicate_selected">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>complete</ruleml:Rel>
+              <ruleml:Var>x</ruleml:Var>
+              <ruleml:Ind>yes</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>allEligibilityResolved</ruleml:Rel>
+              <ruleml:Var>x</ruleml:Var>
+              <ruleml:Ind>yes</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>selectedKeysUnique</ruleml:Rel>
+              <ruleml:Var>x</ruleml:Var>
+              <ruleml:Ind>no</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>college</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>unknown</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="roster_selected">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>complete</ruleml:Rel>
+              <ruleml:Var>x</ruleml:Var>
+              <ruleml:Ind>yes</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>allEligibilityResolved</ruleml:Rel>
+              <ruleml:Var>x</ruleml:Var>
+              <ruleml:Ind>yes</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>selectedKeysUnique</ruleml:Rel>
+              <ruleml:Var>x</ruleml:Var>
+              <ruleml:Ind>yes</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>college</ruleml:Rel>
+            <ruleml:Var>x</ruleml:Var>
+            <ruleml:Ind>selected</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

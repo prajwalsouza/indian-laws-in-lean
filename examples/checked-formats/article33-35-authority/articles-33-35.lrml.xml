@@ -1,0 +1,1152 @@
+<?xml version='1.0' encoding='utf-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec">
+  <!-- Executable findings over supplied inputs. The local URN function vocabulary is defined in verify.py. -->
+  <lrml:LegalSources>
+    <lrml:LegalSource key="art_33__2026_09_10__a" sameAs="articles-33-35.akn.xml#art_33__2026_09_10__a" />
+    <lrml:LegalSource key="art_33__2026_09_10__b" sameAs="articles-33-35.akn.xml#art_33__2026_09_10__b" />
+    <lrml:LegalSource key="art_33__2026_09_10__c" sameAs="articles-33-35.akn.xml#art_33__2026_09_10__c" />
+    <lrml:LegalSource key="art_33__2026_09_10__d" sameAs="articles-33-35.akn.xml#art_33__2026_09_10__d" />
+    <lrml:LegalSource key="art_33__2026_09_10__end" sameAs="articles-33-35.akn.xml#art_33__2026_09_10__end" />
+    <lrml:LegalSource key="art_33__2026_09_10__lead" sameAs="articles-33-35.akn.xml#art_33__2026_09_10__lead" />
+    <lrml:LegalSource key="art_33__2026_09_10__note_2" sameAs="articles-33-35.akn.xml#art_33__2026_09_10__note_2" />
+    <lrml:LegalSource key="art_34__2026_09_10__by_law" sameAs="articles-33-35.akn.xml#art_34__2026_09_10__by_law" />
+    <lrml:LegalSource key="art_34__2026_09_10__heading" sameAs="articles-33-35.akn.xml#art_34__2026_09_10__heading" />
+    <lrml:LegalSource key="art_34__2026_09_10__indemnity" sameAs="articles-33-35.akn.xml#art_34__2026_09_10__indemnity" />
+    <lrml:LegalSource key="art_34__2026_09_10__priority" sameAs="articles-33-35.akn.xml#art_34__2026_09_10__priority" />
+    <lrml:LegalSource key="art_34__2026_09_10__validation" sameAs="articles-33-35.akn.xml#art_34__2026_09_10__validation" />
+    <lrml:LegalSource key="art_35__2026_09_10__a__duty" sameAs="articles-33-35.akn.xml#art_35__2026_09_10__a__duty" />
+    <lrml:LegalSource key="art_35__2026_09_10__a__i" sameAs="articles-33-35.akn.xml#art_35__2026_09_10__a__i" />
+    <lrml:LegalSource key="art_35__2026_09_10__a__ii" sameAs="articles-33-35.akn.xml#art_35__2026_09_10__a__ii" />
+    <lrml:LegalSource key="art_35__2026_09_10__a__lead" sameAs="articles-33-35.akn.xml#art_35__2026_09_10__a__lead" />
+    <lrml:LegalSource key="art_35__2026_09_10__b" sameAs="articles-33-35.akn.xml#art_35__2026_09_10__b" />
+    <lrml:LegalSource key="art_35__2026_09_10__explanation" sameAs="articles-33-35.akn.xml#art_35__2026_09_10__explanation" />
+    <lrml:LegalSource key="art_35__2026_09_10__priority" sameAs="articles-33-35.akn.xml#art_35__2026_09_10__priority" />
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_33__2026_09_10__a" />
+      <lrml:toTarget keyref="#a33" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_33__2026_09_10__b" />
+      <lrml:toTarget keyref="#a33" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_33__2026_09_10__c" />
+      <lrml:toTarget keyref="#a33" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_33__2026_09_10__d" />
+      <lrml:toTarget keyref="#a33" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_33__2026_09_10__end" />
+      <lrml:toTarget keyref="#a33" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_33__2026_09_10__lead" />
+      <lrml:toTarget keyref="#a33" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_33__2026_09_10__note_2" />
+      <lrml:toTarget keyref="#a33" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_34__2026_09_10__by_law" />
+      <lrml:toTarget keyref="#a34-indemnity" />
+      <lrml:toTarget keyref="#a34-validation" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_34__2026_09_10__heading" />
+      <lrml:toTarget keyref="#a34-indemnity" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_34__2026_09_10__indemnity" />
+      <lrml:toTarget keyref="#a34-indemnity" />
+      <lrml:toTarget keyref="#a34-validation" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_34__2026_09_10__priority" />
+      <lrml:toTarget keyref="#a34-indemnity" />
+      <lrml:toTarget keyref="#a34-validation" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_34__2026_09_10__validation" />
+      <lrml:toTarget keyref="#a34-validation" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_35__2026_09_10__a__duty" />
+      <lrml:toTarget keyref="#a35-punishment-duty" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_35__2026_09_10__a__i" />
+      <lrml:toTarget keyref="#a35-power" />
+      <lrml:toTarget keyref="#a35-continuation" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_35__2026_09_10__a__ii" />
+      <lrml:toTarget keyref="#a35-power" />
+      <lrml:toTarget keyref="#a35-punishment-duty" />
+      <lrml:toTarget keyref="#a35-continuation" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_35__2026_09_10__a__lead" />
+      <lrml:toTarget keyref="#a35-power" />
+      <lrml:toTarget keyref="#a35-punishment-duty" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_35__2026_09_10__b" />
+      <lrml:toTarget keyref="#a35-continuation" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_35__2026_09_10__explanation" />
+      <lrml:toTarget keyref="#a35-continuation" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_35__2026_09_10__priority" />
+      <lrml:toTarget keyref="#a35-power" />
+      <lrml:toTarget keyref="#a35-punishment-duty" />
+      <lrml:toTarget keyref="#a35-continuation" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Statements key="articles-33-35-2026-09-10">
+    <lrml:ConstitutiveStatement key="a33">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:part-iii:articles-33-35:a33-inputs" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Var>queryDay</ruleml:Var>
+            <ruleml:Var>armedForcesMember</ruleml:Var>
+            <ruleml:Var>publicOrderForceMember</ruleml:Var>
+            <ruleml:Var>employedInBody</ruleml:Var>
+            <ruleml:Var>bodyEstablishedByState</ruleml:Var>
+            <ruleml:Var>intelligencePurpose</ruleml:Var>
+            <ruleml:Var>counterIntelligencePurpose</ruleml:Var>
+            <ruleml:Var>employedInTelecomSystem</ruleml:Var>
+            <ruleml:Var>employedInConnectionWithTelecomSystem</ruleml:Var>
+            <ruleml:Var>systemSetUpForArmedForce</ruleml:Var>
+            <ruleml:Var>systemSetUpForPublicOrderForce</ruleml:Var>
+            <ruleml:Var>systemSetUpForQualifyingIntelligenceBody</ruleml:Var>
+            <ruleml:Var>rightConferredByPartIII</ruleml:Var>
+            <ruleml:Var>properDischargeOfDuties</ruleml:Var>
+            <ruleml:Var>maintenanceOfDiscipline</ruleml:Var>
+            <ruleml:Var>treatment</ruleml:Var>
+            <ruleml:Var>exercise</ruleml:Var>
+            <ruleml:Var>maker</ruleml:Var>
+            <ruleml:Var>madeByLaw</ruleml:Var>
+            <ruleml:Var>inForceAtQuery</ruleml:Var>
+            <ruleml:Var>coversQuery</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:part-iii:articles-33-35:a33-findings" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:at-or-before" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:substitution-date" />
+                <ruleml:Ind iri="urn:indian-laws:part-iii:articles-33-35:source:art_33__2026_09_10__note_2" />
+              </ruleml:Expr>
+              <ruleml:Var>queryDay</ruleml:Var>
+            </ruleml:Expr>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:or" />
+              <ruleml:Var>armedForcesMember</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:or" />
+                <ruleml:Var>publicOrderForceMember</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:or" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Var>employedInBody</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                      <ruleml:Var>bodyEstablishedByState</ruleml:Var>
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:or" />
+                        <ruleml:Var>intelligencePurpose</ruleml:Var>
+                        <ruleml:Var>counterIntelligencePurpose</ruleml:Var>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:or" />
+                      <ruleml:Var>employedInTelecomSystem</ruleml:Var>
+                      <ruleml:Var>employedInConnectionWithTelecomSystem</ruleml:Var>
+                    </ruleml:Expr>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:or" />
+                      <ruleml:Var>systemSetUpForArmedForce</ruleml:Var>
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:or" />
+                        <ruleml:Var>systemSetUpForPublicOrderForce</ruleml:Var>
+                        <ruleml:Var>systemSetUpForQualifyingIntelligenceBody</ruleml:Var>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:when-version-applies" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:at-or-before" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:substitution-date" />
+                  <ruleml:Ind iri="urn:indian-laws:part-iii:articles-33-35:source:art_33__2026_09_10__note_2" />
+                </ruleml:Expr>
+                <ruleml:Var>queryDay</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:or" />
+                  <ruleml:Var>armedForcesMember</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:or" />
+                    <ruleml:Var>publicOrderForceMember</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:or" />
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                        <ruleml:Var>employedInBody</ruleml:Var>
+                        <ruleml:Expr>
+                          <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                          <ruleml:Var>bodyEstablishedByState</ruleml:Var>
+                          <ruleml:Expr>
+                            <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:or" />
+                            <ruleml:Var>intelligencePurpose</ruleml:Var>
+                            <ruleml:Var>counterIntelligencePurpose</ruleml:Var>
+                          </ruleml:Expr>
+                        </ruleml:Expr>
+                      </ruleml:Expr>
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                        <ruleml:Expr>
+                          <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:or" />
+                          <ruleml:Var>employedInTelecomSystem</ruleml:Var>
+                          <ruleml:Var>employedInConnectionWithTelecomSystem</ruleml:Var>
+                        </ruleml:Expr>
+                        <ruleml:Expr>
+                          <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:or" />
+                          <ruleml:Var>systemSetUpForArmedForce</ruleml:Var>
+                          <ruleml:Expr>
+                            <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:or" />
+                            <ruleml:Var>systemSetUpForPublicOrderForce</ruleml:Var>
+                            <ruleml:Var>systemSetUpForQualifyingIntelligenceBody</ruleml:Var>
+                          </ruleml:Expr>
+                        </ruleml:Expr>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                  <ruleml:Var>rightConferredByPartIII</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Var>properDischargeOfDuties</ruleml:Var>
+                    <ruleml:Var>maintenanceOfDiscipline</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:when-version-applies" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:at-or-before" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:substitution-date" />
+                    <ruleml:Ind iri="urn:indian-laws:part-iii:articles-33-35:source:art_33__2026_09_10__note_2" />
+                  </ruleml:Expr>
+                  <ruleml:Var>queryDay</ruleml:Var>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:or" />
+                    <ruleml:Var>armedForcesMember</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:or" />
+                      <ruleml:Var>publicOrderForceMember</ruleml:Var>
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:or" />
+                        <ruleml:Expr>
+                          <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                          <ruleml:Var>employedInBody</ruleml:Var>
+                          <ruleml:Expr>
+                            <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                            <ruleml:Var>bodyEstablishedByState</ruleml:Var>
+                            <ruleml:Expr>
+                              <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:or" />
+                              <ruleml:Var>intelligencePurpose</ruleml:Var>
+                              <ruleml:Var>counterIntelligencePurpose</ruleml:Var>
+                            </ruleml:Expr>
+                          </ruleml:Expr>
+                        </ruleml:Expr>
+                        <ruleml:Expr>
+                          <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                          <ruleml:Expr>
+                            <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:or" />
+                            <ruleml:Var>employedInTelecomSystem</ruleml:Var>
+                            <ruleml:Var>employedInConnectionWithTelecomSystem</ruleml:Var>
+                          </ruleml:Expr>
+                          <ruleml:Expr>
+                            <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:or" />
+                            <ruleml:Var>systemSetUpForArmedForce</ruleml:Var>
+                            <ruleml:Expr>
+                              <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:or" />
+                              <ruleml:Var>systemSetUpForPublicOrderForce</ruleml:Var>
+                              <ruleml:Var>systemSetUpForQualifyingIntelligenceBody</ruleml:Var>
+                            </ruleml:Expr>
+                          </ruleml:Expr>
+                        </ruleml:Expr>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Var>rightConferredByPartIII</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                      <ruleml:Var>properDischargeOfDuties</ruleml:Var>
+                      <ruleml:Var>maintenanceOfDiscipline</ruleml:Var>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:exercise-record" />
+                <ruleml:Var>exercise</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Var>madeByLaw</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:parliament-maker" />
+                      <ruleml:Var>maker</ruleml:Var>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Var>inForceAtQuery</ruleml:Var>
+                    <ruleml:Var>coversQuery</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a34-indemnity">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:part-iii:articles-33-35:a34-indemnity-inputs" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Var>withinIndia</ruleml:Var>
+            <ruleml:Var>actInSameArea</ruleml:Var>
+            <ruleml:Var>martialLawWasInForce</ruleml:Var>
+            <ruleml:Var>firstActive</ruleml:Var>
+            <ruleml:Var>firstInactive</ruleml:Var>
+            <ruleml:Var>actTime</ruleml:Var>
+            <ruleml:Var>serviceStatus</ruleml:Var>
+            <ruleml:Var>actByPerson</ruleml:Var>
+            <ruleml:Var>orderNexus</ruleml:Var>
+            <ruleml:Var>exercise</ruleml:Var>
+            <ruleml:Var>maker</ruleml:Var>
+            <ruleml:Var>madeByLaw</ruleml:Var>
+            <ruleml:Var>inForceAtQuery</ruleml:Var>
+            <ruleml:Var>coversQuery</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:part-iii:articles-33-35:a34-indemnity-findings" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+              <ruleml:Var>withinIndia</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                <ruleml:Var>actInSameArea</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                  <ruleml:Var>martialLawWasInForce</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Var>actByPerson</ruleml:Var>
+                    <ruleml:Var>orderNexus</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                <ruleml:Var>withinIndia</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                  <ruleml:Var>actInSameArea</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Var>martialLawWasInForce</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                      <ruleml:Var>actByPerson</ruleml:Var>
+                      <ruleml:Var>orderNexus</ruleml:Var>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:at-or-before" />
+                  <ruleml:Var>firstActive</ruleml:Var>
+                  <ruleml:Var>actTime</ruleml:Var>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:strictly-before" />
+                  <ruleml:Var>actTime</ruleml:Var>
+                  <ruleml:Var>firstInactive</ruleml:Var>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:reading-status" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                <ruleml:Var>withinIndia</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                  <ruleml:Var>actInSameArea</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Var>martialLawWasInForce</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                      <ruleml:Var>actByPerson</ruleml:Var>
+                      <ruleml:Var>orderNexus</ruleml:Var>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                  <ruleml:Var>withinIndia</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Var>actInSameArea</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                      <ruleml:Var>martialLawWasInForce</ruleml:Var>
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                        <ruleml:Var>actByPerson</ruleml:Var>
+                        <ruleml:Var>orderNexus</ruleml:Var>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:at-or-before" />
+                    <ruleml:Var>firstActive</ruleml:Var>
+                    <ruleml:Var>actTime</ruleml:Var>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:strictly-before" />
+                    <ruleml:Var>actTime</ruleml:Var>
+                    <ruleml:Var>firstInactive</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                <ruleml:Var>withinIndia</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                  <ruleml:Var>actInSameArea</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Var>martialLawWasInForce</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                      <ruleml:Var>actByPerson</ruleml:Var>
+                      <ruleml:Var>orderNexus</ruleml:Var>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:exercise-record" />
+                <ruleml:Var>exercise</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Var>madeByLaw</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:parliament-maker" />
+                      <ruleml:Var>maker</ruleml:Var>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Var>inForceAtQuery</ruleml:Var>
+                    <ruleml:Var>coversQuery</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                  <ruleml:Var>withinIndia</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Var>actInSameArea</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                      <ruleml:Var>martialLawWasInForce</ruleml:Var>
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                        <ruleml:Var>actByPerson</ruleml:Var>
+                        <ruleml:Var>orderNexus</ruleml:Var>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:at-or-before" />
+                    <ruleml:Var>firstActive</ruleml:Var>
+                    <ruleml:Var>actTime</ruleml:Var>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:strictly-before" />
+                    <ruleml:Var>actTime</ruleml:Var>
+                    <ruleml:Var>firstInactive</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:exercise-record" />
+                <ruleml:Var>exercise</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Var>madeByLaw</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:parliament-maker" />
+                      <ruleml:Var>maker</ruleml:Var>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Var>inForceAtQuery</ruleml:Var>
+                    <ruleml:Var>coversQuery</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:reading-status" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                  <ruleml:Var>withinIndia</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Var>actInSameArea</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                      <ruleml:Var>martialLawWasInForce</ruleml:Var>
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                        <ruleml:Var>actByPerson</ruleml:Var>
+                        <ruleml:Var>orderNexus</ruleml:Var>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:exercise-record" />
+                  <ruleml:Var>exercise</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                      <ruleml:Var>madeByLaw</ruleml:Var>
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:parliament-maker" />
+                        <ruleml:Var>maker</ruleml:Var>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                      <ruleml:Var>inForceAtQuery</ruleml:Var>
+                      <ruleml:Var>coversQuery</ruleml:Var>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Var>withinIndia</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                      <ruleml:Var>actInSameArea</ruleml:Var>
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                        <ruleml:Var>martialLawWasInForce</ruleml:Var>
+                        <ruleml:Expr>
+                          <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                          <ruleml:Var>actByPerson</ruleml:Var>
+                          <ruleml:Var>orderNexus</ruleml:Var>
+                        </ruleml:Expr>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:at-or-before" />
+                      <ruleml:Var>firstActive</ruleml:Var>
+                      <ruleml:Var>actTime</ruleml:Var>
+                    </ruleml:Expr>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:strictly-before" />
+                      <ruleml:Var>actTime</ruleml:Var>
+                      <ruleml:Var>firstInactive</ruleml:Var>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:exercise-record" />
+                  <ruleml:Var>exercise</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                      <ruleml:Var>madeByLaw</ruleml:Var>
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:parliament-maker" />
+                        <ruleml:Var>maker</ruleml:Var>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                      <ruleml:Var>inForceAtQuery</ruleml:Var>
+                      <ruleml:Var>coversQuery</ruleml:Var>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a34-validation">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:part-iii:articles-33-35:a34-validation-inputs" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Var>withinIndia</ruleml:Var>
+            <ruleml:Var>actInSameArea</ruleml:Var>
+            <ruleml:Var>martialLawWasInForce</ruleml:Var>
+            <ruleml:Var>actTime</ruleml:Var>
+            <ruleml:Var>validationKind</ruleml:Var>
+            <ruleml:Var>underMartialLaw</ruleml:Var>
+            <ruleml:Var>exercise</ruleml:Var>
+            <ruleml:Var>maker</ruleml:Var>
+            <ruleml:Var>madeByLaw</ruleml:Var>
+            <ruleml:Var>inForceAtQuery</ruleml:Var>
+            <ruleml:Var>coversQuery</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:part-iii:articles-33-35:a34-validation-findings" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+              <ruleml:Var>withinIndia</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                <ruleml:Var>actInSameArea</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                  <ruleml:Var>martialLawWasInForce</ruleml:Var>
+                  <ruleml:Var>underMartialLaw</ruleml:Var>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+              <ruleml:Var>withinIndia</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                <ruleml:Var>actInSameArea</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                  <ruleml:Var>martialLawWasInForce</ruleml:Var>
+                  <ruleml:Var>underMartialLaw</ruleml:Var>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:reading-status" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                <ruleml:Var>withinIndia</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                  <ruleml:Var>actInSameArea</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Var>martialLawWasInForce</ruleml:Var>
+                    <ruleml:Var>underMartialLaw</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                <ruleml:Var>withinIndia</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                  <ruleml:Var>actInSameArea</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Var>martialLawWasInForce</ruleml:Var>
+                    <ruleml:Var>underMartialLaw</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                <ruleml:Var>withinIndia</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                  <ruleml:Var>actInSameArea</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Var>martialLawWasInForce</ruleml:Var>
+                    <ruleml:Var>underMartialLaw</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:exercise-record" />
+                <ruleml:Var>exercise</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Var>madeByLaw</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:parliament-maker" />
+                      <ruleml:Var>maker</ruleml:Var>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Var>inForceAtQuery</ruleml:Var>
+                    <ruleml:Var>coversQuery</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                <ruleml:Var>withinIndia</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                  <ruleml:Var>actInSameArea</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Var>martialLawWasInForce</ruleml:Var>
+                    <ruleml:Var>underMartialLaw</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:exercise-record" />
+                <ruleml:Var>exercise</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Var>madeByLaw</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:parliament-maker" />
+                      <ruleml:Var>maker</ruleml:Var>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Var>inForceAtQuery</ruleml:Var>
+                    <ruleml:Var>coversQuery</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:reading-status" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                  <ruleml:Var>withinIndia</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Var>actInSameArea</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                      <ruleml:Var>martialLawWasInForce</ruleml:Var>
+                      <ruleml:Var>underMartialLaw</ruleml:Var>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:exercise-record" />
+                  <ruleml:Var>exercise</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                      <ruleml:Var>madeByLaw</ruleml:Var>
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:parliament-maker" />
+                        <ruleml:Var>maker</ruleml:Var>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                      <ruleml:Var>inForceAtQuery</ruleml:Var>
+                      <ruleml:Var>coversQuery</ruleml:Var>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                  <ruleml:Var>withinIndia</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Var>actInSameArea</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                      <ruleml:Var>martialLawWasInForce</ruleml:Var>
+                      <ruleml:Var>underMartialLaw</ruleml:Var>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:exercise-record" />
+                  <ruleml:Var>exercise</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                      <ruleml:Var>madeByLaw</ruleml:Var>
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:parliament-maker" />
+                        <ruleml:Var>maker</ruleml:Var>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                      <ruleml:Var>inForceAtQuery</ruleml:Var>
+                      <ruleml:Var>coversQuery</ruleml:Var>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a35-power">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:part-iii:articles-33-35:a35-power-inputs" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Var>matter</ruleml:Var>
+            <ruleml:Var>matterEvidence</ruleml:Var>
+            <ruleml:Var>maker</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:part-iii:articles-33-35:a35-power-findings" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:legislative-power" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:reserved-matter" />
+                <ruleml:Var>matter</ruleml:Var>
+                <ruleml:Var>matterEvidence</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Var>maker</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a35-punishment-duty">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:part-iii:articles-33-35:a35-punishment-duty-inputs" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Var>declaredOffence</ruleml:Var>
+            <ruleml:Var>commencement</ruleml:Var>
+            <ruleml:Var>query</ruleml:Var>
+            <ruleml:Var>maker</ruleml:Var>
+            <ruleml:Var>madeByLaw</ruleml:Var>
+            <ruleml:Var>coversOffence</ruleml:Var>
+            <ruleml:Var>madeAt</ruleml:Var>
+            <ruleml:Var>latestTimely</ruleml:Var>
+            <ruleml:Var>enactedByQuery</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:part-iii:articles-33-35:a35-punishment-duty-findings" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+              <ruleml:Var>declaredOffence</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:at-or-before" />
+                <ruleml:Var>commencement</ruleml:Var>
+                <ruleml:Var>query</ruleml:Var>
+              </ruleml:Expr>
+            </ruleml:Expr>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                <ruleml:Var>declaredOffence</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:at-or-before" />
+                  <ruleml:Var>commencement</ruleml:Var>
+                  <ruleml:Var>query</ruleml:Var>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                  <ruleml:Var>madeByLaw</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:parliament-maker" />
+                    <ruleml:Var>maker</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                  <ruleml:Var>coversOffence</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:strictly-before" />
+                      <ruleml:Var>commencement</ruleml:Var>
+                      <ruleml:Var>madeAt</ruleml:Var>
+                    </ruleml:Expr>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:at-or-before" />
+                      <ruleml:Var>madeAt</ruleml:Var>
+                      <ruleml:Var>query</ruleml:Var>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                  <ruleml:Var>declaredOffence</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:at-or-before" />
+                    <ruleml:Var>commencement</ruleml:Var>
+                    <ruleml:Var>query</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Var>madeByLaw</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:parliament-maker" />
+                      <ruleml:Var>maker</ruleml:Var>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Var>coversOffence</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:strictly-before" />
+                        <ruleml:Var>commencement</ruleml:Var>
+                        <ruleml:Var>madeAt</ruleml:Var>
+                      </ruleml:Expr>
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:at-or-before" />
+                        <ruleml:Var>madeAt</ruleml:Var>
+                        <ruleml:Var>query</ruleml:Var>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:at-or-before" />
+                <ruleml:Var>madeAt</ruleml:Var>
+                <ruleml:Var>latestTimely</ruleml:Var>
+              </ruleml:Expr>
+            </ruleml:Expr>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                <ruleml:Var>declaredOffence</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:at-or-before" />
+                  <ruleml:Var>commencement</ruleml:Var>
+                  <ruleml:Var>query</ruleml:Var>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:not" />
+                  <ruleml:Var>enactedByQuery</ruleml:Var>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:strictly-before" />
+                  <ruleml:Var>latestTimely</ruleml:Var>
+                  <ruleml:Var>query</ruleml:Var>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a35-continuation">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:part-iii:articles-33-35:a35-continuation-inputs" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Var>matter</ruleml:Var>
+            <ruleml:Var>matterEvidence</ruleml:Var>
+            <ruleml:Var>inForceInIndiaImmediatelyBeforeUnder372</ruleml:Var>
+            <ruleml:Var>termsPermitAtQuery</ruleml:Var>
+            <ruleml:Var>appliesAfter372AdaptationsAndModifications</ruleml:Var>
+            <ruleml:Var>changes</ruleml:Var>
+            <ruleml:Var>completeThroughQuery</ruleml:Var>
+            <ruleml:Var>commencement</ruleml:Var>
+            <ruleml:Var>query</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:part-iii:articles-33-35:a35-continuation-findings" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:ending-change-in-record" />
+              <ruleml:Var>changes</ruleml:Var>
+              <ruleml:Var>completeThroughQuery</ruleml:Var>
+              <ruleml:Var>commencement</ruleml:Var>
+              <ruleml:Var>query</ruleml:Var>
+            </ruleml:Expr>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:at-or-before" />
+                <ruleml:Var>commencement</ruleml:Var>
+                <ruleml:Var>query</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:reserved-matter" />
+                  <ruleml:Var>matter</ruleml:Var>
+                  <ruleml:Var>matterEvidence</ruleml:Var>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                  <ruleml:Var>inForceInIndiaImmediatelyBeforeUnder372</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                    <ruleml:Var>termsPermitAtQuery</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:and" />
+                      <ruleml:Var>appliesAfter372AdaptationsAndModifications</ruleml:Var>
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:not" />
+                        <ruleml:Expr>
+                          <ruleml:Fun iri="urn:indian-laws:part-iii:articles-33-35:ending-change-in-record" />
+                          <ruleml:Var>changes</ruleml:Var>
+                          <ruleml:Var>completeThroughQuery</ruleml:Var>
+                          <ruleml:Var>commencement</ruleml:Var>
+                          <ruleml:Var>query</ruleml:Var>
+                        </ruleml:Expr>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

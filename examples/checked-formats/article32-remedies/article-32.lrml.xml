@@ -1,0 +1,268 @@
+<?xml version='1.0' encoding='utf-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec">
+  <lrml:LegalSources>
+    <lrml:LegalSource key="a32-src-1" sameAs="article-32.akn.xml#art_32__2026_09_10__clause_1" />
+    <lrml:LegalSource key="a32-src-2" sameAs="article-32.akn.xml#art_32__2026_09_10__clause_2" />
+    <lrml:LegalSource key="a32-src-3" sameAs="article-32.akn.xml#art_32__2026_09_10__clause_3" />
+    <lrml:LegalSource key="a32-src-4" sameAs="article-32.akn.xml#art_32__2026_09_10__clause_4" />
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#a32-src-1" />
+      <lrml:appliesSource keyref="#a32-src-4" />
+      <lrml:toTarget keyref="#a32-right-to-move" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#a32-src-2" />
+      <lrml:toTarget keyref="#a32-supreme-court-power" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#a32-src-3" />
+      <lrml:appliesSource keyref="#a32-src-2" />
+      <lrml:toTarget keyref="#a32-other-court-power" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#a32-src-4" />
+      <lrml:toTarget keyref="#a32-suspension-in-effect" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#a32-src-3" />
+      <lrml:toTarget keyref="#a32-delegation-entry" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#a32-src-4" />
+      <lrml:toTarget keyref="#a32-suspension-entry" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Statements key="a32-2026-09-10">
+    <lrml:ConstitutiveStatement key="a32-right-to-move">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article32:right-to-move-inputs" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Var>partIIIRight</ruleml:Var>
+            <ruleml:Var>seeksEnforcement</ruleml:Var>
+            <ruleml:Var>appropriateProceeding</ruleml:Var>
+            <ruleml:Var>day</ruleml:Var>
+            <ruleml:Var>suspensions</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article32:right-to-move" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article32:and" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article32:and" />
+                <ruleml:Var>partIIIRight</ruleml:Var>
+                <ruleml:Var>seeksEnforcement</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article32:and" />
+                <ruleml:Var>appropriateProceeding</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article32:not" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:article32:suspension-in-effect" />
+                    <ruleml:Var>day</ruleml:Var>
+                    <ruleml:Var>suspensions</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a32-supreme-court-power">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article32:supreme-court-power-inputs" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Var>partIIIRight</ruleml:Var>
+            <ruleml:Var>seeksEnforcement</ruleml:Var>
+            <ruleml:Var>power</ruleml:Var>
+            <ruleml:Var>appropriateRelief</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article32:supreme-court-power" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article32:and" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article32:and" />
+                <ruleml:Var>partIIIRight</ruleml:Var>
+                <ruleml:Var>seeksEnforcement</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article32:assessed-relief" />
+                <ruleml:Var>appropriateRelief</ruleml:Var>
+                <ruleml:Var>power</ruleml:Var>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a32-other-court-power">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article32:other-court-power-inputs" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Var>partIIIRight</ruleml:Var>
+            <ruleml:Var>seeksEnforcement</ruleml:Var>
+            <ruleml:Var>power</ruleml:Var>
+            <ruleml:Var>appropriateRelief</ruleml:Var>
+            <ruleml:Var>withinLocalLimits</ruleml:Var>
+            <ruleml:Var>day</ruleml:Var>
+            <ruleml:Var>laws</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article32:other-court-power" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article32:and" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article32:and" />
+                <ruleml:Var>partIIIRight</ruleml:Var>
+                <ruleml:Var>seeksEnforcement</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article32:and" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article32:assessed-relief" />
+                  <ruleml:Var>appropriateRelief</ruleml:Var>
+                  <ruleml:Var>power</ruleml:Var>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article32:and" />
+                  <ruleml:Var>withinLocalLimits</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:article32:record-any" />
+                    <ruleml:Var>laws</ruleml:Var>
+                    <ruleml:Ind iri="urn:indian-laws:article32:delegation-entry" />
+                    <ruleml:Var>day</ruleml:Var>
+                    <ruleml:Var>power</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a32-suspension-in-effect">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article32:suspension-in-effect-inputs" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Var>day</ruleml:Var>
+            <ruleml:Var>suspensions</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article32:suspension-in-effect" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article32:record-any" />
+              <ruleml:Var>suspensions</ruleml:Var>
+              <ruleml:Ind iri="urn:indian-laws:article32:suspension-entry" />
+              <ruleml:Var>day</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a32-delegation-entry">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article32:delegation-entry-inputs" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Var>byParliamentByLaw</ruleml:Var>
+            <ruleml:Var>empowersThisCourt</ruleml:Var>
+            <ruleml:Var>period</ruleml:Var>
+            <ruleml:Var>scope</ruleml:Var>
+            <ruleml:Var>day</ruleml:Var>
+            <ruleml:Var>power</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article32:delegation-entry" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article32:and" />
+              <ruleml:Var>byParliamentByLaw</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article32:and" />
+                <ruleml:Var>empowersThisCourt</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article32:and" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:article32:period-includes" />
+                    <ruleml:Var>period</ruleml:Var>
+                    <ruleml:Var>day</ruleml:Var>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:article32:grant-scope" />
+                    <ruleml:Var>scope</ruleml:Var>
+                    <ruleml:Var>power</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a32-suspension-entry">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article32:suspension-entry-inputs" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Var>constitutionProvides</ruleml:Var>
+            <ruleml:Var>operative</ruleml:Var>
+            <ruleml:Var>coversThisGuarantee</ruleml:Var>
+            <ruleml:Var>period</ruleml:Var>
+            <ruleml:Var>day</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article32:suspension-entry" />
+            <ruleml:Var>Case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article32:and" />
+              <ruleml:Var>constitutionProvides</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article32:and" />
+                <ruleml:Var>operative</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article32:and" />
+                  <ruleml:Var>coversThisGuarantee</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:article32:period-includes" />
+                    <ruleml:Var>period</ruleml:Var>
+                    <ruleml:Var>day</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

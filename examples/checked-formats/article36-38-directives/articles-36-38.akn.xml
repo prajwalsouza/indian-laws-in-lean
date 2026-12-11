@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <portion includedIn="#official-pdf">
+    <meta>
+      <identification source="#project">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/main"/>
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution"/>
+          <FRBRdate date="1949-11-26" name="adoption"/>
+          <FRBRauthor href="#constituent-assembly"/>
+          <FRBRcountry value="in"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/main"/>
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10"/>
+          <FRBRdate date="2026-09-10" name="source-consolidation"/>
+          <FRBRauthor href="#legislative-department"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/portion/Articles36-38.xml"/>
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10"/>
+          <FRBRdate date="2026-12-11" name="excerpt-encoded"/>
+          <FRBRauthor href="#project"/>
+          <FRBRformat value="application/xml"/>
+        </FRBRManifestation>
+      </identification>
+      <references source="#project">
+        <original eId="official-pdf" href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=52" showAs="Legislative Department consolidation, 10 September 2026, PDF page 52, printed page 21"/>
+        <TLCOrganization eId="project" href="urn:indian-laws:isolated-xml-catchup:2026-12-10" showAs="Isolated XML catch-up projection"/>
+        <TLCOrganization eId="constituent-assembly" href="https://sansad.in/" showAs="Constituent Assembly of India"/>
+        <TLCOrganization eId="legislative-department" href="https://www.legislative.gov.in/" showAs="Legislative Department, Government of India"/>
+      </references>
+      <notes source="#official-pdf">
+        <note eId="art_38__2026_09_10__note_1" marker="1" placement="bottom">
+          <p>Art. 38 renumbered as cl. (1) by the Constitution (Forty-fourth Amendment) Act, 1978, s. 9 (w.e.f. <date date="1979-06-20">20-6-1979</date>).</p>
+        </note>
+        <note eId="art_38__2026_09_10__note_2" marker="2" placement="bottom">
+          <p>Ins. by s. 9, ibid. (w.e.f. <date date="1979-06-20">20-6-1979</date>).</p>
+        </note>
+      </notes>
+    </meta>
+    <portionBody>
+      <part eId="part_IV__2026_09_10">
+        <num>PART IV</num>
+        <heading>DIRECTIVE PRINCIPLES OF STATE POLICY</heading>
+        <article eId="art_36__2026_09_10">
+          <num>36.</num>
+          <heading>Definition.—</heading>
+          <content>
+            <p eId="art_36__2026_09_10__definition">In this Part, unless the context otherwise requires, “the State” has the same meaning as in Part III.</p>
+          </content>
+        </article>
+        <article eId="art_37__2026_09_10">
+          <num>37.</num>
+          <heading>Application of the principles contained in this Part.—</heading>
+          <content>
+            <p><span eId="art_37__2026_09_10__court">The provisions contained in this Part shall not be enforceable by any court</span>, but the <span eId="art_37__2026_09_10__governance">principles therein laid down are nevertheless fundamental in the governance of the country</span> and <span eId="art_37__2026_09_10__lawmaking">it shall be the duty of the State to apply these principles in making laws.</span></p>
+          </content>
+        </article>
+        <article eId="art_38__2026_09_10">
+          <num>38.</num>
+          <heading>State to secure a social order for the promotion of welfare of the people.—</heading>
+          <paragraph eId="art_38__2026_09_10__clause_1">
+            <num><noteRef href="#art_38__2026_09_10__note_1" marker="1"/><decoration>[(1)]</decoration></num>
+            <content>
+              <p>The State shall strive to promote the welfare of the people by securing and protecting as effectively as it may a social order in which justice, social, economic and political, shall inform all the institutions of the national life.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="art_38__2026_09_10__clause_2">
+            <num><noteRef href="#art_38__2026_09_10__note_2" marker="2"/><decoration>[</decoration>(2)</num>
+            <content>
+              <p>The State shall, in particular, strive to minimise the inequalities in income, and endeavour to eliminate inequalities in status, facilities and opportunities, not only amongst individuals but also amongst groups of people residing in different areas or engaged in different vocations.<decoration>]</decoration></p>
+            </content>
+          </paragraph>
+        </article>
+      </part>
+    </portionBody>
+  </portion>
+</akomaNtoso>

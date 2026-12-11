@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <act name="constitution-extract">
+    <meta>
+      <identification source="#source">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/!art-58-and-60"/>
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution"/>
+          <FRBRdate date="1949-11-26" name="adoption"/>
+          <FRBRauthor href="#constituent_assembly"/>
+          <FRBRcountry value="in"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/!art-58-and-60"/>
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10"/>
+          <FRBRdate date="2026-09-10" name="consolidation"/>
+          <FRBRauthor href="#source"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/!art-58-and-60.xml"/>
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/!art-58-and-60.xml"/>
+          <FRBRdate date="2026-12-11" name="transcription"/>
+          <FRBRauthor href="#transcriber"/>
+        </FRBRManifestation>
+      </identification>
+      <references source="#source">
+        <TLCOrganization eId="constituent_assembly" href="urn:in:constituent-assembly" showAs="Constituent Assembly"/>
+        <TLCReference name="consolidation" eId="source" href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=59" showAs="Legislative Department consolidation, 10 September 2026, physical PDF pages 59–60"/>
+        <TLCReference name="transcriber" eId="transcriber" href="urn:constitution-excerpt:2026-09-10:articles-58-and-60" showAs="Constitution excerpt transcription"/>
+      </references>
+    </meta>
+    <body>
+      <article eId="art_58">
+        <num>58.</num>
+        <heading>Qualifications for election as President.</heading>
+        <clause eId="art_58__cl_1">
+          <num>(1)</num>
+          <intro><p>No person shall be eligible for election as President unless he—</p></intro>
+          <paragraph eId="art_58__cl_1__para_a"><num>(a)</num><content><p>is a citizen of India,</p></content></paragraph>
+          <paragraph eId="art_58__cl_1__para_b"><num>(b)</num><content><p>has completed the age of <span eId="art_58__cl_1__para_b__age">thirty-five</span> years, and</p></content></paragraph>
+          <paragraph eId="art_58__cl_1__para_c"><num>(c)</num><content><p>is qualified for election as a member of the House of the People.</p></content></paragraph>
+        </clause>
+        <clause eId="art_58__cl_2">
+          <num>(2)</num>
+          <content><p>A person shall not be eligible for election as President if he holds any office of profit under the Government of India or the Government of any State or under any local or other authority subject to the control of any of the said Governments.</p></content>
+        </clause>
+        <hcontainer name="explanation" eId="art_58__explanation">
+          <heading>Explanation.</heading>
+          <content><p>For the purposes of this article, a person shall not be deemed to hold any office of profit by reason only that he is the President or Vice-President of the Union or the Governor<authorialNote eId="art_58__explanation__note_1" marker="1***"><p>The words “or Rajpramukh or Uparajpramukh” omitted by the Constitution (Seventh Amendment) Act, 1956, s. 29 and Sch. (w.e.f. 1-11-1956).</p></authorialNote> of any State or is a Minister either for the Union or for any State.</p></content>
+        </hcontainer>
+      </article>
+      <article eId="art_60">
+        <num>60.</num>
+        <heading>Oath or affirmation by the President.</heading>
+        <intro><p><span eId="art_60__capacity">Every President and every person acting as President or discharging the functions of the President</span> shall, <span eId="art_60__timing">before entering upon his office</span>, <span eId="art_60__acts">make and subscribe</span> <span eId="art_60__witness">in the presence of the Chief Justice of India or, in his absence, the senior-most Judge of the Supreme Court available</span>, an oath or affirmation in the following form, that is to say—</p></intro>
+        <hcontainer name="prescribedForm" eId="art_60__form">
+          <content>
+            <p>"<span eId="art_60__form__name">I, A.B.,</span> <span eId="art_60__form__oath">do swear in the name of God</span><br/><span eId="art_60__form__affirmation">solemnly affirm</span><br/><span eId="art_60__form__faithfulness">that I will faithfully</span> <span eId="art_60__form__execute">execute the office of President</span> (<span eId="art_60__form__functions">or discharge the functions of the President</span>) <span eId="art_60__form__country">of India</span> <span eId="art_60__form__defence">and will to the best of my ability preserve, protect and defend the Constitution and the law</span> <span eId="art_60__form__service">and that I will devote myself to the service and well-being of the people of India.</span>".</p>
+          </content>
+        </hcontainer>
+      </article>
+    </body>
+  </act>
+</akomaNtoso>

@@ -1,0 +1,289 @@
+<?xml version='1.0' encoding='utf-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec">
+  <lrml:LegalSources>
+    <lrml:LegalSource key="art_18__2026_09_10__clause_1" sameAs="article-18.akn.xml#art_18__2026_09_10__clause_1" />
+    <lrml:LegalSource key="art_18__2026_09_10__clause_2" sameAs="article-18.akn.xml#art_18__2026_09_10__clause_2" />
+    <lrml:LegalSource key="art_18__2026_09_10__clause_3" sameAs="article-18.akn.xml#art_18__2026_09_10__clause_3" />
+    <lrml:LegalSource key="art_18__2026_09_10__clause_4" sameAs="article-18.akn.xml#art_18__2026_09_10__clause_4" />
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_18__2026_09_10__clause_1" />
+      <lrml:toTarget keyref="#a18-clause-1" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_18__2026_09_10__clause_2" />
+      <lrml:toTarget keyref="#a18-clause-2" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_18__2026_09_10__clause_3" />
+      <lrml:toTarget keyref="#a18-clause-3" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_18__2026_09_10__clause_4" />
+      <lrml:toTarget keyref="#a18-clause-4" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Statements key="a18-2026-09-10">
+    <lrml:ConstitutiveStatement key="a18-clause-1">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article18:clause-1-supplied-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>start</ruleml:Var>
+            <ruleml:Var>end</ruleml:Var>
+            <ruleml:Var>instant</ruleml:Var>
+            <ruleml:Var>occurred</ruleml:Var>
+            <ruleml:Var>byState</ruleml:Var>
+            <ruleml:Var>isTitle</ruleml:Var>
+            <ruleml:Var>military</ruleml:Var>
+            <ruleml:Var>academic</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article18:clause-1-prohibition-finding" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article18:and" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article18:active" />
+                <ruleml:Var>start</ruleml:Var>
+                <ruleml:Var>end</ruleml:Var>
+                <ruleml:Var>instant</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article18:and" />
+                <ruleml:Var>occurred</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article18:and" />
+                  <ruleml:Var>byState</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:article18:and" />
+                    <ruleml:Var>isTitle</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:article18:not" />
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:article18:or" />
+                        <ruleml:Var>military</ruleml:Var>
+                        <ruleml:Var>academic</ruleml:Var>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a18-clause-2">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article18:clause-2-supplied-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>start</ruleml:Var>
+            <ruleml:Var>end</ruleml:Var>
+            <ruleml:Var>instant</ruleml:Var>
+            <ruleml:Var>occurred</ruleml:Var>
+            <ruleml:Var>citizen</ruleml:Var>
+            <ruleml:Var>offices</ruleml:Var>
+            <ruleml:Var>officeRecordComplete</ruleml:Var>
+            <ruleml:Var>fromForeign</ruleml:Var>
+            <ruleml:Var>underForeign</ruleml:Var>
+            <ruleml:Var>isTitle</ruleml:Var>
+            <ruleml:Var>isPresent</ruleml:Var>
+            <ruleml:Var>isEmolument</ruleml:Var>
+            <ruleml:Var>isOffice</ruleml:Var>
+            <ruleml:Var>consent</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article18:clause-2-prohibition-finding" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article18:and" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article18:and" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article18:active" />
+                  <ruleml:Var>start</ruleml:Var>
+                  <ruleml:Var>end</ruleml:Var>
+                  <ruleml:Var>instant</ruleml:Var>
+                </ruleml:Expr>
+                <ruleml:Var>occurred</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article18:and" />
+                <ruleml:Var>citizen</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article18:and" />
+                  <ruleml:Var>fromForeign</ruleml:Var>
+                  <ruleml:Var>isTitle</ruleml:Var>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a18-clause-3">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article18:clause-3-supplied-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>start</ruleml:Var>
+            <ruleml:Var>end</ruleml:Var>
+            <ruleml:Var>instant</ruleml:Var>
+            <ruleml:Var>occurred</ruleml:Var>
+            <ruleml:Var>citizen</ruleml:Var>
+            <ruleml:Var>offices</ruleml:Var>
+            <ruleml:Var>officeRecordComplete</ruleml:Var>
+            <ruleml:Var>fromForeign</ruleml:Var>
+            <ruleml:Var>underForeign</ruleml:Var>
+            <ruleml:Var>isTitle</ruleml:Var>
+            <ruleml:Var>isPresent</ruleml:Var>
+            <ruleml:Var>isEmolument</ruleml:Var>
+            <ruleml:Var>isOffice</ruleml:Var>
+            <ruleml:Var>consent</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article18:clause-3-prohibition-finding" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article18:and" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article18:and" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article18:active" />
+                  <ruleml:Var>start</ruleml:Var>
+                  <ruleml:Var>end</ruleml:Var>
+                  <ruleml:Var>instant</ruleml:Var>
+                </ruleml:Expr>
+                <ruleml:Var>occurred</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article18:and" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article18:not" />
+                  <ruleml:Var>citizen</ruleml:Var>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article18:and" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:article18:office-held" />
+                    <ruleml:Var>offices</ruleml:Var>
+                    <ruleml:Var>officeRecordComplete</ruleml:Var>
+                    <ruleml:Var>instant</ruleml:Var>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:article18:and" />
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:article18:and" />
+                      <ruleml:Var>fromForeign</ruleml:Var>
+                      <ruleml:Var>isTitle</ruleml:Var>
+                    </ruleml:Expr>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:article18:not" />
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:article18:consent-effective" />
+                        <ruleml:Var>consent</ruleml:Var>
+                        <ruleml:Var>instant</ruleml:Var>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a18-clause-4">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article18:clause-4-supplied-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>start</ruleml:Var>
+            <ruleml:Var>end</ruleml:Var>
+            <ruleml:Var>instant</ruleml:Var>
+            <ruleml:Var>occurred</ruleml:Var>
+            <ruleml:Var>citizen</ruleml:Var>
+            <ruleml:Var>offices</ruleml:Var>
+            <ruleml:Var>officeRecordComplete</ruleml:Var>
+            <ruleml:Var>fromForeign</ruleml:Var>
+            <ruleml:Var>underForeign</ruleml:Var>
+            <ruleml:Var>isTitle</ruleml:Var>
+            <ruleml:Var>isPresent</ruleml:Var>
+            <ruleml:Var>isEmolument</ruleml:Var>
+            <ruleml:Var>isOffice</ruleml:Var>
+            <ruleml:Var>consent</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article18:clause-4-prohibition-finding" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article18:and" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article18:and" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article18:active" />
+                  <ruleml:Var>start</ruleml:Var>
+                  <ruleml:Var>end</ruleml:Var>
+                  <ruleml:Var>instant</ruleml:Var>
+                </ruleml:Expr>
+                <ruleml:Var>occurred</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article18:and" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article18:office-held" />
+                  <ruleml:Var>offices</ruleml:Var>
+                  <ruleml:Var>officeRecordComplete</ruleml:Var>
+                  <ruleml:Var>instant</ruleml:Var>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article18:and" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:article18:or" />
+                    <ruleml:Var>fromForeign</ruleml:Var>
+                    <ruleml:Var>underForeign</ruleml:Var>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:article18:and" />
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:article18:or" />
+                      <ruleml:Var>isPresent</ruleml:Var>
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:article18:or" />
+                        <ruleml:Var>isEmolument</ruleml:Var>
+                        <ruleml:Var>isOffice</ruleml:Var>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:article18:not" />
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:article18:consent-effective" />
+                        <ruleml:Var>consent</ruleml:Var>
+                        <ruleml:Var>instant</ruleml:Var>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec">
+  <lrml:Comment>Assessment projection for Part IV, official consolidation of 10 September 2026, physical PDF page 53. Conditions are evaluated with affirmative, negative or unresolved findings. Unresolved findings track missing evidence and pending authority independently. Outcome labels are relative to the submitted evidence and reading. For Article 41, completed equal outcomes agree, completed unequal outcomes are disputed, and either unresolved outcome leaves the comparison open with combined questions. These assessments decide no eligibility, remedy or authoritative interpretation.</lrml:Comment>
+  <lrml:LegalSources>
+    <lrml:LegalSource key="src_art_41" sameAs="constitution.xml#art_41"/>
+    <lrml:LegalSource key="src_art_41__capacity" sameAs="constitution.xml#art_41__capacity"/>
+    <lrml:LegalSource key="src_art_41__development" sameAs="constitution.xml#art_41__development"/>
+    <lrml:LegalSource key="src_art_41__rights" sameAs="constitution.xml#art_41__rights"/>
+    <lrml:LegalSource key="src_art_41__cases" sameAs="constitution.xml#art_41__cases"/>
+    <lrml:LegalSource key="src_art_41__provision" sameAs="constitution.xml#art_41__provision"/>
+    <lrml:LegalSource key="src_art_42" sameAs="constitution.xml#art_42"/>
+    <lrml:LegalSource key="src_art_43" sameAs="constitution.xml#art_43"/>
+    <lrml:LegalSource key="src_art_42__conditions" sameAs="constitution.xml#art_42__conditions"/>
+    <lrml:LegalSource key="src_art_42__relief" sameAs="constitution.xml#art_42__relief"/>
+    <lrml:LegalSource key="src_art_43__workers" sameAs="constitution.xml#art_43__workers"/>
+    <lrml:LegalSource key="src_art_43__cottage" sameAs="constitution.xml#art_43__cottage"/>
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association key="link_a41_casesQualifyAssistance">
+      <lrml:appliesSource keyref="#src_art_41"/>
+      <lrml:appliesSource keyref="#src_art_41__capacity"/>
+      <lrml:appliesSource keyref="#src_art_41__development"/>
+      <lrml:appliesSource keyref="#src_art_41__rights"/>
+      <lrml:appliesSource keyref="#src_art_41__cases"/>
+      <lrml:toTarget keyref="#a41_casesQualifyAssistance"/>
+    </lrml:Association>
+    <lrml:Association key="link_a41_casesQualifyAllRights">
+      <lrml:appliesSource keyref="#src_art_41"/>
+      <lrml:appliesSource keyref="#src_art_41__capacity"/>
+      <lrml:appliesSource keyref="#src_art_41__development"/>
+      <lrml:appliesSource keyref="#src_art_41__rights"/>
+      <lrml:appliesSource keyref="#src_art_41__cases"/>
+      <lrml:toTarget keyref="#a41_casesQualifyAllRights"/>
+    </lrml:Association>
+    <lrml:Association key="link_a41_provision">
+      <lrml:appliesSource keyref="#src_art_41__provision"/>
+      <lrml:toTarget keyref="#a41_provision"/>
+    </lrml:Association>
+    <lrml:Association key="link_a42_application">
+      <lrml:appliesSource keyref="#src_art_42"/>
+      <lrml:toTarget keyref="#a42_application"/>
+    </lrml:Association>
+    <lrml:Association key="link_a43_application">
+      <lrml:appliesSource keyref="#src_art_43"/>
+      <lrml:toTarget keyref="#a43_application"/>
+    </lrml:Association>
+    <lrml:Association key="link_a42_provision">
+      <lrml:appliesSource keyref="#src_art_42__conditions"/>
+      <lrml:appliesSource keyref="#src_art_42__relief"/>
+      <lrml:toTarget keyref="#a42_provision"/>
+    </lrml:Association>
+    <lrml:Association key="link_a43_workers">
+      <lrml:appliesSource keyref="#src_art_43__workers"/>
+      <lrml:toTarget keyref="#a43_workers"/>
+    </lrml:Association>
+    <lrml:Association key="link_a43_cottages">
+      <lrml:appliesSource keyref="#src_art_43__cottage"/>
+      <lrml:toTarget keyref="#a43_cottages"/>
+    </lrml:Association>
+    <lrml:Association key="link_a43_endeavour">
+      <lrml:appliesSource keyref="#src_art_43"/>
+      <lrml:appliesSource keyref="#src_art_43__workers"/>
+      <lrml:appliesSource keyref="#src_art_43__cottage"/>
+      <lrml:toTarget keyref="#a43_endeavour"/>
+    </lrml:Association>
+    <lrml:Association key="link_outcome_no_any">
+      <lrml:appliesSource keyref="#src_art_41"/>
+      <lrml:appliesSource keyref="#src_art_42"/>
+      <lrml:appliesSource keyref="#src_art_43"/>
+      <lrml:toTarget keyref="#outcome_no_any"/>
+    </lrml:Association>
+    <lrml:Association key="link_outcome_yes_yes">
+      <lrml:appliesSource keyref="#src_art_41"/>
+      <lrml:appliesSource keyref="#src_art_42"/>
+      <lrml:appliesSource keyref="#src_art_43"/>
+      <lrml:toTarget keyref="#outcome_yes_yes"/>
+    </lrml:Association>
+    <lrml:Association key="link_outcome_yes_no">
+      <lrml:appliesSource keyref="#src_art_41"/>
+      <lrml:appliesSource keyref="#src_art_42"/>
+      <lrml:appliesSource keyref="#src_art_43"/>
+      <lrml:toTarget keyref="#outcome_yes_no"/>
+    </lrml:Association>
+    <lrml:Association key="link_outcome_yes_unknown">
+      <lrml:appliesSource keyref="#src_art_41"/>
+      <lrml:appliesSource keyref="#src_art_42"/>
+      <lrml:appliesSource keyref="#src_art_43"/>
+      <lrml:toTarget keyref="#outcome_yes_unknown"/>
+    </lrml:Association>
+    <lrml:Association key="link_outcome_unknown_yes">
+      <lrml:appliesSource keyref="#src_art_41"/>
+      <lrml:appliesSource keyref="#src_art_42"/>
+      <lrml:appliesSource keyref="#src_art_43"/>
+      <lrml:toTarget keyref="#outcome_unknown_yes"/>
+    </lrml:Association>
+    <lrml:Association key="link_outcome_unknown_no">
+      <lrml:appliesSource keyref="#src_art_41"/>
+      <lrml:appliesSource keyref="#src_art_42"/>
+      <lrml:appliesSource keyref="#src_art_43"/>
+      <lrml:toTarget keyref="#outcome_unknown_no"/>
+    </lrml:Association>
+    <lrml:Association key="link_outcome_unknown_unknown">
+      <lrml:appliesSource keyref="#src_art_41"/>
+      <lrml:appliesSource keyref="#src_art_42"/>
+      <lrml:appliesSource keyref="#src_art_43"/>
+      <lrml:toTarget keyref="#outcome_unknown_unknown"/>
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Statements>
+    <lrml:ConstitutiveStatement key="a41_casesQualifyAssistance">
+      <lrml:Comment>Case qualifiers apply to public assistance alone. Both readings require separate findings on economic capacity and development. Capacity can use an assessed finding or comparable inclusive bounds at the submitted scale. The development metric and cross-scale evidence remain open.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if><ruleml:And>
+      <ruleml:Atom><ruleml:Rel>textOnSnapshot</ruleml:Rel><ruleml:Ind>20260910</ruleml:Ind></ruleml:Atom>
+      <ruleml:Atom><ruleml:Rel>authorityApplicability</ruleml:Rel></ruleml:Atom>
+      <ruleml:And>
+        <ruleml:Atom><ruleml:Rel>economicCapacityAtMost</ruleml:Rel></ruleml:Atom>
+        <ruleml:Atom><ruleml:Rel>withinDevelopmentLimits</ruleml:Rel></ruleml:Atom>
+      </ruleml:And>
+      <ruleml:Or>
+        <ruleml:Atom><ruleml:Rel>rightIs</ruleml:Rel><ruleml:Ind>work</ruleml:Ind></ruleml:Atom>
+        <ruleml:Atom><ruleml:Rel>rightIs</ruleml:Rel><ruleml:Ind>education</ruleml:Ind></ruleml:Atom>
+        <ruleml:Or>
+          <ruleml:Atom><ruleml:Rel>caseFinding</ruleml:Rel><ruleml:Ind>unemployment</ruleml:Ind></ruleml:Atom>
+          <ruleml:Atom><ruleml:Rel>caseFinding</ruleml:Rel><ruleml:Ind>oldAge</ruleml:Ind></ruleml:Atom>
+          <ruleml:Atom><ruleml:Rel>caseFinding</ruleml:Rel><ruleml:Ind>sickness</ruleml:Ind></ruleml:Atom>
+          <ruleml:Atom><ruleml:Rel>caseFinding</ruleml:Rel><ruleml:Ind>disablement</ruleml:Ind></ruleml:Atom>
+          <ruleml:Atom><ruleml:Rel>caseFinding</ruleml:Rel><ruleml:Ind>otherUndeservedWant</ruleml:Ind></ruleml:Atom>
+        </ruleml:Or>
+      </ruleml:Or>
+    </ruleml:And></ruleml:if>
+        <ruleml:then><ruleml:Atom><ruleml:Rel>scope</ruleml:Rel><ruleml:Ind>41</ruleml:Ind><ruleml:Ind>casesQualifyAssistance</ruleml:Ind></ruleml:Atom></ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a41_casesQualifyAllRights">
+      <lrml:Comment>Case qualifiers apply to work, education and public assistance. The classification of undeserved want remains open.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if><ruleml:And>
+      <ruleml:Atom><ruleml:Rel>textOnSnapshot</ruleml:Rel><ruleml:Ind>20260910</ruleml:Ind></ruleml:Atom>
+      <ruleml:Atom><ruleml:Rel>authorityApplicability</ruleml:Rel></ruleml:Atom>
+      <ruleml:And>
+        <ruleml:Atom><ruleml:Rel>economicCapacityAtMost</ruleml:Rel></ruleml:Atom>
+        <ruleml:Atom><ruleml:Rel>withinDevelopmentLimits</ruleml:Rel></ruleml:Atom>
+      </ruleml:And>
+      <ruleml:Or>
+        <ruleml:Atom><ruleml:Rel>caseFinding</ruleml:Rel><ruleml:Ind>unemployment</ruleml:Ind></ruleml:Atom>
+        <ruleml:Atom><ruleml:Rel>caseFinding</ruleml:Rel><ruleml:Ind>oldAge</ruleml:Ind></ruleml:Atom>
+        <ruleml:Atom><ruleml:Rel>caseFinding</ruleml:Rel><ruleml:Ind>sickness</ruleml:Ind></ruleml:Atom>
+        <ruleml:Atom><ruleml:Rel>caseFinding</ruleml:Rel><ruleml:Ind>disablement</ruleml:Ind></ruleml:Atom>
+        <ruleml:Atom><ruleml:Rel>caseFinding</ruleml:Rel><ruleml:Ind>otherUndeservedWant</ruleml:Ind></ruleml:Atom>
+      </ruleml:Or>
+    </ruleml:And></ruleml:if>
+        <ruleml:then><ruleml:Atom><ruleml:Rel>scope</ruleml:Rel><ruleml:Ind>41</ruleml:Ind><ruleml:Ind>casesQualifyAllRights</ruleml:Ind></ruleml:Atom></ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a41_provision">
+      <lrml:Comment>The showing concerns effective State provision for the submitted right and scale.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if><ruleml:Atom><ruleml:Rel>effectiveProvision</ruleml:Rel></ruleml:Atom></ruleml:if>
+        <ruleml:then><ruleml:Atom><ruleml:Rel>showing</ruleml:Rel><ruleml:Ind>41</ruleml:Ind></ruleml:Atom></ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a42_application">
+      <lrml:Comment>Evidence about other dates and any competent determination affecting applicability remains open.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if><ruleml:And>
+      <ruleml:Atom><ruleml:Rel>textOnSnapshot</ruleml:Rel><ruleml:Ind>20260910</ruleml:Ind></ruleml:Atom>
+      <ruleml:Atom><ruleml:Rel>authorityApplicability</ruleml:Rel></ruleml:Atom>
+    </ruleml:And></ruleml:if>
+        <ruleml:then><ruleml:Atom><ruleml:Rel>scope</ruleml:Rel><ruleml:Ind>42</ruleml:Ind><ruleml:Ind>single</ruleml:Ind></ruleml:Atom></ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a43_application">
+      <lrml:Comment>Evidence about other dates and any competent determination affecting applicability remains open.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if><ruleml:And>
+      <ruleml:Atom><ruleml:Rel>textOnSnapshot</ruleml:Rel><ruleml:Ind>20260910</ruleml:Ind></ruleml:Atom>
+      <ruleml:Atom><ruleml:Rel>authorityApplicability</ruleml:Rel></ruleml:Atom>
+    </ruleml:And></ruleml:if>
+        <ruleml:then><ruleml:Atom><ruleml:Rel>scope</ruleml:Rel><ruleml:Ind>43</ruleml:Ind><ruleml:Ind>single</ruleml:Ind></ruleml:Atom></ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a42_provision">
+      <lrml:Comment>Possible work-condition readings focus on the design of safeguards or also require evidence of whether the safeguards secure just and humane conditions in practice. Possible maternity-relief readings ask whether provision exists or also assess the adequacy of its form and extent. These possibilities remain open. The model accepts supplied findings and gives no eligibility rule, statutory benchmark or relief schedule.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if><ruleml:And>
+      <ruleml:Atom><ruleml:Rel>workConditionsProvision</ruleml:Rel></ruleml:Atom>
+      <ruleml:Atom><ruleml:Rel>securesJustConditions</ruleml:Rel></ruleml:Atom>
+      <ruleml:Atom><ruleml:Rel>securesHumaneConditions</ruleml:Rel></ruleml:Atom>
+      <ruleml:Atom><ruleml:Rel>maternityReliefProvision</ruleml:Rel></ruleml:Atom>
+    </ruleml:And></ruleml:if>
+        <ruleml:then><ruleml:Atom><ruleml:Rel>showing</ruleml:Rel><ruleml:Ind>42</ruleml:Ind></ruleml:Atom></ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a43_workers">
+      <lrml:Comment>Each worker class and aim requires a showing of State endeavour through a supported means. What constitutes suitable means, adequate effort and a living wage remains open. An effort-based reading asks about State measures directed to the stated aims. An attainment-based reading would also ask whether the stated aims were achieved. The supplied model tests effort. Evidence of attainment may inform that inquiry, and an independent attainment standard remains open.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if><ruleml:And>
+      <ruleml:Or><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>agricultural</ruleml:Ind><ruleml:Ind>work</ruleml:Ind><ruleml:Ind>suitableLegislation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>agricultural</ruleml:Ind><ruleml:Ind>work</ruleml:Ind><ruleml:Ind>economicOrganisation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>agricultural</ruleml:Ind><ruleml:Ind>work</ruleml:Ind><ruleml:Ind>otherWay</ruleml:Ind></ruleml:Atom></ruleml:Or>
+      <ruleml:Or><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>agricultural</ruleml:Ind><ruleml:Ind>livingWage</ruleml:Ind><ruleml:Ind>suitableLegislation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>agricultural</ruleml:Ind><ruleml:Ind>livingWage</ruleml:Ind><ruleml:Ind>economicOrganisation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>agricultural</ruleml:Ind><ruleml:Ind>livingWage</ruleml:Ind><ruleml:Ind>otherWay</ruleml:Ind></ruleml:Atom></ruleml:Or>
+      <ruleml:Or><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>agricultural</ruleml:Ind><ruleml:Ind>conditionsForDecentStandardOfLife</ruleml:Ind><ruleml:Ind>suitableLegislation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>agricultural</ruleml:Ind><ruleml:Ind>conditionsForDecentStandardOfLife</ruleml:Ind><ruleml:Ind>economicOrganisation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>agricultural</ruleml:Ind><ruleml:Ind>conditionsForDecentStandardOfLife</ruleml:Ind><ruleml:Ind>otherWay</ruleml:Ind></ruleml:Atom></ruleml:Or>
+      <ruleml:Or><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>agricultural</ruleml:Ind><ruleml:Ind>conditionsForFullEnjoymentOfLeisure</ruleml:Ind><ruleml:Ind>suitableLegislation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>agricultural</ruleml:Ind><ruleml:Ind>conditionsForFullEnjoymentOfLeisure</ruleml:Ind><ruleml:Ind>economicOrganisation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>agricultural</ruleml:Ind><ruleml:Ind>conditionsForFullEnjoymentOfLeisure</ruleml:Ind><ruleml:Ind>otherWay</ruleml:Ind></ruleml:Atom></ruleml:Or>
+      <ruleml:Or><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>agricultural</ruleml:Ind><ruleml:Ind>conditionsForSocialOpportunities</ruleml:Ind><ruleml:Ind>suitableLegislation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>agricultural</ruleml:Ind><ruleml:Ind>conditionsForSocialOpportunities</ruleml:Ind><ruleml:Ind>economicOrganisation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>agricultural</ruleml:Ind><ruleml:Ind>conditionsForSocialOpportunities</ruleml:Ind><ruleml:Ind>otherWay</ruleml:Ind></ruleml:Atom></ruleml:Or>
+      <ruleml:Or><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>agricultural</ruleml:Ind><ruleml:Ind>conditionsForCulturalOpportunities</ruleml:Ind><ruleml:Ind>suitableLegislation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>agricultural</ruleml:Ind><ruleml:Ind>conditionsForCulturalOpportunities</ruleml:Ind><ruleml:Ind>economicOrganisation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>agricultural</ruleml:Ind><ruleml:Ind>conditionsForCulturalOpportunities</ruleml:Ind><ruleml:Ind>otherWay</ruleml:Ind></ruleml:Atom></ruleml:Or>
+      <ruleml:Or><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>industrial</ruleml:Ind><ruleml:Ind>work</ruleml:Ind><ruleml:Ind>suitableLegislation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>industrial</ruleml:Ind><ruleml:Ind>work</ruleml:Ind><ruleml:Ind>economicOrganisation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>industrial</ruleml:Ind><ruleml:Ind>work</ruleml:Ind><ruleml:Ind>otherWay</ruleml:Ind></ruleml:Atom></ruleml:Or>
+      <ruleml:Or><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>industrial</ruleml:Ind><ruleml:Ind>livingWage</ruleml:Ind><ruleml:Ind>suitableLegislation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>industrial</ruleml:Ind><ruleml:Ind>livingWage</ruleml:Ind><ruleml:Ind>economicOrganisation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>industrial</ruleml:Ind><ruleml:Ind>livingWage</ruleml:Ind><ruleml:Ind>otherWay</ruleml:Ind></ruleml:Atom></ruleml:Or>
+      <ruleml:Or><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>industrial</ruleml:Ind><ruleml:Ind>conditionsForDecentStandardOfLife</ruleml:Ind><ruleml:Ind>suitableLegislation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>industrial</ruleml:Ind><ruleml:Ind>conditionsForDecentStandardOfLife</ruleml:Ind><ruleml:Ind>economicOrganisation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>industrial</ruleml:Ind><ruleml:Ind>conditionsForDecentStandardOfLife</ruleml:Ind><ruleml:Ind>otherWay</ruleml:Ind></ruleml:Atom></ruleml:Or>
+      <ruleml:Or><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>industrial</ruleml:Ind><ruleml:Ind>conditionsForFullEnjoymentOfLeisure</ruleml:Ind><ruleml:Ind>suitableLegislation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>industrial</ruleml:Ind><ruleml:Ind>conditionsForFullEnjoymentOfLeisure</ruleml:Ind><ruleml:Ind>economicOrganisation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>industrial</ruleml:Ind><ruleml:Ind>conditionsForFullEnjoymentOfLeisure</ruleml:Ind><ruleml:Ind>otherWay</ruleml:Ind></ruleml:Atom></ruleml:Or>
+      <ruleml:Or><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>industrial</ruleml:Ind><ruleml:Ind>conditionsForSocialOpportunities</ruleml:Ind><ruleml:Ind>suitableLegislation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>industrial</ruleml:Ind><ruleml:Ind>conditionsForSocialOpportunities</ruleml:Ind><ruleml:Ind>economicOrganisation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>industrial</ruleml:Ind><ruleml:Ind>conditionsForSocialOpportunities</ruleml:Ind><ruleml:Ind>otherWay</ruleml:Ind></ruleml:Atom></ruleml:Or>
+      <ruleml:Or><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>industrial</ruleml:Ind><ruleml:Ind>conditionsForCulturalOpportunities</ruleml:Ind><ruleml:Ind>suitableLegislation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>industrial</ruleml:Ind><ruleml:Ind>conditionsForCulturalOpportunities</ruleml:Ind><ruleml:Ind>economicOrganisation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>industrial</ruleml:Ind><ruleml:Ind>conditionsForCulturalOpportunities</ruleml:Ind><ruleml:Ind>otherWay</ruleml:Ind></ruleml:Atom></ruleml:Or>
+      <ruleml:Or><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>other</ruleml:Ind><ruleml:Ind>work</ruleml:Ind><ruleml:Ind>suitableLegislation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>other</ruleml:Ind><ruleml:Ind>work</ruleml:Ind><ruleml:Ind>economicOrganisation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>other</ruleml:Ind><ruleml:Ind>work</ruleml:Ind><ruleml:Ind>otherWay</ruleml:Ind></ruleml:Atom></ruleml:Or>
+      <ruleml:Or><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>other</ruleml:Ind><ruleml:Ind>livingWage</ruleml:Ind><ruleml:Ind>suitableLegislation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>other</ruleml:Ind><ruleml:Ind>livingWage</ruleml:Ind><ruleml:Ind>economicOrganisation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>other</ruleml:Ind><ruleml:Ind>livingWage</ruleml:Ind><ruleml:Ind>otherWay</ruleml:Ind></ruleml:Atom></ruleml:Or>
+      <ruleml:Or><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>other</ruleml:Ind><ruleml:Ind>conditionsForDecentStandardOfLife</ruleml:Ind><ruleml:Ind>suitableLegislation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>other</ruleml:Ind><ruleml:Ind>conditionsForDecentStandardOfLife</ruleml:Ind><ruleml:Ind>economicOrganisation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>other</ruleml:Ind><ruleml:Ind>conditionsForDecentStandardOfLife</ruleml:Ind><ruleml:Ind>otherWay</ruleml:Ind></ruleml:Atom></ruleml:Or>
+      <ruleml:Or><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>other</ruleml:Ind><ruleml:Ind>conditionsForFullEnjoymentOfLeisure</ruleml:Ind><ruleml:Ind>suitableLegislation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>other</ruleml:Ind><ruleml:Ind>conditionsForFullEnjoymentOfLeisure</ruleml:Ind><ruleml:Ind>economicOrganisation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>other</ruleml:Ind><ruleml:Ind>conditionsForFullEnjoymentOfLeisure</ruleml:Ind><ruleml:Ind>otherWay</ruleml:Ind></ruleml:Atom></ruleml:Or>
+      <ruleml:Or><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>other</ruleml:Ind><ruleml:Ind>conditionsForSocialOpportunities</ruleml:Ind><ruleml:Ind>suitableLegislation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>other</ruleml:Ind><ruleml:Ind>conditionsForSocialOpportunities</ruleml:Ind><ruleml:Ind>economicOrganisation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>other</ruleml:Ind><ruleml:Ind>conditionsForSocialOpportunities</ruleml:Ind><ruleml:Ind>otherWay</ruleml:Ind></ruleml:Atom></ruleml:Or>
+      <ruleml:Or><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>other</ruleml:Ind><ruleml:Ind>conditionsForCulturalOpportunities</ruleml:Ind><ruleml:Ind>suitableLegislation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>other</ruleml:Ind><ruleml:Ind>conditionsForCulturalOpportunities</ruleml:Ind><ruleml:Ind>economicOrganisation</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>workerEffort</ruleml:Rel><ruleml:Ind>other</ruleml:Ind><ruleml:Ind>conditionsForCulturalOpportunities</ruleml:Ind><ruleml:Ind>otherWay</ruleml:Ind></ruleml:Atom></ruleml:Or>
+    </ruleml:And></ruleml:if>
+        <ruleml:then><ruleml:Atom><ruleml:Rel>workersShowing</ruleml:Rel></ruleml:Atom></ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a43_cottages">
+      <lrml:Comment>Rural location, cottage-industry classification and promotional effort are supplied findings. Evidence on either individual or co-operative basis can satisfy this component.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if><ruleml:Or>
+      <ruleml:And><ruleml:Atom><ruleml:Rel>cottageFinding</ruleml:Rel><ruleml:Ind>individual</ruleml:Ind><ruleml:Ind>ruralArea</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>cottageFinding</ruleml:Rel><ruleml:Ind>individual</ruleml:Ind><ruleml:Ind>cottageIndustry</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>cottageFinding</ruleml:Rel><ruleml:Ind>individual</ruleml:Ind><ruleml:Ind>effortToPromote</ruleml:Ind></ruleml:Atom></ruleml:And>
+      <ruleml:And><ruleml:Atom><ruleml:Rel>cottageFinding</ruleml:Rel><ruleml:Ind>cooperative</ruleml:Ind><ruleml:Ind>ruralArea</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>cottageFinding</ruleml:Rel><ruleml:Ind>cooperative</ruleml:Ind><ruleml:Ind>cottageIndustry</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>cottageFinding</ruleml:Rel><ruleml:Ind>cooperative</ruleml:Ind><ruleml:Ind>effortToPromote</ruleml:Ind></ruleml:Atom></ruleml:And>
+    </ruleml:Or></ruleml:if>
+        <ruleml:then><ruleml:Atom><ruleml:Rel>cottagesShowing</ruleml:Rel></ruleml:Atom></ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a43_endeavour">
+      <ruleml:Rule>
+        <ruleml:if><ruleml:And>
+      <ruleml:Atom><ruleml:Rel>workersShowing</ruleml:Rel></ruleml:Atom>
+      <ruleml:Atom><ruleml:Rel>cottagesShowing</ruleml:Rel></ruleml:Atom>
+    </ruleml:And></ruleml:if>
+        <ruleml:then><ruleml:Atom><ruleml:Rel>showing</ruleml:Rel><ruleml:Ind>43</ruleml:Ind></ruleml:Atom></ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="outcome_no_any">
+      <ruleml:Rule>
+        <ruleml:if><ruleml:And><ruleml:Atom><ruleml:Rel>scopeIs</ruleml:Rel><ruleml:Ind>no</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>showingIs</ruleml:Rel><ruleml:Ind>any</ruleml:Ind></ruleml:Atom></ruleml:And></ruleml:if>
+        <ruleml:then><ruleml:Atom><ruleml:Rel>assessmentOutcome</ruleml:Rel><ruleml:Ind>outsideScope</ruleml:Ind><ruleml:Ind>none</ruleml:Ind></ruleml:Atom></ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="outcome_yes_yes">
+      <ruleml:Rule>
+        <ruleml:if><ruleml:And><ruleml:Atom><ruleml:Rel>scopeIs</ruleml:Rel><ruleml:Ind>yes</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>showingIs</ruleml:Rel><ruleml:Ind>yes</ruleml:Ind></ruleml:Atom></ruleml:And></ruleml:if>
+        <ruleml:then><ruleml:Atom><ruleml:Rel>assessmentOutcome</ruleml:Rel><ruleml:Ind>met</ruleml:Ind><ruleml:Ind>none</ruleml:Ind></ruleml:Atom></ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="outcome_yes_no">
+      <ruleml:Rule>
+        <ruleml:if><ruleml:And><ruleml:Atom><ruleml:Rel>scopeIs</ruleml:Rel><ruleml:Ind>yes</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>showingIs</ruleml:Rel><ruleml:Ind>no</ruleml:Ind></ruleml:Atom></ruleml:And></ruleml:if>
+        <ruleml:then><ruleml:Atom><ruleml:Rel>assessmentOutcome</ruleml:Rel><ruleml:Ind>unmet</ruleml:Ind><ruleml:Ind>none</ruleml:Ind></ruleml:Atom></ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="outcome_yes_unknown">
+      <ruleml:Rule>
+        <ruleml:if><ruleml:And><ruleml:Atom><ruleml:Rel>scopeIs</ruleml:Rel><ruleml:Ind>yes</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>showingIs</ruleml:Rel><ruleml:Ind>unknown</ruleml:Ind></ruleml:Atom></ruleml:And></ruleml:if>
+        <ruleml:then><ruleml:Atom><ruleml:Rel>assessmentOutcome</ruleml:Rel><ruleml:Ind>undetermined</ruleml:Ind><ruleml:Ind>showing</ruleml:Ind></ruleml:Atom></ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="outcome_unknown_yes">
+      <ruleml:Rule>
+        <ruleml:if><ruleml:And><ruleml:Atom><ruleml:Rel>scopeIs</ruleml:Rel><ruleml:Ind>unknown</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>showingIs</ruleml:Rel><ruleml:Ind>yes</ruleml:Ind></ruleml:Atom></ruleml:And></ruleml:if>
+        <ruleml:then><ruleml:Atom><ruleml:Rel>assessmentOutcome</ruleml:Rel><ruleml:Ind>undetermined</ruleml:Ind><ruleml:Ind>scope</ruleml:Ind></ruleml:Atom></ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="outcome_unknown_no">
+      <ruleml:Rule>
+        <ruleml:if><ruleml:And><ruleml:Atom><ruleml:Rel>scopeIs</ruleml:Rel><ruleml:Ind>unknown</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>showingIs</ruleml:Rel><ruleml:Ind>no</ruleml:Ind></ruleml:Atom></ruleml:And></ruleml:if>
+        <ruleml:then><ruleml:Atom><ruleml:Rel>assessmentOutcome</ruleml:Rel><ruleml:Ind>undetermined</ruleml:Ind><ruleml:Ind>scope</ruleml:Ind></ruleml:Atom></ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="outcome_unknown_unknown">
+      <ruleml:Rule>
+        <ruleml:if><ruleml:And><ruleml:Atom><ruleml:Rel>scopeIs</ruleml:Rel><ruleml:Ind>unknown</ruleml:Ind></ruleml:Atom><ruleml:Atom><ruleml:Rel>showingIs</ruleml:Rel><ruleml:Ind>unknown</ruleml:Ind></ruleml:Atom></ruleml:And></ruleml:if>
+        <ruleml:then><ruleml:Atom><ruleml:Rel>assessmentOutcome</ruleml:Rel><ruleml:Ind>undetermined</ruleml:Ind><ruleml:Ind>both</ruleml:Ind></ruleml:Atom></ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

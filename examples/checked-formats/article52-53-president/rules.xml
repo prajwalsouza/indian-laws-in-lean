@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LegalRuleML xmlns="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:r="http://ruleml.org/spec">
+  <Comment>Historical representation of the English consolidation dated 10 September 2026, physical PDF page 57. Earlier versions, amendment history and later legal operation remain open. The scoped evidence comparison uses yes, no and unknown. For conditional statements these are findings on the specified coverage or requirement. Unknown denotes unresolved evidence. No on a savings test means its conditions fail on the supplied evidence.</Comment>
+  <LegalSources>
+    <LegalSource key="s52" sameAs="constitution.xml#art_52"/>
+    <LegalSource key="s53_1" sameAs="constitution.xml#art_53__cl_1"/>
+    <LegalSource key="s53_2" sameAs="constitution.xml#art_53__cl_2"/>
+    <LegalSource key="s53_3" sameAs="constitution.xml#art_53__cl_3"/>
+    <LegalSource key="s53_3a" sameAs="constitution.xml#art_53__cl_3__para_a"/>
+    <LegalSource key="s53_3b" sameAs="constitution.xml#art_53__cl_3__para_b"/>
+  </LegalSources>
+  <Associations>
+    <Association><appliesSource keyref="#s52"/><toTarget keyref="#office"/><toTarget keyref="#officeEvidence"/></Association>
+    <Association><appliesSource keyref="#s53_1"/><toTarget keyref="#executiveVesting"/><toTarget keyref="#executiveExercise"/></Association>
+    <Association><appliesSource keyref="#s53_2"/><toTarget keyref="#commandVesting"/><toTarget keyref="#commandRegulation"/></Association>
+    <Association><appliesSource keyref="#s53_3"/><appliesSource keyref="#s53_3a"/><toTarget keyref="#nonTransfer"/></Association>
+    <Association><appliesSource keyref="#s53_3"/><appliesSource keyref="#s53_3b"/><toTarget keyref="#nonPrevention"/></Association>
+  </Associations>
+  <Statements>
+    <ConstitutiveStatement key="office">
+      <Comment>One possible reading of “there shall be” treats it as a claim about a serving officeholder. This encoding takes it as a requirement for the office itself. Identity, occupancy and vacancy are unresolved by this text.</Comment>
+      <r:Rule><r:then><r:Atom><r:Rel>RequiredOffice</r:Rel><r:Ind>President of India</r:Ind></r:Atom></r:then></r:Rule>
+    </ConstitutiveStatement>
+    <ConstitutiveStatement key="officeEvidence">
+      <r:Rule>
+        <r:if><r:Atom><r:Rel>OfficeExists</r:Rel><r:Ind>President of India</r:Ind></r:Atom></r:if>
+        <r:then><r:Atom><r:Rel>OfficeRequirementSatisfied</r:Rel><r:Ind>President of India</r:Ind></r:Atom></r:then>
+      </r:Rule>
+    </ConstitutiveStatement>
+    <ConstitutiveStatement key="executiveVesting">
+      <r:Rule><r:then><r:Atom><r:Rel>UnionExecutivePowerVestedIn</r:Rel><r:Ind>President</r:Ind></r:Atom></r:then></r:Rule>
+    </ConstitutiveStatement>
+    <ConstitutiveStatement key="executiveExercise">
+      <Comment>A vesting-only reading could treat a presidential route as sufficient. This encoding applies constitutional conformity to both routes. Evidence of subordination and conformity has to be supplied. The rules establish neither identity nor actual authorization.</Comment>
+      <r:Rule>
+        <r:if>
+          <r:And>
+            <r:Or>
+              <r:Atom><r:Rel>DirectByPresident</r:Rel><r:Var>exercise</r:Var></r:Atom>
+              <r:And>
+                <r:Atom><r:Rel>ThroughOfficer</r:Rel><r:Var>exercise</r:Var></r:Atom>
+                <r:Atom><r:Rel>OfficerSubordinateToPresident</r:Rel><r:Var>exercise</r:Var></r:Atom>
+              </r:And>
+            </r:Or>
+            <r:Atom><r:Rel>ConformsToConstitution</r:Rel><r:Var>exercise</r:Var></r:Atom>
+          </r:And>
+        </r:if>
+        <r:then><r:Atom><r:Rel>ConstitutionalExecutiveExercise</r:Rel><r:Var>exercise</r:Var></r:Atom></r:then>
+      </r:Rule>
+    </ConstitutiveStatement>
+    <ConstitutiveStatement key="commandVesting">
+      <Comment>Formal attribution in the supplied text.</Comment>
+      <r:Rule><r:then><r:Atom><r:Rel>SupremeCommandVestedIn</r:Rel><r:Ind>President</r:Ind></r:Atom></r:then></r:Rule>
+    </ConstitutiveStatement>
+    <ConstitutiveStatement key="commandRegulation">
+      <Comment>Documentary requirement. The applicable law and its content are open in the supplied extract.</Comment>
+      <r:Rule><r:then><r:Atom><r:Rel>ExerciseRegulatedByLaw</r:Rel><r:Ind>Supreme command of the Defence Forces of the Union</r:Ind></r:Atom></r:then></r:Rule>
+    </ConstitutiveStatement>
+    <ConstitutiveStatement key="nonTransfer">
+      <Comment>A broad reading of vesting could deem these functions transferred. Paragraph (a) preserves them against a deemed transfer under Article 53 itself. Which law qualifies as existing law, the assignment it makes and any independent transfer remain open.</Comment>
+      <r:Rule>
+        <r:if>
+          <r:And>
+            <r:Or>
+              <r:Atom><r:Rel>RecipientIsStateGovernment</r:Rel><r:Var>assignment</r:Var></r:Atom>
+              <r:Atom><r:Rel>RecipientIsOtherNonPresidentialAuthority</r:Rel><r:Var>assignment</r:Var></r:Atom>
+            </r:Or>
+            <r:Atom><r:Rel>ConferredByExistingLaw</r:Rel><r:Var>assignment</r:Var></r:Atom>
+          </r:And>
+        </r:if>
+        <r:then><r:Atom><r:Rel>NoDeemedTransferUnderArticle53</r:Rel><r:Var>assignment</r:Var></r:Atom></r:then>
+      </r:Rule>
+    </ConstitutiveStatement>
+    <ConstitutiveStatement key="nonPrevention">
+      <Comment>A broader reading could take the saving as validating every conferral by Parliament. This encoding concerns a bar arising from Article 53 itself. The conferring law, covered functions, recipient and any independent validity limits require separate evidence.</Comment>
+      <r:Rule>
+        <r:if>
+          <r:And>
+            <r:Or>
+              <r:Atom><r:Rel>RecipientIsStateGovernment</r:Rel><r:Var>conferral</r:Var></r:Atom>
+              <r:Atom><r:Rel>RecipientIsOtherNonPresidentialAuthority</r:Rel><r:Var>conferral</r:Var></r:Atom>
+            </r:Or>
+            <r:Atom><r:Rel>ConferredByParliamentByLaw</r:Rel><r:Var>conferral</r:Var></r:Atom>
+          </r:And>
+        </r:if>
+        <r:then><r:Atom><r:Rel>NoArticle53BarToParliamentaryConferral</r:Rel><r:Var>conferral</r:Var></r:Atom></r:then>
+      </r:Rule>
+    </ConstitutiveStatement>
+  </Statements>
+</LegalRuleML>

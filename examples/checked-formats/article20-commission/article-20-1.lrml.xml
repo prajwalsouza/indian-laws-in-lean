@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec">
+  <lrml:LegalSources>
+    <lrml:LegalSource key="art_20__2026_09_10__clause_1__conviction" sameAs="article-20-1.akn.xml#art_20__2026_09_10__clause_1__conviction" />
+    <lrml:LegalSource key="art_20__2026_09_10__clause_1__penalty" sameAs="article-20-1.akn.xml#art_20__2026_09_10__clause_1__penalty" />
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_20__2026_09_10__clause_1__conviction" />
+      <lrml:toTarget keyref="#a20-clause1-conviction" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_20__2026_09_10__clause_1__penalty" />
+      <lrml:toTarget keyref="#a20-clause1-penalty" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Statements key="a20-clause1-2026-09-10">
+    <lrml:ConstitutiveStatement key="a20-clause1-conviction">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article20:clause1:conviction-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>commissionTime</ruleml:Var>
+            <ruleml:Var>conviction</ruleml:Var>
+            <ruleml:Var>chargedActViolatedLawInForce</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article20:clause1:convictionWithoutViolationOfLawInForce" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article20:clause1:both" />
+              <ruleml:Var>conviction</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article20:clause1:commission-consensus" />
+                <ruleml:Var>commissionTime</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article20:clause1:negate-history" />
+                  <ruleml:Var>chargedActViolatedLawInForce</ruleml:Var>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a20-clause1-penalty">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article20:clause1:penalty-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>commissionTime</ruleml:Var>
+            <ruleml:Var>penaltyImposed</ruleml:Var>
+            <ruleml:Var>imposedSeverity</ruleml:Var>
+            <ruleml:Var>penaltyLimit</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article20:clause1:excessivePenalty" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article20:clause1:both" />
+              <ruleml:Var>penaltyImposed</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article20:clause1:commission-consensus" />
+                <ruleml:Var>commissionTime</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article20:clause1:strictly-exceeds-history" />
+                  <ruleml:Var>imposedSeverity</ruleml:Var>
+                  <ruleml:Var>penaltyLimit</ruleml:Var>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

@@ -1,0 +1,1436 @@
+<?xml version='1.0' encoding='utf-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec">
+  <lrml:LegalSources>
+    <lrml:LegalSource key="in_const__2026_09_10__31a_1_intro" sameAs="article-31ab.akn.xml#in_const__2026_09_10__31a_1_intro" />
+    <lrml:LegalSource key="in_const__2026_09_10__31a_1_a" sameAs="article-31ab.akn.xml#in_const__2026_09_10__31a_1_a" />
+    <lrml:LegalSource key="in_const__2026_09_10__31a_1_b" sameAs="article-31ab.akn.xml#in_const__2026_09_10__31a_1_b" />
+    <lrml:LegalSource key="in_const__2026_09_10__31a_1_c" sameAs="article-31ab.akn.xml#in_const__2026_09_10__31a_1_c" />
+    <lrml:LegalSource key="in_const__2026_09_10__31a_1_d" sameAs="article-31ab.akn.xml#in_const__2026_09_10__31a_1_d" />
+    <lrml:LegalSource key="in_const__2026_09_10__31a_1_e" sameAs="article-31ab.akn.xml#in_const__2026_09_10__31a_1_e" />
+    <lrml:LegalSource key="in_const__2026_09_10__31a_1_grounds" sameAs="article-31ab.akn.xml#in_const__2026_09_10__31a_1_grounds" />
+    <lrml:LegalSource key="in_const__2026_09_10__31a_p1" sameAs="article-31ab.akn.xml#in_const__2026_09_10__31a_p1" />
+    <lrml:LegalSource key="in_const__2026_09_10__31a_p2" sameAs="article-31ab.akn.xml#in_const__2026_09_10__31a_p2" />
+    <lrml:LegalSource key="in_const__2026_09_10__31a_2_a_intro" sameAs="article-31ab.akn.xml#in_const__2026_09_10__31a_2_a_intro" />
+    <lrml:LegalSource key="in_const__2026_09_10__31a_2_a_i" sameAs="article-31ab.akn.xml#in_const__2026_09_10__31a_2_a_i" />
+    <lrml:LegalSource key="in_const__2026_09_10__31a_2_a_ii" sameAs="article-31ab.akn.xml#in_const__2026_09_10__31a_2_a_ii" />
+    <lrml:LegalSource key="in_const__2026_09_10__31a_2_a_iii" sameAs="article-31ab.akn.xml#in_const__2026_09_10__31a_2_a_iii" />
+    <lrml:LegalSource key="in_const__2026_09_10__31a_2_b" sameAs="article-31ab.akn.xml#in_const__2026_09_10__31a_2_b" />
+    <lrml:LegalSource key="in_const__2026_09_10__31b_relation" sameAs="article-31ab.akn.xml#in_const__2026_09_10__31b_relation" />
+    <lrml:LegalSource key="in_const__2026_09_10__31b_listing" sameAs="article-31ab.akn.xml#in_const__2026_09_10__31b_listing" />
+    <lrml:LegalSource key="in_const__2026_09_10__31b_grounds" sameAs="article-31ab.akn.xml#in_const__2026_09_10__31b_grounds" />
+    <lrml:LegalSource key="in_const__2026_09_10__31b_disposition" sameAs="article-31ab.akn.xml#in_const__2026_09_10__31b_disposition" />
+    <lrml:LegalSource key="in_const__2026_09_10__31b_continuation" sameAs="article-31ab.akn.xml#in_const__2026_09_10__31b_continuation" />
+    <lrml:LegalSource key="in_const__2026_09_10__note47_4" sameAs="article-31ab.akn.xml#in_const__2026_09_10__note47_4" />
+    <lrml:LegalSource key="in_const__2026_09_10__note47_5" sameAs="article-31ab.akn.xml#in_const__2026_09_10__note47_5" />
+    <lrml:LegalSource key="in_const__2026_09_10__note48_1" sameAs="article-31ab.akn.xml#in_const__2026_09_10__note48_1" />
+    <lrml:LegalSource key="in_const__2026_09_10__note48_2" sameAs="article-31ab.akn.xml#in_const__2026_09_10__note48_2" />
+    <lrml:LegalSource key="in_const__2026_09_10__note48_3" sameAs="article-31ab.akn.xml#in_const__2026_09_10__note48_3" />
+    <lrml:LegalSource key="in_const__2026_09_10__note48_4" sameAs="article-31ab.akn.xml#in_const__2026_09_10__note48_4" />
+    <lrml:LegalSource key="in_const__2026_09_10__note48_5" sameAs="article-31ab.akn.xml#in_const__2026_09_10__note48_5" />
+    <lrml:LegalSource key="in_const__2026_09_10__note49_1" sameAs="article-31ab.akn.xml#in_const__2026_09_10__note49_1" />
+    <lrml:LegalSource key="in_const__2026_09_10__note49_2" sameAs="article-31ab.akn.xml#in_const__2026_09_10__note49_2" />
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31a_2_a_intro" />
+      <lrml:toTarget keyref="#estate" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31a_2_a_i" />
+      <lrml:toTarget keyref="#estate" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31a_2_a_ii" />
+      <lrml:toTarget keyref="#estate" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31a_2_a_iii" />
+      <lrml:toTarget keyref="#estate" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__note48_3" />
+      <lrml:toTarget keyref="#estate" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__note48_4" />
+      <lrml:toTarget keyref="#estate" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__note48_5" />
+      <lrml:toTarget keyref="#estate" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31a_2_b" />
+      <lrml:toTarget keyref="#estate-right" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31a_2_a_intro" />
+      <lrml:toTarget keyref="#estate-right" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__note49_1" />
+      <lrml:toTarget keyref="#estate-right" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31a_1_a" />
+      <lrml:toTarget keyref="#category-a" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31a_1_b" />
+      <lrml:toTarget keyref="#category-b" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31a_1_c" />
+      <lrml:toTarget keyref="#category-c" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31a_1_d" />
+      <lrml:toTarget keyref="#category-d" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31a_1_e" />
+      <lrml:toTarget keyref="#category-e" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31a_1_intro" />
+      <lrml:toTarget keyref="#provision-coverage" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31a_1_a" />
+      <lrml:toTarget keyref="#provision-coverage" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31a_1_b" />
+      <lrml:toTarget keyref="#provision-coverage" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31a_1_c" />
+      <lrml:toTarget keyref="#provision-coverage" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31a_1_d" />
+      <lrml:toTarget keyref="#provision-coverage" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31a_1_e" />
+      <lrml:toTarget keyref="#provision-coverage" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31a_1_intro" />
+      <lrml:toTarget keyref="#law-coverage" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31a_1_a" />
+      <lrml:toTarget keyref="#law-coverage" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31a_1_b" />
+      <lrml:toTarget keyref="#law-coverage" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31a_1_c" />
+      <lrml:toTarget keyref="#law-coverage" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31a_1_d" />
+      <lrml:toTarget keyref="#law-coverage" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31a_1_e" />
+      <lrml:toTarget keyref="#law-coverage" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31a_p1" />
+      <lrml:toTarget keyref="#state-assent" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31a_1_intro" />
+      <lrml:toTarget keyref="#voidness-bar-31a" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31a_1_grounds" />
+      <lrml:toTarget keyref="#voidness-bar-31a" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31a_p1" />
+      <lrml:toTarget keyref="#voidness-bar-31a" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__note47_4" />
+      <lrml:toTarget keyref="#voidness-bar-31a" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__note47_5" />
+      <lrml:toTarget keyref="#voidness-bar-31a" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__note48_1" />
+      <lrml:toTarget keyref="#voidness-bar-31a" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__note48_2" />
+      <lrml:toTarget keyref="#voidness-bar-31a" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__note48_3" />
+      <lrml:toTarget keyref="#voidness-bar-31a" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31a_p2" />
+      <lrml:toTarget keyref="#ceiling-coverage" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31a_p2" />
+      <lrml:toTarget keyref="#compensation-sufficient" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31a_p2" />
+      <lrml:toTarget keyref="#acquisition-object-coverage" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31a_1_a" />
+      <lrml:toTarget keyref="#acquisition-bar" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31a_p1" />
+      <lrml:toTarget keyref="#acquisition-bar" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31a_p2" />
+      <lrml:toTarget keyref="#acquisition-bar" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__note48_2" />
+      <lrml:toTarget keyref="#acquisition-bar" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31b_listing" />
+      <lrml:toTarget keyref="#listing-applies" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__note49_2" />
+      <lrml:toTarget keyref="#listing-applies" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31b_listing" />
+      <lrml:toTarget keyref="#subject-covered" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31b_grounds" />
+      <lrml:toTarget keyref="#part-iii-ground" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31b_relation" />
+      <lrml:toTarget keyref="#voidness-bar-31b" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31b_listing" />
+      <lrml:toTarget keyref="#voidness-bar-31b" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31b_grounds" />
+      <lrml:toTarget keyref="#voidness-bar-31b" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__note49_2" />
+      <lrml:toTarget keyref="#voidness-bar-31b" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31b_listing" />
+      <lrml:toTarget keyref="#disposition-override" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31b_grounds" />
+      <lrml:toTarget keyref="#disposition-override" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31b_disposition" />
+      <lrml:toTarget keyref="#disposition-override" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31b_continuation" />
+      <lrml:toTarget keyref="#disposition-override" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__note49_2" />
+      <lrml:toTarget keyref="#disposition-override" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31b_continuation" />
+      <lrml:toTarget keyref="#legislative-displacement" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31b_listing" />
+      <lrml:toTarget keyref="#continuation" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__31b_continuation" />
+      <lrml:toTarget keyref="#continuation" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#in_const__2026_09_10__note49_2" />
+      <lrml:toTarget keyref="#continuation" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Statements key="articles-31ab-2026-09-10">
+    <lrml:ConstitutiveStatement key="estate">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:estate-supplied-inputs" />
+            <ruleml:Var>estate</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:estate" />
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:any" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                <ruleml:Var>estate</ruleml:Var>
+                <ruleml:Ind>"local"</ruleml:Ind>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:classify" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                  <ruleml:Var>estate</ruleml:Var>
+                  <ruleml:Ind>"grant"</ruleml:Ind>
+                </ruleml:Expr>
+                <ruleml:Ind>["jagir","inam","muafi","similarGrant"]</ruleml:Ind>
+                <ruleml:Ind>null</ruleml:Ind>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:all" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                  <ruleml:Var>estate</ruleml:Var>
+                  <ruleml:Ind>"janmam"</ruleml:Ind>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:classify" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                    <ruleml:Var>estate</ruleml:Var>
+                    <ruleml:Ind>"region"</ruleml:Ind>
+                  </ruleml:Expr>
+                  <ruleml:Ind>["tamilNadu","keralam"]</ruleml:Ind>
+                  <ruleml:Ind>null</ruleml:Ind>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                <ruleml:Var>estate</ruleml:Var>
+                <ruleml:Ind>"ryotwari"</ruleml:Ind>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                <ruleml:Var>estate</ruleml:Var>
+                <ruleml:Ind>"agriculture"</ruleml:Ind>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                <ruleml:Var>estate</ruleml:Var>
+                <ruleml:Ind>"ancillary"</ruleml:Ind>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="estate-right">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:estate-right-supplied-inputs" />
+            <ruleml:Var>right</ruleml:Var>
+            <ruleml:Var>estate</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:estate-right" />
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:all" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:estate" />
+                <ruleml:Var>estate</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                <ruleml:Var>right</ruleml:Var>
+                <ruleml:Ind>"relates"</ruleml:Ind>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:any" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:all" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                    <ruleml:Var>right</ruleml:Var>
+                    <ruleml:Ind>"vests"</ruleml:Ind>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:classify" />
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                      <ruleml:Var>right</ruleml:Var>
+                      <ruleml:Ind>"holder"</ruleml:Ind>
+                    </ruleml:Expr>
+                    <ruleml:Ind>["proprietor","subProprietor","underProprietor","tenureHolder","raiyat","underRaiyat","otherIntermediary"]</ruleml:Ind>
+                    <ruleml:Ind>null</ruleml:Ind>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                  <ruleml:Var>right</ruleml:Var>
+                  <ruleml:Ind>"revenue"</ruleml:Ind>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                  <ruleml:Var>right</ruleml:Var>
+                  <ruleml:Ind>"other_recognized"</ruleml:Ind>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="category-a">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:category-a-supplied-inputs" />
+            <ruleml:Var>provision</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:category-a" />
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:choose" />
+              <ruleml:Var>provision</ruleml:Var>
+              <ruleml:Ind>"acquireEstate"</ruleml:Ind>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:all" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                  <ruleml:Var>provision</ruleml:Var>
+                  <ruleml:Ind>"by_state"</ruleml:Ind>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:estate" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                    <ruleml:Var>provision</ruleml:Var>
+                    <ruleml:Ind>"estate"</ruleml:Ind>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Ind>"acquireEstateRight"</ruleml:Ind>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:all" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                  <ruleml:Var>provision</ruleml:Var>
+                  <ruleml:Ind>"by_state"</ruleml:Ind>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:estate-right" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                    <ruleml:Var>provision</ruleml:Var>
+                    <ruleml:Ind>"right"</ruleml:Ind>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                    <ruleml:Var>provision</ruleml:Var>
+                    <ruleml:Ind>"estate"</ruleml:Ind>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Ind>"alterEstateRight"</ruleml:Ind>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:estate-right" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                  <ruleml:Var>provision</ruleml:Var>
+                  <ruleml:Ind>"right"</ruleml:Ind>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                  <ruleml:Var>provision</ruleml:Var>
+                  <ruleml:Ind>"estate"</ruleml:Ind>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Ind>"no"</ruleml:Ind>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="category-b">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:category-b-supplied-inputs" />
+            <ruleml:Var>provision</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:category-b" />
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:choose" />
+              <ruleml:Var>provision</ruleml:Var>
+              <ruleml:Ind>"takeOverManagement"</ruleml:Ind>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:all" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                  <ruleml:Var>provision</ruleml:Var>
+                  <ruleml:Ind>"by_state"</ruleml:Ind>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                  <ruleml:Var>provision</ruleml:Var>
+                  <ruleml:Ind>"limited"</ruleml:Ind>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:any" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                    <ruleml:Var>provision</ruleml:Var>
+                    <ruleml:Ind>"public_interest"</ruleml:Ind>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                    <ruleml:Var>provision</ruleml:Var>
+                    <ruleml:Ind>"proper_management"</ruleml:Ind>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Ind>"no"</ruleml:Ind>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="category-c">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:category-c-supplied-inputs" />
+            <ruleml:Var>provision</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:category-c" />
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:choose" />
+              <ruleml:Var>provision</ruleml:Var>
+              <ruleml:Ind>"amalgamateCorporations"</ruleml:Ind>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:all" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:at-least" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                    <ruleml:Var>provision</ruleml:Var>
+                    <ruleml:Ind>"count"</ruleml:Ind>
+                  </ruleml:Expr>
+                  <ruleml:Ind>{"lower":2,"upper":2}</ruleml:Ind>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:any" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                    <ruleml:Var>provision</ruleml:Var>
+                    <ruleml:Ind>"public_interest"</ruleml:Ind>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                    <ruleml:Var>provision</ruleml:Var>
+                    <ruleml:Ind>"proper_management"</ruleml:Ind>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Ind>"no"</ruleml:Ind>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="category-d">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:category-d-supplied-inputs" />
+            <ruleml:Var>provision</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:category-d" />
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:choose" />
+              <ruleml:Var>provision</ruleml:Var>
+              <ruleml:Ind>"alterCorporateRight"</ruleml:Ind>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                <ruleml:Var>provision</ruleml:Var>
+                <ruleml:Ind>"in_capacity"</ruleml:Ind>
+              </ruleml:Expr>
+              <ruleml:Ind>"no"</ruleml:Ind>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="category-e">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:category-e-supplied-inputs" />
+            <ruleml:Var>provision</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:category-e" />
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:choose" />
+              <ruleml:Var>provision</ruleml:Var>
+              <ruleml:Ind>"alterMineralRight"</ruleml:Ind>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                <ruleml:Var>provision</ruleml:Var>
+                <ruleml:Ind>"accrues"</ruleml:Ind>
+              </ruleml:Expr>
+              <ruleml:Ind>"endMineralInstrument"</ruleml:Ind>
+              <ruleml:Ind>"yes"</ruleml:Ind>
+              <ruleml:Ind>"no"</ruleml:Ind>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="provision-coverage">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:provision-coverage-supplied-inputs" />
+            <ruleml:Var>provision</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:provision-coverage" />
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:any" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:category-a" />
+                <ruleml:Var>provision</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:category-b" />
+                <ruleml:Var>provision</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:category-c" />
+                <ruleml:Var>provision</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:category-d" />
+                <ruleml:Var>provision</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:category-e" />
+                <ruleml:Var>provision</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:choose" />
+                <ruleml:Var>provision</ruleml:Var>
+                <ruleml:Ind>"unclassified"</ruleml:Ind>
+                <ruleml:Ind>"evidenceGap"</ruleml:Ind>
+                <ruleml:Ind>"no"</ruleml:Ind>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="law-coverage">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:law-coverage-supplied-inputs" />
+            <ruleml:Var>provisions</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:law-coverage" />
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:any-each" />
+              <ruleml:Ind>"provision-coverage"</ruleml:Ind>
+              <ruleml:Var>provisions</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="state-assent">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:state-assent-supplied-inputs" />
+            <ruleml:Var>authority</ruleml:Var>
+            <ruleml:Var>assessment</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:state-assent" />
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:any" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:negate" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                  <ruleml:Var>authority</ruleml:Var>
+                  <ruleml:Ind>"state_law"</ruleml:Ind>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:all" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                  <ruleml:Var>authority</ruleml:Var>
+                  <ruleml:Ind>"reserved"</ruleml:Ind>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:by-date" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                    <ruleml:Var>authority</ruleml:Var>
+                    <ruleml:Ind>"assent"</ruleml:Ind>
+                  </ruleml:Expr>
+                  <ruleml:Var>assessment</ruleml:Var>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="voidness-bar-31a">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:voidness-bar-31a-supplied-inputs" />
+            <ruleml:Var>timing</ruleml:Var>
+            <ruleml:Var>authority</ruleml:Var>
+            <ruleml:Var>provisions</ruleml:Var>
+            <ruleml:Var>ground</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:voidness-bar-31a" />
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:all" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:any" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:at-least" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                    <ruleml:Var>timing</ruleml:Var>
+                    <ruleml:Ind>"assessment"</ruleml:Ind>
+                  </ruleml:Expr>
+                  <ruleml:Ind>{"lower":19640620,"upper":19640620}</ruleml:Ind>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                  <ruleml:Var>timing</ruleml:Var>
+                  <ruleml:Ind>"earlier"</ruleml:Ind>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:state-assent" />
+                <ruleml:Var>authority</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                  <ruleml:Var>timing</ruleml:Var>
+                  <ruleml:Ind>"assessment"</ruleml:Ind>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:law-coverage" />
+                <ruleml:Var>provisions</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:choose" />
+                <ruleml:Var>ground</ruleml:Var>
+                <ruleml:Ind>"article14"</ruleml:Ind>
+                <ruleml:Ind>"yes"</ruleml:Ind>
+                <ruleml:Ind>"article19"</ruleml:Ind>
+                <ruleml:Ind>"yes"</ruleml:Ind>
+                <ruleml:Ind>"formerArticle31"</ruleml:Ind>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:negate" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:at-least" />
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                      <ruleml:Var>timing</ruleml:Var>
+                      <ruleml:Ind>"assessment"</ruleml:Ind>
+                    </ruleml:Expr>
+                    <ruleml:Ind>{"lower":19790620,"upper":19790620}</ruleml:Ind>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+                <ruleml:Ind>"unverified"</ruleml:Ind>
+                <ruleml:Ind>"evidenceGap"</ruleml:Ind>
+                <ruleml:Ind>"no"</ruleml:Ind>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="ceiling-coverage">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:ceiling-coverage-supplied-inputs" />
+            <ruleml:Var>ceiling</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:ceiling-coverage" />
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:choose" />
+              <ruleml:Var>ceiling</ruleml:Var>
+              <ruleml:Ind>"determined"</ruleml:Ind>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                <ruleml:Var>ceiling</ruleml:Var>
+                <ruleml:Ind>"within"</ruleml:Ind>
+              </ruleml:Expr>
+              <ruleml:Ind>"measured"</ruleml:Ind>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:at-least" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                  <ruleml:Var>ceiling</ruleml:Var>
+                  <ruleml:Ind>"limit"</ruleml:Ind>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                  <ruleml:Var>ceiling</ruleml:Var>
+                  <ruleml:Ind>"extent"</ruleml:Ind>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Ind>"evidenceGap"</ruleml:Ind>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="compensation-sufficient">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:compensation-sufficient-supplied-inputs" />
+            <ruleml:Var>taking</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:compensation-sufficient" />
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:all" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                <ruleml:Var>taking</ruleml:Var>
+                <ruleml:Ind>"payment"</ruleml:Ind>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:at-least" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                  <ruleml:Var>taking</ruleml:Var>
+                  <ruleml:Ind>"rate"</ruleml:Ind>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                  <ruleml:Var>taking</ruleml:Var>
+                  <ruleml:Ind>"market"</ruleml:Ind>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="acquisition-object-coverage">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:acquisition-object-coverage-supplied-inputs" />
+            <ruleml:Var>taking</ruleml:Var>
+            <ruleml:Var>require_ceiling</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:acquisition-object-coverage" />
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:choose" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                <ruleml:Var>taking</ruleml:Var>
+                <ruleml:Ind>"object"</ruleml:Ind>
+              </ruleml:Expr>
+              <ruleml:Ind>"land"</ruleml:Ind>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:ceiling-coverage" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                  <ruleml:Var>taking</ruleml:Var>
+                  <ruleml:Ind>"ceiling"</ruleml:Ind>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Ind>"buildingOrStructure"</ruleml:Ind>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:all" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:any" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                      <ruleml:Var>taking</ruleml:Var>
+                      <ruleml:Ind>"object"</ruleml:Ind>
+                    </ruleml:Expr>
+                    <ruleml:Ind>"standing"</ruleml:Ind>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                      <ruleml:Var>taking</ruleml:Var>
+                      <ruleml:Ind>"object"</ruleml:Ind>
+                    </ruleml:Expr>
+                    <ruleml:Ind>"appurtenant"</ruleml:Ind>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:if" />
+                  <ruleml:Var>require_ceiling</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:ceiling-coverage" />
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                      <ruleml:Var>taking</ruleml:Var>
+                      <ruleml:Ind>"ceiling"</ruleml:Ind>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                  <ruleml:Ind>"yes"</ruleml:Ind>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Ind>"evidenceGap"</ruleml:Ind>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="acquisition-bar">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:acquisition-bar-supplied-inputs" />
+            <ruleml:Var>assessment</ruleml:Var>
+            <ruleml:Var>authority</ruleml:Var>
+            <ruleml:Var>taking</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:acquisition-bar" />
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:compare-readings" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:all" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:all" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:at-least" />
+                    <ruleml:Var>assessment</ruleml:Var>
+                    <ruleml:Ind>{"lower":19640620,"upper":19640620}</ruleml:Ind>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:state-assent" />
+                    <ruleml:Var>authority</ruleml:Var>
+                    <ruleml:Var>assessment</ruleml:Var>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                    <ruleml:Var>taking</ruleml:Var>
+                    <ruleml:Ind>"by_state"</ruleml:Ind>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:estate" />
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                      <ruleml:Var>taking</ruleml:Var>
+                      <ruleml:Ind>"estate"</ruleml:Ind>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                    <ruleml:Var>taking</ruleml:Var>
+                    <ruleml:Ind>"land_in_estate"</ruleml:Ind>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                    <ruleml:Var>taking</ruleml:Var>
+                    <ruleml:Ind>"personal_cultivation"</ruleml:Ind>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:negate" />
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:compensation-sufficient" />
+                      <ruleml:Var>taking</ruleml:Var>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:acquisition-object-coverage" />
+                  <ruleml:Var>taking</ruleml:Var>
+                  <ruleml:Ind>true</ruleml:Ind>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:all" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:all" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:at-least" />
+                    <ruleml:Var>assessment</ruleml:Var>
+                    <ruleml:Ind>{"lower":19640620,"upper":19640620}</ruleml:Ind>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:state-assent" />
+                    <ruleml:Var>authority</ruleml:Var>
+                    <ruleml:Var>assessment</ruleml:Var>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                    <ruleml:Var>taking</ruleml:Var>
+                    <ruleml:Ind>"by_state"</ruleml:Ind>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:estate" />
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                      <ruleml:Var>taking</ruleml:Var>
+                      <ruleml:Ind>"estate"</ruleml:Ind>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                    <ruleml:Var>taking</ruleml:Var>
+                    <ruleml:Ind>"land_in_estate"</ruleml:Ind>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                    <ruleml:Var>taking</ruleml:Var>
+                    <ruleml:Ind>"personal_cultivation"</ruleml:Ind>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:negate" />
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:compensation-sufficient" />
+                      <ruleml:Var>taking</ruleml:Var>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:acquisition-object-coverage" />
+                  <ruleml:Var>taking</ruleml:Var>
+                  <ruleml:Ind>false</ruleml:Ind>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="listing-applies">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:listing-applies-supplied-inputs" />
+            <ruleml:Var>listing</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:listing-applies" />
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:all" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:at-least" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                  <ruleml:Var>listing</ruleml:Var>
+                  <ruleml:Ind>"assessment"</ruleml:Ind>
+                </ruleml:Expr>
+                <ruleml:Ind>{"lower":19510618,"upper":19510618}</ruleml:Ind>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                <ruleml:Var>listing</ruleml:Var>
+                <ruleml:Ind>"listed"</ruleml:Ind>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="subject-covered">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:subject-covered-supplied-inputs" />
+            <ruleml:Var>subject</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:subject-covered" />
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:choose" />
+              <ruleml:Var>subject</ruleml:Var>
+              <ruleml:Ind>"provision"</ruleml:Ind>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                <ruleml:Var>subject</ruleml:Var>
+                <ruleml:Ind>"part"</ruleml:Ind>
+              </ruleml:Expr>
+              <ruleml:Ind>"yes"</ruleml:Ind>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="part-iii-ground">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:part-iii-ground-supplied-inputs" />
+            <ruleml:Var>ground</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:part-iii-ground" />
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:classify" />
+              <ruleml:Var>ground</ruleml:Var>
+              <ruleml:Ind>["article14","article19","formerArticle31","otherPartIII"]</ruleml:Ind>
+              <ruleml:Ind>"unverified"</ruleml:Ind>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="voidness-bar-31b">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:voidness-bar-31b-supplied-inputs" />
+            <ruleml:Var>listing</ruleml:Var>
+            <ruleml:Var>subject</ruleml:Var>
+            <ruleml:Var>claim</ruleml:Var>
+            <ruleml:Var>ground</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:voidness-bar-31b" />
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:all" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:listing-applies" />
+                <ruleml:Var>listing</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:subject-covered" />
+                <ruleml:Var>subject</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:choose" />
+                <ruleml:Var>claim</ruleml:Var>
+                <ruleml:Ind>"allegedPast"</ruleml:Ind>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:at-least" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                    <ruleml:Var>listing</ruleml:Var>
+                    <ruleml:Ind>"assessment"</ruleml:Ind>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                    <ruleml:Var>claim</ruleml:Var>
+                    <ruleml:Ind>"date"</ruleml:Ind>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+                <ruleml:Ind>"yes"</ruleml:Ind>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:part-iii-ground" />
+                <ruleml:Var>ground</ruleml:Var>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="disposition-override">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:disposition-override-supplied-inputs" />
+            <ruleml:Var>listing</ruleml:Var>
+            <ruleml:Var>subject</ruleml:Var>
+            <ruleml:Var>disposition</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:disposition-override" />
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:compare-readings" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:all" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:all" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:listing-applies" />
+                    <ruleml:Var>listing</ruleml:Var>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:subject-covered" />
+                    <ruleml:Var>subject</ruleml:Var>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:classify" />
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                      <ruleml:Var>disposition</ruleml:Var>
+                      <ruleml:Ind>"kind"</ruleml:Ind>
+                    </ruleml:Expr>
+                    <ruleml:Ind>["judgment","decree","order"]</ruleml:Ind>
+                    <ruleml:Ind>"unverified"</ruleml:Ind>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:classify" />
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                      <ruleml:Var>disposition</ruleml:Var>
+                      <ruleml:Ind>"issuer"</ruleml:Ind>
+                    </ruleml:Expr>
+                    <ruleml:Ind>["court","tribunal"]</ruleml:Ind>
+                    <ruleml:Ind>"unverified"</ruleml:Ind>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:by-date" />
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                      <ruleml:Var>disposition</ruleml:Var>
+                      <ruleml:Ind>"issued"</ruleml:Ind>
+                    </ruleml:Expr>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                      <ruleml:Var>listing</ruleml:Var>
+                      <ruleml:Ind>"assessment"</ruleml:Ind>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                    <ruleml:Var>disposition</ruleml:Var>
+                    <ruleml:Ind>"contrary"</ruleml:Ind>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:part-iii-ground" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                    <ruleml:Var>disposition</ruleml:Var>
+                    <ruleml:Ind>"ground"</ruleml:Ind>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:all" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:listing-applies" />
+                  <ruleml:Var>listing</ruleml:Var>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:subject-covered" />
+                  <ruleml:Var>subject</ruleml:Var>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:classify" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                    <ruleml:Var>disposition</ruleml:Var>
+                    <ruleml:Ind>"kind"</ruleml:Ind>
+                  </ruleml:Expr>
+                  <ruleml:Ind>["judgment","decree","order"]</ruleml:Ind>
+                  <ruleml:Ind>"unverified"</ruleml:Ind>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:classify" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                    <ruleml:Var>disposition</ruleml:Var>
+                    <ruleml:Ind>"issuer"</ruleml:Ind>
+                  </ruleml:Expr>
+                  <ruleml:Ind>["court","tribunal"]</ruleml:Ind>
+                  <ruleml:Ind>"unverified"</ruleml:Ind>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:by-date" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                    <ruleml:Var>disposition</ruleml:Var>
+                    <ruleml:Ind>"issued"</ruleml:Ind>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                    <ruleml:Var>listing</ruleml:Var>
+                    <ruleml:Ind>"assessment"</ruleml:Ind>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                  <ruleml:Var>disposition</ruleml:Var>
+                  <ruleml:Ind>"contrary"</ruleml:Ind>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="legislative-displacement">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:legislative-displacement-supplied-inputs" />
+            <ruleml:Var>change</ruleml:Var>
+            <ruleml:Var>assessment</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:legislative-displacement" />
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:all" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:choose" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                  <ruleml:Var>change</ruleml:Var>
+                  <ruleml:Ind>"kind"</ruleml:Ind>
+                </ruleml:Expr>
+                <ruleml:Ind>"repeal"</ruleml:Ind>
+                <ruleml:Ind>"yes"</ruleml:Ind>
+                <ruleml:Ind>"amendmentDisplacingQueriedText"</ruleml:Ind>
+                <ruleml:Ind>"yes"</ruleml:Ind>
+                <ruleml:Ind>"amendmentRetainingQueriedText"</ruleml:Ind>
+                <ruleml:Ind>"no"</ruleml:Ind>
+                <ruleml:Ind>"evidenceGap"</ruleml:Ind>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                <ruleml:Var>change</ruleml:Var>
+                <ruleml:Ind>"competent"</ruleml:Ind>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:by-date" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                  <ruleml:Var>change</ruleml:Var>
+                  <ruleml:Ind>"effective"</ruleml:Ind>
+                </ruleml:Expr>
+                <ruleml:Var>assessment</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                <ruleml:Var>change</ruleml:Var>
+                <ruleml:Ind>"still_operative"</ruleml:Ind>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="continuation">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:continuation-supplied-inputs" />
+            <ruleml:Var>listing</ruleml:Var>
+            <ruleml:Var>changes</ruleml:Var>
+            <ruleml:Var>record_complete</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:31ab:2026-09-10:continuation" />
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:all" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:listing-applies" />
+                <ruleml:Var>listing</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:negate" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:any" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:any-each" />
+                    <ruleml:Ind>"legislative-displacement"</ruleml:Ind>
+                    <ruleml:Var>changes</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:get" />
+                      <ruleml:Var>listing</ruleml:Var>
+                      <ruleml:Ind>"assessment"</ruleml:Ind>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:31ab:2026-09-10:choose" />
+                    <ruleml:Var>record_complete</ruleml:Var>
+                    <ruleml:Ind>"yes"</ruleml:Ind>
+                    <ruleml:Ind>"no"</ruleml:Ind>
+                    <ruleml:Ind>"evidenceGap"</ruleml:Ind>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

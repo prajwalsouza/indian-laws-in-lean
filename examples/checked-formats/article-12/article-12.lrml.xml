@@ -1,0 +1,249 @@
+<?xml version='1.0' encoding='utf-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec">
+  <lrml:LegalSources>
+    <lrml:LegalSource key="art_12__2026_09_10__body" sameAs="article-12.akn.xml#art_12__2026_09_10__body" />
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_12__2026_09_10__body" />
+      <lrml:toTarget keyref="#a12-named-constitutional-bodies" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_12__2026_09_10__body" />
+      <lrml:toTarget keyref="#a12-local-or-other-authority-nexus" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_12__2026_09_10__body" />
+      <lrml:toTarget keyref="#a12-established-other-category" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_12__2026_09_10__body" />
+      <lrml:toTarget keyref="#a12-no-kind-evidence" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_12__2026_09_10__body" />
+      <lrml:toTarget keyref="#a12-inclusive-ordinary-definition" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_12__2026_09_10__body" />
+      <lrml:toTarget keyref="#a12-ordinary-context" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_12__2026_09_10__body" />
+      <lrml:toTarget keyref="#a12-context-otherwise-requires" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_12__2026_09_10__body" />
+      <lrml:toTarget keyref="#a12-context-unresolved" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Statements key="a12-2026-09-10">
+    <lrml:ConstitutiveStatement key="a12-named-constitutional-bodies">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Or>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:article12:supplied-kind-and-nexus" />
+              <ruleml:Var>case</ruleml:Var>
+              <ruleml:Ind>governmentOfIndia</ruleml:Ind>
+              <ruleml:Var>withinIndia</ruleml:Var>
+              <ruleml:Var>underIndiaGovernmentControl</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:article12:supplied-kind-and-nexus" />
+              <ruleml:Var>case</ruleml:Var>
+              <ruleml:Ind>parliamentOfIndia</ruleml:Ind>
+              <ruleml:Var>withinIndia</ruleml:Var>
+              <ruleml:Var>underIndiaGovernmentControl</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:article12:supplied-kind-and-nexus" />
+              <ruleml:Var>case</ruleml:Var>
+              <ruleml:Ind>stateGovernment</ruleml:Ind>
+              <ruleml:Var>withinIndia</ruleml:Var>
+              <ruleml:Var>underIndiaGovernmentControl</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:article12:supplied-kind-and-nexus" />
+              <ruleml:Var>case</ruleml:Var>
+              <ruleml:Ind>stateLegislature</ruleml:Ind>
+              <ruleml:Var>withinIndia</ruleml:Var>
+              <ruleml:Var>underIndiaGovernmentControl</ruleml:Var>
+            </ruleml:Atom>
+          </ruleml:Or>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article12:listed-route-only" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Ind>yes</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a12-local-or-other-authority-nexus">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Or>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:article12:supplied-kind-and-nexus" />
+              <ruleml:Var>case</ruleml:Var>
+              <ruleml:Ind>localAuthority</ruleml:Ind>
+              <ruleml:Var>withinIndia</ruleml:Var>
+              <ruleml:Var>underIndiaGovernmentControl</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:article12:supplied-kind-and-nexus" />
+              <ruleml:Var>case</ruleml:Var>
+              <ruleml:Ind>otherAuthority</ruleml:Ind>
+              <ruleml:Var>withinIndia</ruleml:Var>
+              <ruleml:Var>underIndiaGovernmentControl</ruleml:Var>
+            </ruleml:Atom>
+          </ruleml:Or>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article12:listed-route-only" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article12:finding-disjunction" />
+              <ruleml:Var>withinIndia</ruleml:Var>
+              <ruleml:Var>underIndiaGovernmentControl</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a12-established-other-category">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article12:supplied-kind-and-nexus" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Ind>otherEntity</ruleml:Ind>
+            <ruleml:Var>withinIndia</ruleml:Var>
+            <ruleml:Var>underIndiaGovernmentControl</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article12:listed-route-only" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Ind>no</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a12-no-kind-evidence">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article12:supplied-kind-and-nexus" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Ind>unsupplied</ruleml:Ind>
+            <ruleml:Var>withinIndia</ruleml:Var>
+            <ruleml:Var>underIndiaGovernmentControl</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article12:listed-route-only" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Ind>unknownEvidence</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a12-inclusive-ordinary-definition">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article12:listed-and-supplied-independent-finding" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>listedFinding</ruleml:Var>
+            <ruleml:Var>independentInclusion</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article12:ordinary-inclusion-only" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article12:finding-disjunction" />
+              <ruleml:Var>listedFinding</ruleml:Var>
+              <ruleml:Var>independentInclusion</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a12-ordinary-context">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article12:supplied-context-and-ordinary-finding" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Ind>ordinary</ruleml:Ind>
+            <ruleml:Ind>notApplicable</ruleml:Ind>
+            <ruleml:Var>suppliedAlternative</ruleml:Var>
+            <ruleml:Var>ordinaryFinding</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article12:part-iii-finding-in-supplied-context" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>ordinaryFinding</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a12-context-otherwise-requires">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article12:supplied-context-and-ordinary-finding" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Ind>otherwiseRequired</ruleml:Ind>
+            <ruleml:Ind>notApplicable</ruleml:Ind>
+            <ruleml:Var>suppliedAlternative</ruleml:Var>
+            <ruleml:Var>ordinaryFinding</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article12:part-iii-finding-in-supplied-context" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>suppliedAlternative</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a12-context-unresolved">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article12:supplied-context-and-ordinary-finding" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Ind>unresolved</ruleml:Ind>
+            <ruleml:Var>contextReason</ruleml:Var>
+            <ruleml:Var>suppliedAlternative</ruleml:Var>
+            <ruleml:Var>ordinaryFinding</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article12:part-iii-finding-in-supplied-context" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article12:choose-supplied-context" />
+              <ruleml:Var>contextReason</ruleml:Var>
+              <ruleml:Var>suppliedAlternative</ruleml:Var>
+              <ruleml:Var>ordinaryFinding</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

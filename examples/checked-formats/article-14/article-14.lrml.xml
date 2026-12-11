@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='utf-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec">
+  <lrml:LegalSources>
+    <lrml:LegalSource key="art_14__2026_09_10__body" sameAs="article-14.akn.xml#art_14__2026_09_10__body" />
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_14__2026_09_10__body" />
+      <lrml:toTarget keyref="#a14-territorial-and-personal-scope" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_14__2026_09_10__body" />
+      <lrml:toTarget keyref="#a14-equality-before-law" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_14__2026_09_10__body" />
+      <lrml:toTarget keyref="#a14-equal-protection-of-laws" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_14__2026_09_10__body" />
+      <lrml:toTarget keyref="#a14-either-guarantee" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Statements key="a14-2026-09-10">
+    <lrml:ConstitutiveStatement key="a14-territorial-and-personal-scope">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article14:supplied-state-person-and-territorial-nexus" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>stateStatus</ruleml:Var>
+            <ruleml:Var>personStatus</ruleml:Var>
+            <ruleml:Var>guaranteesAtIssueWithinIndia</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article14:covered-scope" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article14:finding-conjunction" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article14:finding-conjunction" />
+                <ruleml:Var>stateStatus</ruleml:Var>
+                <ruleml:Var>personStatus</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Var>guaranteesAtIssueWithinIndia</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a14-equality-before-law">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article14:supplied-scope-and-equality-before-law-denial" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>coveredScope</ruleml:Var>
+            <ruleml:Var>deniesEqualityBeforeLaw</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article14:equality-before-law-finding" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article14:finding-conjunction" />
+              <ruleml:Var>coveredScope</ruleml:Var>
+              <ruleml:Var>deniesEqualityBeforeLaw</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a14-equal-protection-of-laws">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article14:supplied-scope-and-equal-protection-denial" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>coveredScope</ruleml:Var>
+            <ruleml:Var>deniesEqualProtectionOfLaws</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article14:equal-protection-of-laws-finding" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article14:finding-conjunction" />
+              <ruleml:Var>coveredScope</ruleml:Var>
+              <ruleml:Var>deniesEqualProtectionOfLaws</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a14-either-guarantee">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article14:paired-guarantee-findings" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>equalityBeforeLawFinding</ruleml:Var>
+            <ruleml:Var>equalProtectionFinding</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article14:at-least-one-guarantee-violation-finding" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article14:finding-disjunction" />
+              <ruleml:Var>equalityBeforeLawFinding</ruleml:Var>
+              <ruleml:Var>equalProtectionFinding</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

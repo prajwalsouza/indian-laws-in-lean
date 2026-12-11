@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <portion includedIn="#official-pdf">
+    <meta>
+      <identification source="#project">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/main" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution" />
+          <FRBRdate date="1949-11-26" name="adoption" />
+          <FRBRauthor href="#constituent-assembly" />
+          <FRBRcountry value="in" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/main" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10" />
+          <FRBRdate date="2026-09-10" name="source-consolidation" />
+          <FRBRauthor href="#legislative-department" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/portion/Articles21-21A.xml" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10" />
+          <FRBRdate date="2026-12-11" name="excerpt-encoded" />
+          <FRBRauthor href="#project" />
+          <FRBRformat value="application/xml" />
+        </FRBRManifestation>
+      </identification>
+      <references source="#project">
+        <original eId="official-pdf" href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=42" showAs="Legislative Department consolidation, 10 September 2026; PDF page 42, supplied text extraction" />
+        <TLCOrganization eId="project" href="urn:indian-laws:isolated-xml-catchup:2026-12-10" showAs="Isolated XML catch-up projection" />
+        <TLCOrganization eId="constituent-assembly" href="https://sansad.in/" showAs="Constituent Assembly of India" />
+        <TLCOrganization eId="legislative-department" href="https://www.legislative.gov.in/" showAs="Legislative Department, Government of India" />
+      </references>
+    </meta>
+    <portionBody>
+      <part eId="part_III__2026_09_10">
+        <num>Part III.</num>
+        <heading>Fundamental Rights</heading>
+        <article eId="art_21__2026_09_10">
+          <num>21.</num>
+          <heading>Protection of life and personal liberty.—</heading>
+          <content>
+            <p eId="art_21__2026_09_10__operative"><span eId="art_21__2026_09_10__deprivation">No person shall be deprived of his life or personal liberty</span> <span eId="art_21__2026_09_10__procedure">except according to procedure established by law.</span></p>
+          </content>
+        </article>
+        <article eId="art_21a__2026_09_10">
+          <num><authorialNote eId="art_21a__2026_09_10__note_2" marker="2" placement="bottom"><p>Ins. by the Constitution (Eighty-sixth Amendment) Act, 2002, s. 2 (w.e.f. 1-4-2010).</p></authorialNote>[21A.</num>
+          <heading>Right to education.—</heading>
+          <content>
+            <p><span eId="art_21a__2026_09_10__operative"><span eId="art_21a__2026_09_10__provision">The State shall provide free and compulsory education to all children</span> <span eId="art_21a__2026_09_10__age">of the age of six to fourteen years</span> <span eId="art_21a__2026_09_10__manner">in such manner as the State may, by law, determine.</span></span>]</p>
+          </content>
+        </article>
+      </part>
+    </portionBody>
+  </portion>
+</akomaNtoso>

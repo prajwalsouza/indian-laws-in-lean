@@ -1,0 +1,201 @@
+<?xml version='1.0' encoding='utf-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec">
+  <lrml:LegalSources>
+    <lrml:LegalSource key="art_19__2026_09_10__clause_1__d" sameAs="article-19-movement-residence.akn.xml#art_19__2026_09_10__clause_1__d" />
+    <lrml:LegalSource key="art_19__2026_09_10__clause_1__e" sameAs="article-19-movement-residence.akn.xml#art_19__2026_09_10__clause_1__e" />
+    <lrml:LegalSource key="art_19__2026_09_10__clause_5" sameAs="article-19-movement-residence.akn.xml#art_19__2026_09_10__clause_5" />
+    <lrml:LegalSource key="art_19__2026_09_10__clause_5__note_5" sameAs="article-19-movement-residence.akn.xml#art_19__2026_09_10__clause_5__note_5" />
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_19__2026_09_10__clause_1__d" />
+      <lrml:toTarget keyref="#a19-right" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_19__2026_09_10__clause_1__e" />
+      <lrml:toTarget keyref="#a19-right" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_19__2026_09_10__clause_5" />
+      <lrml:toTarget keyref="#a19-saved" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_19__2026_09_10__clause_5__note_5" />
+      <lrml:toTarget keyref="#a19-saved" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_19__2026_09_10__clause_1__d" />
+      <lrml:toTarget keyref="#a19-bar" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_19__2026_09_10__clause_1__e" />
+      <lrml:toTarget keyref="#a19-bar" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_19__2026_09_10__clause_5" />
+      <lrml:toTarget keyref="#a19-bar" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_19__2026_09_10__clause_5__note_5" />
+      <lrml:toTarget keyref="#a19-bar" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Statements key="a19-movement-2026-09-10">
+    <lrml:ConstitutiveStatement key="a19-right">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article19:movement:right-supplied-evidence" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>activity</ruleml:Var>
+            <ruleml:Var>date</ruleml:Var>
+            <ruleml:Var>inForce</ruleml:Var>
+            <ruleml:Var>citizen</ruleml:Var>
+            <ruleml:Var>inIndia</ruleml:Var>
+            <ruleml:Var>routeEligible</ruleml:Var>
+            <ruleml:Var>reasonable</ruleml:Var>
+            <ruleml:Var>generalPublic</ruleml:Var>
+            <ruleml:Var>tribeProtection</ruleml:Var>
+            <ruleml:Var>burden</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article19:movement:right-finding" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article19:movement:and" />
+              <ruleml:Var>inForce</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article19:movement:and" />
+                <ruleml:Var>citizen</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article19:movement:needs-edition" />
+                  <ruleml:Var>date</ruleml:Var>
+                  <ruleml:Var>inIndia</ruleml:Var>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a19-saved">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article19:movement:saved-supplied-evidence" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>activity</ruleml:Var>
+            <ruleml:Var>date</ruleml:Var>
+            <ruleml:Var>inForce</ruleml:Var>
+            <ruleml:Var>citizen</ruleml:Var>
+            <ruleml:Var>inIndia</ruleml:Var>
+            <ruleml:Var>routeEligible</ruleml:Var>
+            <ruleml:Var>reasonable</ruleml:Var>
+            <ruleml:Var>generalPublic</ruleml:Var>
+            <ruleml:Var>tribeProtection</ruleml:Var>
+            <ruleml:Var>burden</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article19:movement:saved-finding" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article19:movement:and" />
+              <ruleml:Var>inForce</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article19:movement:and" />
+                <ruleml:Var>routeEligible</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article19:movement:needs-edition" />
+                  <ruleml:Var>date</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:article19:movement:and" />
+                    <ruleml:Var>reasonable</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:article19:movement:or" />
+                      <ruleml:Var>generalPublic</ruleml:Var>
+                      <ruleml:Var>tribeProtection</ruleml:Var>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a19-bar">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article19:movement:bar-supplied-evidence" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>activity</ruleml:Var>
+            <ruleml:Var>date</ruleml:Var>
+            <ruleml:Var>inForce</ruleml:Var>
+            <ruleml:Var>citizen</ruleml:Var>
+            <ruleml:Var>inIndia</ruleml:Var>
+            <ruleml:Var>routeEligible</ruleml:Var>
+            <ruleml:Var>reasonable</ruleml:Var>
+            <ruleml:Var>generalPublic</ruleml:Var>
+            <ruleml:Var>tribeProtection</ruleml:Var>
+            <ruleml:Var>burden</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article19:movement:bar-finding" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article19:movement:and" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article19:movement:and" />
+                <ruleml:Var>inForce</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article19:movement:and" />
+                  <ruleml:Var>citizen</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:article19:movement:needs-edition" />
+                    <ruleml:Var>date</ruleml:Var>
+                    <ruleml:Var>inIndia</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article19:movement:and" />
+                <ruleml:Var>burden</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article19:movement:not" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:article19:movement:and" />
+                    <ruleml:Var>inForce</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:article19:movement:and" />
+                      <ruleml:Var>routeEligible</ruleml:Var>
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:article19:movement:needs-edition" />
+                        <ruleml:Var>date</ruleml:Var>
+                        <ruleml:Expr>
+                          <ruleml:Fun iri="urn:indian-laws:article19:movement:and" />
+                          <ruleml:Var>reasonable</ruleml:Var>
+                          <ruleml:Expr>
+                            <ruleml:Fun iri="urn:indian-laws:article19:movement:or" />
+                            <ruleml:Var>generalPublic</ruleml:Var>
+                            <ruleml:Var>tribeProtection</ruleml:Var>
+                          </ruleml:Expr>
+                        </ruleml:Expr>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

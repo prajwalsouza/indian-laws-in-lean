@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <portion includedIn="#official-extract">
+    <meta>
+      <identification source="#encoder">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/portion/articles-39-40" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution" />
+          <FRBRdate date="1949-11-26" name="adoption" />
+          <FRBRauthor href="#constituent-assembly" />
+          <FRBRcountry value="in" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/portion/articles-39-40" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10" />
+          <FRBRdate date="2026-09-10" name="source-consolidation" />
+          <FRBRauthor href="#legislative-department" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/portion/articles-39-40/constitution.akn.xml" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10" />
+          <FRBRdate date="2026-12-11" name="excerpt-encoded" />
+          <FRBRauthor href="#encoder" />
+          <FRBRformat value="application/xml" />
+        </FRBRManifestation>
+      </identification>
+      <references source="#encoder">
+        <original eId="official-extract" href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=52" showAs="Legislative Department consolidation of 10 September 2026, PDF pp. 52–53, printed pp. 21–22" />
+        <TLCOrganization eId="encoder" showAs="Isolated XML projection" href="urn:in:constitution:encoder" />
+        <TLCOrganization eId="constituent-assembly" showAs="Constituent Assembly of India" href="urn:in:constitution:constituent-assembly" />
+        <TLCOrganization eId="legislative-department" showAs="Legislative Department, Government of India" href="urn:in:constitution:legislative-department" />
+      </references>
+      <notes source="#legislative-department">
+        <note eId="note_39_f" marker="1">
+          <p>Subs. by the Constitution (Forty-second Amendment) Act, 1976, s. 7, for cl. (f) (w.e.f. 3-1-1977).</p>
+        </note>
+        <note eId="note_39A" marker="2">
+          <p>Ins. by s. 8, ibid. (w.e.f. 3-1-1977).</p>
+        </note>
+      </notes>
+    </meta>
+    <portionBody>
+      <part eId="part_IV">
+        <num>PART IV</num>
+        <heading>DIRECTIVE PRINCIPLES OF STATE POLICY</heading>
+        <article eId="art_39">
+          <num>39.</num>
+          <heading>Certain principles of policy to be followed by the State.—</heading>
+          <intro>
+            <p>The State shall, in particular, direct its policy towards securing—</p>
+          </intro>
+          <paragraph eId="art_39__clause_a">
+            <num>(a)</num>
+            <content>
+              <p>that the citizens, men and women equally, have the right to an adequate means of livelihood;</p>
+            </content>
+          </paragraph>
+          <paragraph eId="art_39__clause_b">
+            <num>(b)</num>
+            <content>
+              <p>that the ownership and control of the material resources of the community are so distributed as best to subserve the common good;</p>
+            </content>
+          </paragraph>
+          <paragraph eId="art_39__clause_c">
+            <num>(c)</num>
+            <content>
+              <p>that the operation of the economic system does not result in the concentration of wealth and means of production to the common detriment;</p>
+            </content>
+          </paragraph>
+          <paragraph eId="art_39__clause_d">
+            <num>(d)</num>
+            <content>
+              <p>that there is equal pay for equal work for both men and women;</p>
+            </content>
+          </paragraph>
+          <paragraph eId="art_39__clause_e">
+            <num>(e)</num>
+            <content>
+              <p>that the health and strength of workers, men and women, and the tender age of children are not abused and that citizens are not forced by economic necessity to enter avocations unsuited to their age or strength;</p>
+            </content>
+          </paragraph>
+          <paragraph eId="art_39__clause_f">
+            <num>(f)</num>
+            <content>
+              <p>that children are given opportunities and facilities to develop in a healthy manner and in conditions of freedom and dignity and that childhood and youth are protected against exploitation and against moral and material abandonment.<noteRef href="#note_39_f" marker="1" />
+              </p>
+            </content>
+          </paragraph>
+        </article>
+        <article eId="art_39A">
+          <num>39A.</num>
+          <heading>Equal justice and free legal aid.—</heading>
+          <content>
+            <p>The State shall secure that the operation of the legal system promotes justice, on a basis of equal opportunity, and shall, in particular, provide free legal aid, by suitable legislation or schemes or in any other way, to ensure that opportunities for securing justice are not denied to any citizen by reason of economic or other disabilities.<noteRef href="#note_39A" marker="2" />
+            </p>
+          </content>
+        </article>
+        <article eId="art_40">
+          <num>40.</num>
+          <heading>Organisation of village panchayats.—</heading>
+          <content>
+            <p>The State shall take steps to organise village panchayats and endow them with such powers and authority as may be necessary to enable them to function as units of self-government.</p>
+          </content>
+        </article>
+      </part>
+    </portionBody>
+  </portion>
+</akomaNtoso>

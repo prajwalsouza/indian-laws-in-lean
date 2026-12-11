@@ -1,0 +1,215 @@
+<?xml version='1.0' encoding='utf-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec">
+  <lrml:LegalSources>
+    <lrml:LegalSource key="art_20__2026_09_10__clause_2" sameAs="article-20-2-3.akn.xml#art_20__2026_09_10__clause_2" />
+    <lrml:LegalSource key="art_20__2026_09_10__clause_2__pair" sameAs="article-20-2-3.akn.xml#art_20__2026_09_10__clause_2__pair" />
+    <lrml:LegalSource key="art_20__2026_09_10__clause_2__same_offence" sameAs="article-20-2-3.akn.xml#art_20__2026_09_10__clause_2__same_offence" />
+    <lrml:LegalSource key="art_20__2026_09_10__clause_2__repetition" sameAs="article-20-2-3.akn.xml#art_20__2026_09_10__clause_2__repetition" />
+    <lrml:LegalSource key="art_20__2026_09_10__clause_3" sameAs="article-20-2-3.akn.xml#art_20__2026_09_10__clause_3" />
+    <lrml:LegalSource key="art_20__2026_09_10__clause_3__accused" sameAs="article-20-2-3.akn.xml#art_20__2026_09_10__clause_3__accused" />
+    <lrml:LegalSource key="art_20__2026_09_10__clause_3__compelled" sameAs="article-20-2-3.akn.xml#art_20__2026_09_10__clause_3__compelled" />
+    <lrml:LegalSource key="art_20__2026_09_10__clause_3__witness_against_self" sameAs="article-20-2-3.akn.xml#art_20__2026_09_10__clause_3__witness_against_self" />
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_20__2026_09_10__clause_2" />
+      <lrml:toTarget keyref="#repeat-first" />
+      <lrml:toTarget keyref="#repeat-second" />
+      <lrml:toTarget keyref="#repeat-status" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_20__2026_09_10__clause_2__pair" />
+      <lrml:toTarget keyref="#prior-qualifies" />
+      <lrml:toTarget keyref="#repeat-first" />
+      <lrml:toTarget keyref="#repeat-second" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_20__2026_09_10__clause_2__same_offence" />
+      <lrml:toTarget keyref="#prior-qualifies" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_20__2026_09_10__clause_2__repetition" />
+      <lrml:toTarget keyref="#prior-qualifies" />
+      <lrml:toTarget keyref="#repeat-first" />
+      <lrml:toTarget keyref="#repeat-second" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_20__2026_09_10__clause_3" />
+      <lrml:toTarget keyref="#compelled-witness" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_20__2026_09_10__clause_3__accused" />
+      <lrml:toTarget keyref="#compelled-witness" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_20__2026_09_10__clause_3__compelled" />
+      <lrml:toTarget keyref="#compelled-witness" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_20__2026_09_10__clause_3__witness_against_self" />
+      <lrml:toTarget keyref="#compelled-witness" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Alternatives key="repeat-textual-readings">
+    <lrml:hasAlternative keyref="#repeat-first" />
+    <lrml:hasAlternative keyref="#repeat-second" />
+  </lrml:Alternatives>
+  <lrml:Statements key="art20-2-3-2026-09-10">
+    <lrml:ConstitutiveStatement key="prior-qualifies">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article20:proceedings:prior-qualifies-inputs" />
+            <ruleml:Var>proceeding</ruleml:Var>
+            <ruleml:Var>earlierAndDistinct</ruleml:Var>
+            <ruleml:Var>sameOffence</ruleml:Var>
+            <ruleml:Var>prosecuted</ruleml:Var>
+            <ruleml:Var>punished</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article20:proceedings:PriorProceeding.qualifies" />
+            <ruleml:Var>proceeding</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article20:proceedings:both" />
+              <ruleml:Var>earlierAndDistinct</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article20:proceedings:both" />
+                <ruleml:Var>sameOffence</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article20:proceedings:both" />
+                  <ruleml:Var>prosecuted</ruleml:Var>
+                  <ruleml:Var>punished</ruleml:Var>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="repeat-first">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article20:proceedings:repeat-first-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>prosecuted</ruleml:Var>
+            <ruleml:Var>punished</ruleml:Var>
+            <ruleml:Var>priorFindings</ruleml:Var>
+            <ruleml:Var>exhaustivePriorRecord</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article20:proceedings:repeatBar.first" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article20:proceedings:both" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article20:proceedings:both" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article20:proceedings:eitherOver" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:article20:proceedings:recordFloor" />
+                    <ruleml:Var>exhaustivePriorRecord</ruleml:Var>
+                  </ruleml:Expr>
+                  <ruleml:Var>priorFindings</ruleml:Var>
+                </ruleml:Expr>
+                <ruleml:Var>prosecuted</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Var>punished</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="repeat-second">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article20:proceedings:repeat-second-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>prosecuted</ruleml:Var>
+            <ruleml:Var>priorFindings</ruleml:Var>
+            <ruleml:Var>exhaustivePriorRecord</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article20:proceedings:repeatBar.second" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article20:proceedings:both" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article20:proceedings:eitherOver" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article20:proceedings:recordFloor" />
+                  <ruleml:Var>exhaustivePriorRecord</ruleml:Var>
+                </ruleml:Expr>
+                <ruleml:Var>priorFindings</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Var>prosecuted</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="repeat-status">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article20:proceedings:repeat-status-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>first</ruleml:Var>
+            <ruleml:Var>second</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article20:proceedings:Alternatives.status" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article20:proceedings:readingStatus" />
+              <ruleml:Var>first</ruleml:Var>
+              <ruleml:Var>second</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="compelled-witness">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article20:proceedings:compelled-witness-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>demandTime</ruleml:Var>
+            <ruleml:Var>accusedAt</ruleml:Var>
+            <ruleml:Var>compelled</ruleml:Var>
+            <ruleml:Var>witnessAgainstSelf</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article20:proceedings:compelledWitnessBar" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article20:proceedings:both" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article20:proceedings:both" />
+                <ruleml:Var>compelled</ruleml:Var>
+                <ruleml:Var>witnessAgainstSelf</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article20:proceedings:over" />
+                <ruleml:Var>demandTime</ruleml:Var>
+                <ruleml:Var>accusedAt</ruleml:Var>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

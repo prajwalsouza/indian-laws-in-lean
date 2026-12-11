@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <act name="constitution">
+    <meta>
+      <identification source="#editor">
+        <FRBRWork>
+          <FRBRthis value="urn:akn:in:constitution:art-27"/>
+          <FRBRuri value="urn:akn:in:constitution:art-27"/>
+          <FRBRdate date="2026-09-10" name="sourceSnapshot"/>
+          <FRBRauthor href="#work_author_open"/>
+          <FRBRcountry value="in"/>
+          <FRBRname value="The Constitution of India"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="urn:akn:in:constitution:art-27:eng:2026-09-10"/>
+          <FRBRuri value="urn:akn:in:constitution:art-27:eng:2026-09-10"/>
+          <FRBRdate date="2026-09-10" name="consolidation"/>
+          <FRBRauthor href="#editor"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="urn:akn:in:constitution:art-27:eng:2026-09-10:xml"/>
+          <FRBRuri value="urn:akn:in:constitution:art-27:eng:2026-09-10:xml"/>
+          <FRBRdate date="2026-09-10" name="sourceSnapshot"/>
+          <FRBRauthor href="#editor"/>
+          <FRBRformat value="application/xml"/>
+        </FRBRManifestation>
+      </identification>
+      <references source="#editor">
+        <original eId="public-source-pdf" href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=46" showAs="Official Constitution, 10 September 2026"/>
+        <TLCOrganization eId="work_author_open" href="urn:article27:work-author-open" showAs="Work author unspecified in the supplied extract"/>
+        <TLCOrganization eId="editor" href="urn:article27:editor" showAs="Article 27 XML transcription"/>
+      </references>
+      <notes source="#editor" xml:lang="en">
+        <note eId="editorial_source"><p>Source transcribed from the supplied extract of the official English consolidation of 10 September 2026, physical PDF page 46, printed page 15. Article 27 has one unnumbered operative paragraph. The FRBR identifiers are scoped to this extract and use the consolidation date for source identification.</p></note>
+        <note eId="editorial_history"><p>Legislative history, judicial annotations, and interpretation authorities are open. The supplied extract gives no supporting history or annotations for Article 27.</p></note>
+      </notes>
+    </meta>
+    <body>
+      <article eId="art_27">
+        <num>27.</num>
+        <heading>Freedom as to payment of taxes for promotion of any particular religion.</heading>
+        <content eId="art_27__content">
+          <p eId="art_27__p_1"><span eId="art_27__compulsion">No person shall be compelled to pay</span> <span eId="art_27__tax">any taxes</span>, <span eId="art_27__proceeds">the proceeds of which</span> are <span eId="art_27__appropriation">specifically appropriated in payment of expenses</span> for the <span eId="art_27__promotion">promotion</span> or <span eId="art_27__maintenance">maintenance</span> of <span eId="art_27__religion">any particular religion</span> or <span eId="art_27__denomination">religious denomination</span>.</p>
+        </content>
+      </article>
+    </body>
+  </act>
+</akomaNtoso>

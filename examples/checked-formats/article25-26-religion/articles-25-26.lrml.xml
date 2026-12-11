@@ -1,0 +1,679 @@
+<?xml version='1.0' encoding='utf-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec">
+  <lrml:LegalSources>
+    <lrml:LegalSource key="art_25__2026_09_10__clause_1" sameAs="articles-25-26.akn.xml#art_25__2026_09_10__clause_1" />
+    <lrml:LegalSource key="art_25__2026_09_10__clause_2_intro" sameAs="articles-25-26.akn.xml#art_25__2026_09_10__clause_2_intro" />
+    <lrml:LegalSource key="art_25__2026_09_10__clause_2_a" sameAs="articles-25-26.akn.xml#art_25__2026_09_10__clause_2_a" />
+    <lrml:LegalSource key="art_25__2026_09_10__clause_2_b" sameAs="articles-25-26.akn.xml#art_25__2026_09_10__clause_2_b" />
+    <lrml:LegalSource key="art_25__2026_09_10__explanation_I" sameAs="articles-25-26.akn.xml#art_25__2026_09_10__explanation_I" />
+    <lrml:LegalSource key="art_25__2026_09_10__explanation_II" sameAs="articles-25-26.akn.xml#art_25__2026_09_10__explanation_II" />
+    <lrml:LegalSource key="art_26__2026_09_10__intro" sameAs="articles-25-26.akn.xml#art_26__2026_09_10__intro" />
+    <lrml:LegalSource key="art_26__2026_09_10__clause_a" sameAs="articles-25-26.akn.xml#art_26__2026_09_10__clause_a" />
+    <lrml:LegalSource key="art_26__2026_09_10__clause_b" sameAs="articles-25-26.akn.xml#art_26__2026_09_10__clause_b" />
+    <lrml:LegalSource key="art_26__2026_09_10__clause_c" sameAs="articles-25-26.akn.xml#art_26__2026_09_10__clause_c" />
+    <lrml:LegalSource key="art_26__2026_09_10__clause_d" sameAs="articles-25-26.akn.xml#art_26__2026_09_10__clause_d" />
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_25__2026_09_10__clause_1" />
+      <lrml:toTarget keyref="#a25-classify-exercise" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_25__2026_09_10__explanation_I" />
+      <lrml:toTarget keyref="#a25-classify-exercise" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_25__2026_09_10__clause_1" />
+      <lrml:toTarget keyref="#a25-exercise" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_25__2026_09_10__explanation_I" />
+      <lrml:toTarget keyref="#a25-exercise" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_25__2026_09_10__clause_2_intro" />
+      <lrml:toTarget keyref="#a25-existing-operation" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_25__2026_09_10__clause_2_intro" />
+      <lrml:toTarget keyref="#a25-state-lawmaking" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_25__2026_09_10__clause_2_a" />
+      <lrml:toTarget keyref="#a25-activity" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_25__2026_09_10__clause_2_b" />
+      <lrml:toTarget keyref="#a25-welfare-reform" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_25__2026_09_10__clause_2_b" />
+      <lrml:toTarget keyref="#a25-opening-classification" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_25__2026_09_10__explanation_II" />
+      <lrml:toTarget keyref="#a25-opening-classification" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_25__2026_09_10__clause_2_b" />
+      <lrml:toTarget keyref="#a25-opening" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_25__2026_09_10__explanation_II" />
+      <lrml:toTarget keyref="#a25-opening" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_25__2026_09_10__clause_2_intro" />
+      <lrml:toTarget keyref="#a25-reservation" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_25__2026_09_10__clause_2_a" />
+      <lrml:toTarget keyref="#a25-reservation" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_25__2026_09_10__clause_2_b" />
+      <lrml:toTarget keyref="#a25-reservation" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_25__2026_09_10__explanation_II" />
+      <lrml:toTarget keyref="#a25-reservation" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_25__2026_09_10__clause_2_intro" />
+      <lrml:toTarget keyref="#a25-readings" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_25__2026_09_10__clause_2_a" />
+      <lrml:toTarget keyref="#a25-readings" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_25__2026_09_10__clause_2_b" />
+      <lrml:toTarget keyref="#a25-readings" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_25__2026_09_10__explanation_II" />
+      <lrml:toTarget keyref="#a25-readings" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_26__2026_09_10__clause_a" />
+      <lrml:toTarget keyref="#a26-institution" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_26__2026_09_10__clause_b" />
+      <lrml:toTarget keyref="#a26-management" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_26__2026_09_10__clause_c" />
+      <lrml:toTarget keyref="#a26-own-acquire" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_26__2026_09_10__clause_c" />
+      <lrml:toTarget keyref="#a26-administration" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_26__2026_09_10__clause_d" />
+      <lrml:toTarget keyref="#a26-administration" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_26__2026_09_10__intro" />
+      <lrml:toTarget keyref="#a26-entitlement" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_26__2026_09_10__clause_a" />
+      <lrml:toTarget keyref="#a26-entitlement" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_26__2026_09_10__clause_b" />
+      <lrml:toTarget keyref="#a26-entitlement" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_26__2026_09_10__clause_c" />
+      <lrml:toTarget keyref="#a26-entitlement" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_26__2026_09_10__clause_d" />
+      <lrml:toTarget keyref="#a26-entitlement" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_26__2026_09_10__intro" />
+      <lrml:toTarget keyref="#a26-readings" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_26__2026_09_10__clause_a" />
+      <lrml:toTarget keyref="#a26-readings" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_26__2026_09_10__clause_b" />
+      <lrml:toTarget keyref="#a26-readings" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_26__2026_09_10__clause_c" />
+      <lrml:toTarget keyref="#a26-readings" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_26__2026_09_10__clause_d" />
+      <lrml:toTarget keyref="#a26-readings" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Statements key="religion-2026-09-10">
+    <lrml:ConstitutiveStatement key="a25-classify-exercise">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:religion:2026-09-10:a25-classify-exercise-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>exerciseKind</ruleml:Var>
+            <ruleml:Var>directRight</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:religion:2026-09-10:a25-classified-right" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:choose" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:in-set" />
+                <ruleml:Var>exerciseKind</ruleml:Var>
+                <ruleml:Ind>wearKirpan</ruleml:Ind>
+                <ruleml:Ind>carryKirpan</ruleml:Ind>
+              </ruleml:Expr>
+              <ruleml:Ind>profess:sikh</ruleml:Ind>
+              <ruleml:Var>directRight</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a25-exercise">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:religion:2026-09-10:a25-exercise-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>classifiedRight</ruleml:Var>
+            <ruleml:Var>publicOrderAllows</ruleml:Var>
+            <ruleml:Var>moralityAllows</ruleml:Var>
+            <ruleml:Var>healthAllows</ruleml:Var>
+            <ruleml:Var>otherPartIIIAllows</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:religion:2026-09-10:a25-entitlement-finding" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:both" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:presence-finding" />
+                <ruleml:Var>classifiedRight</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:both" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:both" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:both" />
+                    <ruleml:Var>publicOrderAllows</ruleml:Var>
+                    <ruleml:Var>moralityAllows</ruleml:Var>
+                  </ruleml:Expr>
+                  <ruleml:Var>healthAllows</ruleml:Var>
+                </ruleml:Expr>
+                <ruleml:Var>otherPartIIIAllows</ruleml:Var>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a25-existing-operation">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:religion:2026-09-10:a25-existing-operation-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>existingLaw</ruleml:Var>
+            <ruleml:Var>start</ruleml:Var>
+            <ruleml:Var>end</ruleml:Var>
+            <ruleml:Var>instant</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:religion:2026-09-10:a25-existing-route-finding" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:both" />
+              <ruleml:Var>existingLaw</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:both" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:starts-by" />
+                  <ruleml:Var>start</ruleml:Var>
+                  <ruleml:Var>instant</ruleml:Var>
+                  <ruleml:Ind>operation start</ruleml:Ind>
+                  <ruleml:Ind>operation start relative to assessment</ruleml:Ind>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:continues-through" />
+                  <ruleml:Var>end</ruleml:Var>
+                  <ruleml:Var>instant</ruleml:Var>
+                  <ruleml:Ind>operation end</ruleml:Ind>
+                  <ruleml:Ind>operation end relative to assessment</ruleml:Ind>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a25-state-lawmaking">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:religion:2026-09-10:a25-state-lawmaking-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>madeByState</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:religion:2026-09-10:a25-state-route-finding" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>madeByState</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a25-activity">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:religion:2026-09-10:a25-activity-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>effect</ruleml:Var>
+            <ruleml:Var>domain</ruleml:Var>
+            <ruleml:Var>associated</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:religion:2026-09-10:a25-activity-ground-finding" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:both" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:both" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:membership-finding" />
+                  <ruleml:Var>effect</ruleml:Var>
+                  <ruleml:Ind>activity effect</ruleml:Ind>
+                  <ruleml:Ind>regulates</ruleml:Ind>
+                  <ruleml:Ind>restricts</ruleml:Ind>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:membership-finding" />
+                  <ruleml:Var>domain</ruleml:Var>
+                  <ruleml:Ind>activity's secular character</ruleml:Ind>
+                  <ruleml:Ind>economic</ruleml:Ind>
+                  <ruleml:Ind>financial</ruleml:Ind>
+                  <ruleml:Ind>political</ruleml:Ind>
+                  <ruleml:Ind>otherSecular</ruleml:Ind>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Var>associated</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a25-welfare-reform">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:religion:2026-09-10:a25-welfare-reform-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>requireBoth</ruleml:Var>
+            <ruleml:Var>socialWelfare</ruleml:Var>
+            <ruleml:Var>reform</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:religion:2026-09-10:a25-welfare-ground-finding" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:choose" />
+              <ruleml:Var>requireBoth</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:both" />
+                <ruleml:Var>socialWelfare</ruleml:Var>
+                <ruleml:Var>reform</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:either" />
+                <ruleml:Var>socialWelfare</ruleml:Var>
+                <ruleml:Var>reform</ruleml:Var>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a25-opening-classification">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:religion:2026-09-10:a25-opening-classification-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>tradition</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:religion:2026-09-10:a25-opening-classification-finding" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:membership-finding" />
+              <ruleml:Var>tradition</ruleml:Var>
+              <ruleml:Ind>institution or beneficiary religious classification</ruleml:Ind>
+              <ruleml:Ind>hindu</ruleml:Ind>
+              <ruleml:Ind>sikh</ruleml:Ind>
+              <ruleml:Ind>jaina</ruleml:Ind>
+              <ruleml:Ind>buddhist</ruleml:Ind>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a25-opening">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:religion:2026-09-10:a25-opening-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>includedTradition</ruleml:Var>
+            <ruleml:Var>religiousInstitution</ruleml:Var>
+            <ruleml:Var>publicCharacter</ruleml:Var>
+            <ruleml:Var>allClasses</ruleml:Var>
+            <ruleml:Var>allSections</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:religion:2026-09-10:a25-opening-ground-finding" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:both" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:both" />
+                <ruleml:Var>includedTradition</ruleml:Var>
+                <ruleml:Var>religiousInstitution</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:both" />
+                <ruleml:Var>publicCharacter</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:both" />
+                  <ruleml:Var>allClasses</ruleml:Var>
+                  <ruleml:Var>allSections</ruleml:Var>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a25-reservation">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:religion:2026-09-10:a25-reservation-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>routeFinding</ruleml:Var>
+            <ruleml:Var>groundFindings</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:religion:2026-09-10:a25-reservation-finding" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:both" />
+              <ruleml:Var>routeFinding</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:any-finding" />
+                <ruleml:Var>groundFindings</ruleml:Var>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a25-readings">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:religion:2026-09-10:a25-readings-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>bothRequired</ruleml:Var>
+            <ruleml:Var>eitherSuffices</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:religion:2026-09-10:a25-reading-status" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:reading-status" />
+              <ruleml:Var>bothRequired</ruleml:Var>
+              <ruleml:Var>eitherSuffices</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a26-institution">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:religion:2026-09-10:a26-institution-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>requireBoth</ruleml:Var>
+            <ruleml:Var>action</ruleml:Var>
+            <ruleml:Var>religious</ruleml:Var>
+            <ruleml:Var>charitable</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:religion:2026-09-10:a26-institution-finding" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:both" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:membership-finding" />
+                <ruleml:Var>action</ruleml:Var>
+                <ruleml:Ind>institution action</ruleml:Ind>
+                <ruleml:Ind>establish</ruleml:Ind>
+                <ruleml:Ind>maintain</ruleml:Ind>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:choose" />
+                <ruleml:Var>requireBoth</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:both" />
+                  <ruleml:Var>religious</ruleml:Var>
+                  <ruleml:Var>charitable</ruleml:Var>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:either" />
+                  <ruleml:Var>religious</ruleml:Var>
+                  <ruleml:Var>charitable</ruleml:Var>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a26-management">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:religion:2026-09-10:a26-management-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>ownAffairs</ruleml:Var>
+            <ruleml:Var>religiousMatters</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:religion:2026-09-10:a26-management-finding" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:both" />
+              <ruleml:Var>ownAffairs</ruleml:Var>
+              <ruleml:Var>religiousMatters</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a26-own-acquire">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:religion:2026-09-10:a26-own-acquire-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>action</ruleml:Var>
+            <ruleml:Var>property</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:religion:2026-09-10:a26-own-acquire-finding" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:both" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:membership-finding" />
+                <ruleml:Var>action</ruleml:Var>
+                <ruleml:Ind>property action</ruleml:Ind>
+                <ruleml:Ind>own</ruleml:Ind>
+                <ruleml:Ind>acquire</ruleml:Ind>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:membership-finding" />
+                <ruleml:Var>property</ruleml:Var>
+                <ruleml:Ind>property kind</ruleml:Ind>
+                <ruleml:Ind>movable</ruleml:Ind>
+                <ruleml:Ind>immovable</ruleml:Ind>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a26-administration">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:religion:2026-09-10:a26-administration-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>property</ruleml:Var>
+            <ruleml:Var>claimantsProperty</ruleml:Var>
+            <ruleml:Var>lawful</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:religion:2026-09-10:a26-administration-finding" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:both" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:both" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:membership-finding" />
+                  <ruleml:Var>property</ruleml:Var>
+                  <ruleml:Ind>property kind</ruleml:Ind>
+                  <ruleml:Ind>movable</ruleml:Ind>
+                  <ruleml:Ind>immovable</ruleml:Ind>
+                </ruleml:Expr>
+                <ruleml:Var>claimantsProperty</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Var>lawful</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a26-entitlement">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:religion:2026-09-10:a26-entitlement-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>denomination</ruleml:Var>
+            <ruleml:Var>section</ruleml:Var>
+            <ruleml:Var>publicOrderAllows</ruleml:Var>
+            <ruleml:Var>moralityAllows</ruleml:Var>
+            <ruleml:Var>healthAllows</ruleml:Var>
+            <ruleml:Var>exerciseFinding</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:religion:2026-09-10:a26-entitlement-finding" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:both" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:both" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:either" />
+                  <ruleml:Var>denomination</ruleml:Var>
+                  <ruleml:Var>section</ruleml:Var>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:both" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:both" />
+                    <ruleml:Var>publicOrderAllows</ruleml:Var>
+                    <ruleml:Var>moralityAllows</ruleml:Var>
+                  </ruleml:Expr>
+                  <ruleml:Var>healthAllows</ruleml:Var>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Var>exerciseFinding</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a26-readings">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:religion:2026-09-10:a26-readings-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>bothRequired</ruleml:Var>
+            <ruleml:Var>eitherSuffices</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-constitution:religion:2026-09-10:a26-reading-status" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-constitution:religion:2026-09-10:reading-status" />
+              <ruleml:Var>bothRequired</ruleml:Var>
+              <ruleml:Var>eitherSuffices</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

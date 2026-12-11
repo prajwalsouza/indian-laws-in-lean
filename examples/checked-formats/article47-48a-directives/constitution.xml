@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <portion includedIn="#official-page">
+    <meta>
+      <identification source="#encoder">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/!main/part_IV/art_47-48A" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution" />
+          <FRBRdate date="1949-11-26" name="adoption" />
+          <FRBRauthor href="#constituent-assembly" />
+          <FRBRcountry value="in" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/!main/part_IV/art_47-48A" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10" />
+          <FRBRdate date="2026-09-10" name="source-consolidation" />
+          <FRBRauthor href="#legislative-department" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/!main/part_IV/art_47-48A.xml" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/!main/part_IV/art_47-48A.xml" />
+          <FRBRdate date="2026-12-11" name="excerpt-encoded" />
+          <FRBRauthor href="#encoder" />
+          <FRBRformat value="application/xml" />
+        </FRBRManifestation>
+      </identification>
+      <references source="#encoder">
+        <original eId="official-page" href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=54" showAs="Official consolidation, 10 September 2026, physical PDF page 54 (printed page 23)" />
+        <TLCOrganization eId="encoder" href="urn:in:constitution:encoder" showAs="Excerpt encoding" />
+        <TLCOrganization eId="constituent-assembly" href="urn:in:constitution:constituent-assembly" showAs="Constituent Assembly of India" />
+        <TLCOrganization eId="legislative-department" href="urn:in:constitution:legislative-department" showAs="Legislative Department, Government of India" />
+      </references>
+      <notes source="#official-page">
+        <note eId="art_48A__fn_3" marker="3">
+          <p>Ins. by the Constitution (Forty-second Amendment) Act, 1976, s. 10 (w.e.f. <date date="1977-01-03">3-1-1977</date>).</p>
+        </note>
+      </notes>
+    </meta>
+    <portionBody>
+      <part eId="part_IV">
+        <num>Part IV</num>
+        <heading>Directive Principles of State Policy</heading>
+        <article eId="art_47">
+          <num>47.</num>
+          <heading>Duty of the State to raise the level of nutrition and the standard of living and to improve public health.—</heading>
+          <content>
+            <p>The State shall regard the <span eId="art_47__nutrition">raising of the level of nutrition</span> and <span eId="art_47__living">the standard of living of its people</span> and the <span eId="art_47__health">improvement of public health</span> as among its primary duties and, in particular, the <span eId="art_47__prohibition">State shall endeavour to bring about prohibition of the consumption except for medicinal purposes of intoxicating drinks and of drugs which are injurious to health.</span></p>
+          </content>
+        </article>
+        <article eId="art_48">
+          <num>48.</num>
+          <heading>Organisation of agriculture and animal husbandry.—</heading>
+          <content>
+            <p><span eId="art_48__organisation">The State shall endeavour to organise agriculture and animal husbandry on modern and scientific lines</span> and <span eId="art_48__steps">shall, in particular, take steps for preserving and improving the breeds, and prohibiting the slaughter, of cows and calves and other milch and draught cattle.</span></p>
+          </content>
+        </article>
+        <article eId="art_48A">
+          <num>48A.</num>
+          <heading>Protection and improvement of environment and safeguarding of forests and wild life.—</heading>
+          <content>
+            <p>The State shall endeavour to <span eId="art_48A__environment">protect and improve the environment</span> and to <span eId="art_48A__safeguards">safeguard the forests and wild life of the country</span>.<noteRef href="#art_48A__fn_3" marker="3" /></p>
+          </content>
+        </article>
+      </part>
+    </portionBody>
+  </portion>
+</akomaNtoso>

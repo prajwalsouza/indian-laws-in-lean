@@ -1,0 +1,77 @@
+{
+  "title": "What can an authorized return change?",
+  "articles": [
+    7
+  ],
+  "source_edition": "Constitution of India, English consolidation as on 10 September 2026",
+  "official_pdf": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf",
+  "official_pdf_sha256": "c2e0f5f7a670d362038190d6792a688a37c25b3918b62f924cb7fe7444ae2608",
+  "official_pages": {
+    "7": [
+      "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=35",
+      "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=36"
+    ]
+  },
+  "source_dates_are_edition_not_present_law": true,
+  "artifacts": {
+    "akoma_ntoso": "article-7.akn.xml",
+    "legal_rule_ml": "article-7.lrml.xml",
+    "lean": "Model.lean",
+    "synthetic_cases": "cases.json"
+  },
+  "published_sha256": {
+    "article-7.akn.xml": "65278ca55d3daf1fead818702803f4b0097e6d5e5e78ebc3c704d3bb202be7dc",
+    "article-7.lrml.xml": "5a29b04a832dd4011a3ba26bffd52c70a9372e28ed68bc27976b61b7c4b40e89",
+    "Model.lean": "aa5e7a669936e7440475e2b58f0b217f1541c16da778ec7487d117b400a755ff",
+    "cases.json": "d79075509c06872ee6b5b9a9361cb66e9531a3e95553816cc28620d66ebbfacc"
+  },
+  "local_replay_source_xml_sha256": {
+    "article-7.akn.xml": "65278ca55d3daf1fead818702803f4b0097e6d5e5e78ebc3c704d3bb202be7dc",
+    "rules.lrml.xml": "3da14a5581ccdaae834bb770c0540d74a36f0838fd0b8b3c3b107ff886426941"
+  },
+  "validation": {
+    "status": "scoped outcome parity on synthetic cases",
+    "standards": "Akoma Ntoso 2.0 (schema namespace AKN 3.0), LegalRuleML 1.0 compact",
+    "both_xml_schemas_passed": true,
+    "source_anchor_links": 2,
+    "lrml_internal_keyrefs": 4,
+    "synthetic_cases": 10,
+    "xml_to_lean_checks": 10,
+    "checks_by_article": {
+      "7": 10
+    },
+    "schema_valid_deliberately_wrong_variants_rejected": 2,
+    "wrong_variant_check": "Rejected by the projection and fixture gate before Lean dispatch; baseline cases were checked in actual Lean.",
+    "xml_release_changes": "Exact Article 7 Akoma Ntoso; shared LegalRuleML filtered to only its two existing conditional rules, citations and bindings.",
+    "lean_release_scope": "Exact existing shared three-way finding and Article 7 conditional definitions. No rules for Articles 6, 8, 9, 59 or 100."
+  },
+  "sources": {
+    "src7-body": {
+      "fragment": "article-7.akn.xml#art_7__para_body",
+      "physical_page": 35,
+      "original_ref": "official-pdf",
+      "selector": "whole exclusion body",
+      "normalized_text_sha256": "14cc200743c5c2ed70e4f3b3076c86e18eb0e17c7838953f619b1b04adf99685"
+    },
+    "src7-proviso": {
+      "fragment": "article-7.akn.xml#art_7__para_proviso",
+      "physical_page": 36,
+      "original_ref": "official-pdf-proviso",
+      "selector": "whole return-permit proviso",
+      "normalized_text_sha256": "012c292fdc171af9cb38484dc2066d0c4ffaf830e257d35b40a307b9231af751"
+    }
+  },
+  "bindings": {
+    "art7-excludes-after-cutoff": {
+      "source": "src7-body",
+      "lean_definition": "IndianConstitution.CitizenshipMigration.article7",
+      "rule_status": "conditional-text-model"
+    },
+    "art7-linked-return-exception": {
+      "source": "src7-proviso",
+      "lean_definition": "IndianConstitution.CitizenshipMigration.article7",
+      "rule_status": "conditional-text-model"
+    }
+  },
+  "limitations": "A qualifying return removes this particular exclusion and directs the person to the later Article 6(b) route. It does not show that they met that route’s other requirements, establish historical facts, grant citizenship, or determine anyone’s status now."
+}

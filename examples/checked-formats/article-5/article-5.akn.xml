@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <portion includedIn="#official-pdf">
+    <meta>
+      <identification source="#project">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/main" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution" />
+          <FRBRdate date="1949-11-26" name="adoption" />
+          <FRBRauthor href="#constituent-assembly" />
+          <FRBRcountry value="in" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/main" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10" />
+          <FRBRdate date="2026-09-10" name="source-consolidation" />
+          <FRBRauthor href="#legislative-department" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/portion/article-5.xml" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10" />
+          <FRBRdate date="2026-12-10" name="excerpt-encoded" />
+          <FRBRauthor href="#project" />
+          <FRBRformat value="application/xml" />
+        </FRBRManifestation>
+      </identification>
+      <references source="#project">
+        <original eId="official-pdf" href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=35" showAs="Legislative Department consolidation, 10 September 2026" />
+        <TLCOrganization eId="project" href="https://github.com/prajwalsouza/indian-laws-in-lean" showAs="Indian Laws in Lean (research project)" />
+        <TLCOrganization eId="constituent-assembly" href="https://sansad.in/" showAs="Constituent Assembly of India" />
+        <TLCOrganization eId="legislative-department" href="https://www.legislative.gov.in/" showAs="Legislative Department, Government of India" />
+      </references>
+    </meta>
+    <portionBody>
+      <article eId="art_5">
+        <num>5</num>
+        <heading>Citizenship at the commencement of the Constitution</heading>
+        <intro eId="art_5__intro">
+          <p>At the commencement of this Constitution, every person who has his domicile in the territory of India and—</p>
+        </intro>
+        <paragraph eId="art_5__para_a">
+          <num>(a)</num>
+          <content>
+            <p>who was born in the territory of India; or</p>
+          </content>
+        </paragraph>
+        <paragraph eId="art_5__para_b">
+          <num>(b)</num>
+          <content>
+            <p>either of whose parents was born in the territory of India; or</p>
+          </content>
+        </paragraph>
+        <paragraph eId="art_5__para_c">
+          <num>(c)</num>
+          <content>
+            <p>who has been ordinarily resident in the territory of India for not less than five years immediately preceding such commencement,</p>
+          </content>
+        </paragraph>
+        <wrapUp eId="art_5__wrap">
+          <p>shall be a citizen of India.</p>
+        </wrapUp>
+      </article>
+    </portionBody>
+  </portion>
+</akomaNtoso>

@@ -1,0 +1,486 @@
+<?xml version='1.0' encoding='utf-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec">
+  <lrml:LegalSources>
+    <lrml:LegalSource key="src-1__grounds" sameAs="article-22.akn.xml#art_22__2026_09_10__clause_1__grounds" />
+    <lrml:LegalSource key="src-1__counsel" sameAs="article-22.akn.xml#art_22__2026_09_10__clause_1__counsel" />
+    <lrml:LegalSource key="src-2__production" sameAs="article-22.akn.xml#art_22__2026_09_10__clause_2__production" />
+    <lrml:LegalSource key="src-2__journey" sameAs="article-22.akn.xml#art_22__2026_09_10__clause_2__journey" />
+    <lrml:LegalSource key="src-2__authority" sameAs="article-22.akn.xml#art_22__2026_09_10__clause_2__authority" />
+    <lrml:LegalSource key="src-3__scope" sameAs="article-22.akn.xml#art_22__2026_09_10__clause_3__scope" />
+    <lrml:LegalSource key="src-3__a" sameAs="article-22.akn.xml#art_22__2026_09_10__clause_3__a" />
+    <lrml:LegalSource key="src-3__b" sameAs="article-22.akn.xml#art_22__2026_09_10__clause_3__b" />
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-1__grounds" />
+      <lrml:toTarget keyref="#arrest-scope" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-1__counsel" />
+      <lrml:toTarget keyref="#arrest-scope" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-3__scope" />
+      <lrml:toTarget keyref="#arrest-scope" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-3__a" />
+      <lrml:toTarget keyref="#arrest-scope" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-3__b" />
+      <lrml:toTarget keyref="#arrest-scope" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-1__grounds" />
+      <lrml:toTarget keyref="#custody-scope" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-2__production" />
+      <lrml:toTarget keyref="#custody-scope" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-3__scope" />
+      <lrml:toTarget keyref="#custody-scope" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-3__a" />
+      <lrml:toTarget keyref="#custody-scope" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-3__b" />
+      <lrml:toTarget keyref="#custody-scope" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-1__grounds" />
+      <lrml:toTarget keyref="#grounds" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-1__counsel" />
+      <lrml:toTarget keyref="#consultation" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-1__counsel" />
+      <lrml:toTarget keyref="#defense" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-2__production" />
+      <lrml:toTarget keyref="#custody-limit-minutes" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-2__production" />
+      <lrml:toTarget keyref="#production-accrued-only" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-2__journey" />
+      <lrml:toTarget keyref="#production-accrued-only" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-2__production" />
+      <lrml:toTarget keyref="#custody-authority-accrued-only" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-2__journey" />
+      <lrml:toTarget keyref="#custody-authority-accrued-only" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-2__authority" />
+      <lrml:toTarget keyref="#custody-authority-accrued-only" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-2__production" />
+      <lrml:toTarget keyref="#production-whole-journey" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-2__journey" />
+      <lrml:toTarget keyref="#production-whole-journey" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-2__production" />
+      <lrml:toTarget keyref="#custody-authority-whole-journey" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-2__journey" />
+      <lrml:toTarget keyref="#custody-authority-whole-journey" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-2__authority" />
+      <lrml:toTarget keyref="#custody-authority-whole-journey" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-2__production" />
+      <lrml:toTarget keyref="#production-readings" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-2__journey" />
+      <lrml:toTarget keyref="#production-readings" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-2__production" />
+      <lrml:toTarget keyref="#custody-authority-readings" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-2__journey" />
+      <lrml:toTarget keyref="#custody-authority-readings" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-2__authority" />
+      <lrml:toTarget keyref="#custody-authority-readings" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Alternatives key="production-textual-readings">
+    <lrml:hasAlternative keyref="#production-accrued-only" />
+    <lrml:hasAlternative keyref="#production-whole-journey" />
+  </lrml:Alternatives>
+  <lrml:Alternatives key="custody-authority-textual-readings">
+    <lrml:hasAlternative keyref="#custody-authority-accrued-only" />
+    <lrml:hasAlternative keyref="#custody-authority-whole-journey" />
+  </lrml:Alternatives>
+  <lrml:Statements key="a22-2026-09-10">
+    <lrml:ConstitutiveStatement key="arrest-scope">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article22:arrest-scope-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>arrested</ruleml:Var>
+            <ruleml:Var>enemyAlien</ruleml:Var>
+            <ruleml:Var>preventiveLaw</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article22:arrest-scope" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article22:and" />
+              <ruleml:Var>arrested</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article22:not" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article22:or" />
+                  <ruleml:Var>enemyAlien</ruleml:Var>
+                  <ruleml:Var>preventiveLaw</ruleml:Var>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="custody-scope">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article22:custody-scope-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>arrestScope</ruleml:Var>
+            <ruleml:Var>detained</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article22:custody-scope" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article22:and" />
+              <ruleml:Var>arrestScope</ruleml:Var>
+              <ruleml:Var>detained</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="grounds">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article22:grounds-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>custodyScope</ruleml:Var>
+            <ruleml:Var>groundsObserved</ruleml:Var>
+            <ruleml:Var>groundsDue</ruleml:Var>
+            <ruleml:Var>groundsEvent</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article22:grounds" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article22:when-applies" />
+              <ruleml:Var>custodyScope</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article22:timely" />
+                <ruleml:Var>groundsObserved</ruleml:Var>
+                <ruleml:Var>groundsDue</ruleml:Var>
+                <ruleml:Var>groundsEvent</ruleml:Var>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="consultation">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article22:consultation-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>arrestScope</ruleml:Var>
+            <ruleml:Var>consultationDenied</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article22:consultation" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article22:when-applies" />
+              <ruleml:Var>arrestScope</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article22:finding" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article22:not" />
+                  <ruleml:Var>consultationDenied</ruleml:Var>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="defense">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article22:defense-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>arrestScope</ruleml:Var>
+            <ruleml:Var>defenseDenied</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article22:defense" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article22:when-applies" />
+              <ruleml:Var>arrestScope</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article22:finding" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article22:not" />
+                  <ruleml:Var>defenseDenied</ruleml:Var>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="custody-limit-minutes">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article22:custody-limit-minutes-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article22:custody-limit-minutes" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Data>1440</ruleml:Data>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="production-accrued-only">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article22:production-accrued-only-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>custodyScope</ruleml:Var>
+            <ruleml:Var>observedClock</ruleml:Var>
+            <ruleml:Var>limit</ruleml:Var>
+            <ruleml:Var>produced</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article22:production-accrued-only" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article22:when-applies" />
+              <ruleml:Var>custodyScope</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article22:timely" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article22:adjust-clock" />
+                  <ruleml:Var>observedClock</ruleml:Var>
+                  <ruleml:Ind iri="urn:indian-laws:article22:accrued-only" />
+                </ruleml:Expr>
+                <ruleml:Var>limit</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article22:adjust-event" />
+                  <ruleml:Var>produced</ruleml:Var>
+                  <ruleml:Ind iri="urn:indian-laws:article22:accrued-only" />
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="custody-authority-accrued-only">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article22:custody-authority-accrued-only-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>custodyScope</ruleml:Var>
+            <ruleml:Var>limit</ruleml:Var>
+            <ruleml:Var>unauthorized</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article22:custody-authority-accrued-only" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article22:when-applies" />
+              <ruleml:Var>custodyScope</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article22:authority-finding" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article22:adjust-event" />
+                  <ruleml:Var>unauthorized</ruleml:Var>
+                  <ruleml:Ind iri="urn:indian-laws:article22:accrued-only" />
+                </ruleml:Expr>
+                <ruleml:Var>limit</ruleml:Var>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="production-whole-journey">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article22:production-whole-journey-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>custodyScope</ruleml:Var>
+            <ruleml:Var>observedClock</ruleml:Var>
+            <ruleml:Var>limit</ruleml:Var>
+            <ruleml:Var>produced</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article22:production-whole-journey" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article22:when-applies" />
+              <ruleml:Var>custodyScope</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article22:timely" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article22:adjust-clock" />
+                  <ruleml:Var>observedClock</ruleml:Var>
+                  <ruleml:Ind iri="urn:indian-laws:article22:whole-journey" />
+                </ruleml:Expr>
+                <ruleml:Var>limit</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article22:adjust-event" />
+                  <ruleml:Var>produced</ruleml:Var>
+                  <ruleml:Ind iri="urn:indian-laws:article22:whole-journey" />
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="custody-authority-whole-journey">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article22:custody-authority-whole-journey-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>custodyScope</ruleml:Var>
+            <ruleml:Var>limit</ruleml:Var>
+            <ruleml:Var>unauthorized</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article22:custody-authority-whole-journey" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article22:when-applies" />
+              <ruleml:Var>custodyScope</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article22:authority-finding" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article22:adjust-event" />
+                  <ruleml:Var>unauthorized</ruleml:Var>
+                  <ruleml:Ind iri="urn:indian-laws:article22:whole-journey" />
+                </ruleml:Expr>
+                <ruleml:Var>limit</ruleml:Var>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="production-readings">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article22:production-readings-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>accruedFinding</ruleml:Var>
+            <ruleml:Var>wholeFinding</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article22:production-readings" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article22:compare-readings" />
+              <ruleml:Var>accruedFinding</ruleml:Var>
+              <ruleml:Var>wholeFinding</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="custody-authority-readings">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article22:custody-authority-readings-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>accruedFinding</ruleml:Var>
+            <ruleml:Var>wholeFinding</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article22:custody-authority-readings" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article22:compare-readings" />
+              <ruleml:Var>accruedFinding</ruleml:Var>
+              <ruleml:Var>wholeFinding</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

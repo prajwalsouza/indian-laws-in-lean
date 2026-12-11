@@ -1,0 +1,371 @@
+<?xml version='1.0' encoding='utf-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec">
+  <lrml:Comment>Assessment vocabulary for the English 10 September 2026 consolidation. Constitutive statements classify submitted evidence for these Part IV directives. Inputs are findings of yes, no, or open with independent missing-evidence and awaiting-authority flags. For the scope and showing rules, And is no if any operand is no and Or is yes if any operand is yes. Otherwise unresolved operands retain the union of their flags and the remaining operands are neutral. A head in these rules names the derived finding. Outcome and comparison rules match those findings and carry forward unresolved flags where specified.</lrml:Comment>
+  <lrml:LegalSources>
+    <lrml:LegalSource key="source43A" sameAs="constitution.xml#art_43A">
+      <lrml:Comment>Official consolidation, physical PDF page 53.</lrml:Comment>
+    </lrml:LegalSource>
+    <lrml:LegalSource key="source43B" sameAs="constitution.xml#art_43B">
+      <lrml:Comment>Official consolidation, physical PDF page 54.</lrml:Comment>
+    </lrml:LegalSource>
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association key="link43A">
+      <lrml:appliesSource keyref="#source43A" />
+      <lrml:toTarget keyref="#scope43A" />
+      <lrml:toTarget keyref="#consultationCanSuffice" />
+      <lrml:toTarget keyref="#decisionRoleRequired" />
+      <lrml:toTarget keyref="#readingOpen" />
+      <lrml:toTarget keyref="#readingSettled" />
+      <lrml:toTarget keyref="#readingDisputed" />
+      <lrml:toTarget keyref="#outsideScope" />
+      <lrml:toTarget keyref="#met" />
+      <lrml:toTarget keyref="#unmet" />
+      <lrml:toTarget keyref="#openScope" />
+      <lrml:toTarget keyref="#openShowing" />
+    </lrml:Association>
+    <lrml:Association key="link43B">
+      <lrml:appliesSource keyref="#source43B" />
+      <lrml:toTarget keyref="#scope43B" />
+      <lrml:toTarget keyref="#endeavour43B" />
+      <lrml:toTarget keyref="#outsideScope" />
+      <lrml:toTarget keyref="#met" />
+      <lrml:toTarget keyref="#unmet" />
+      <lrml:toTarget keyref="#openScope" />
+      <lrml:toTarget keyref="#openShowing" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Statements>
+    <lrml:ConstitutiveStatement key="scope43A">
+      <lrml:Comment>The AKN consolidation date and linked printed insertion date ground textInForce. At other later dates textual continuity requires separate evidence. Authoritative applicability is a separate supplied finding. No ruling or competent authority determination is supplied by the extract. Unclassified organisations leave evidence open.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>textInForce</ruleml:Rel>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>authorityApplicability</ruleml:Rel>
+            </ruleml:Atom>
+            <ruleml:Or>
+              <ruleml:Atom>
+                <ruleml:Rel>organisationKind</ruleml:Rel>
+                <ruleml:Ind>undertaking</ruleml:Ind>
+              </ruleml:Atom>
+              <ruleml:Atom>
+                <ruleml:Rel>organisationKind</ruleml:Rel>
+                <ruleml:Ind>establishment</ruleml:Ind>
+              </ruleml:Atom>
+              <ruleml:Atom>
+                <ruleml:Rel>organisationKind</ruleml:Rel>
+                <ruleml:Ind>otherOrganisation</ruleml:Ind>
+              </ruleml:Atom>
+            </ruleml:Or>
+            <ruleml:Atom>
+              <ruleml:Rel>engagedInIndustry</ruleml:Rel>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>scope</ruleml:Rel>
+            <ruleml:Ind>43A</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="scope43B">
+      <lrml:Comment>The AKN consolidation date and linked printed insertion date ground textInForce. At other later dates textual continuity requires separate evidence. Authoritative applicability is a separate supplied finding. No ruling or competent authority determination is supplied by the extract.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>textInForce</ruleml:Rel>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>authorityApplicability</ruleml:Rel>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>concernsCooperativeSocieties</ruleml:Rel>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>scope</ruleml:Rel>
+            <ruleml:Ind>43B</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="consultationCanSuffice">
+      <lrml:Comment>Steps aimed at consultation in management or a role in management decisions qualify under this reading. The source leaves the required degree of participation open. Assess State steps directed toward participation through the identified means. Evidence that participation has been realised is a separate question.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Or>
+            <ruleml:And>
+              <ruleml:Atom>
+                <ruleml:Rel>stepTaken</ruleml:Rel>
+                <ruleml:Ind>suitableLegislation</ruleml:Ind>
+              </ruleml:Atom>
+              <ruleml:Or>
+                <ruleml:Atom>
+                  <ruleml:Rel>aimsAtWorkerConsultationInManagement</ruleml:Rel>
+                  <ruleml:Ind>suitableLegislation</ruleml:Ind>
+                </ruleml:Atom>
+                <ruleml:Atom>
+                  <ruleml:Rel>aimsAtWorkerRoleInManagementDecisions</ruleml:Rel>
+                  <ruleml:Ind>suitableLegislation</ruleml:Ind>
+                </ruleml:Atom>
+              </ruleml:Or>
+            </ruleml:And>
+            <ruleml:And>
+              <ruleml:Atom>
+                <ruleml:Rel>stepTaken</ruleml:Rel>
+                <ruleml:Ind>otherWay</ruleml:Ind>
+              </ruleml:Atom>
+              <ruleml:Or>
+                <ruleml:Atom>
+                  <ruleml:Rel>aimsAtWorkerConsultationInManagement</ruleml:Rel>
+                  <ruleml:Ind>otherWay</ruleml:Ind>
+                </ruleml:Atom>
+                <ruleml:Atom>
+                  <ruleml:Rel>aimsAtWorkerRoleInManagementDecisions</ruleml:Rel>
+                  <ruleml:Ind>otherWay</ruleml:Ind>
+                </ruleml:Atom>
+              </ruleml:Or>
+            </ruleml:And>
+          </ruleml:Or>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>showing</ruleml:Rel>
+            <ruleml:Ind>43A</ruleml:Ind>
+            <ruleml:Ind>managementConsultationCanSuffice</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="decisionRoleRequired">
+      <lrml:Comment>Only steps aimed at a role in management decisions qualify under this reading. The source leaves the required degree of participation open. Assess State steps directed toward participation through the identified means. Evidence that participation has been realised is a separate question.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Or>
+            <ruleml:And>
+              <ruleml:Atom>
+                <ruleml:Rel>stepTaken</ruleml:Rel>
+                <ruleml:Ind>suitableLegislation</ruleml:Ind>
+              </ruleml:Atom>
+              <ruleml:Atom>
+                <ruleml:Rel>aimsAtWorkerRoleInManagementDecisions</ruleml:Rel>
+                <ruleml:Ind>suitableLegislation</ruleml:Ind>
+              </ruleml:Atom>
+            </ruleml:And>
+            <ruleml:And>
+              <ruleml:Atom>
+                <ruleml:Rel>stepTaken</ruleml:Rel>
+                <ruleml:Ind>otherWay</ruleml:Ind>
+              </ruleml:Atom>
+              <ruleml:Atom>
+                <ruleml:Rel>aimsAtWorkerRoleInManagementDecisions</ruleml:Rel>
+                <ruleml:Ind>otherWay</ruleml:Ind>
+              </ruleml:Atom>
+            </ruleml:And>
+          </ruleml:Or>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>showing</ruleml:Rel>
+            <ruleml:Ind>43A</ruleml:Ind>
+            <ruleml:Ind>managementDecisionRoleRequired</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="endeavour43B">
+      <lrml:Comment>Each finding concerns State effort to promote the named feature of co-operative societies. Adequacy of effort and feature standards require evidence and interpretation. Achievement of the four features is a separate question.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>promotesVoluntaryFormation</ruleml:Rel>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>promotesAutonomousFunctioning</ruleml:Rel>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>promotesDemocraticControl</ruleml:Rel>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>promotesProfessionalManagement</ruleml:Rel>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>showing</ruleml:Rel>
+            <ruleml:Ind>43B</ruleml:Ind>
+            <ruleml:Ind>endeavour</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="outsideScope">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>scopeFinding</ruleml:Rel>
+            <ruleml:Ind>no</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>outcome</ruleml:Rel>
+            <ruleml:Ind>outsideScope</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="met">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>scopeFinding</ruleml:Rel>
+              <ruleml:Ind>yes</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>showingFinding</ruleml:Rel>
+              <ruleml:Ind>yes</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>outcome</ruleml:Rel>
+            <ruleml:Ind>met</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="unmet">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>scopeFinding</ruleml:Rel>
+              <ruleml:Ind>yes</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>showingFinding</ruleml:Rel>
+              <ruleml:Ind>no</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>outcome</ruleml:Rel>
+            <ruleml:Ind>unmet</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="openScope">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>scopeFinding</ruleml:Rel>
+            <ruleml:Ind>open</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>outcome</ruleml:Rel>
+            <ruleml:Ind>undetermined</ruleml:Ind>
+            <ruleml:Ind>mergeScopeAndShowingFlags</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="openShowing">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>scopeFinding</ruleml:Rel>
+              <ruleml:Ind>yes</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>showingFinding</ruleml:Rel>
+              <ruleml:Ind>open</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>outcome</ruleml:Rel>
+            <ruleml:Ind>undetermined</ruleml:Ind>
+            <ruleml:Ind>showingFlags</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="readingOpen">
+      <lrml:Comment>An unresolved reading keeps the comparison open and retains the evidence and authority flags of both readings.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Or>
+            <ruleml:Atom>
+              <ruleml:Rel>readingOutcome</ruleml:Rel>
+              <ruleml:Ind>first</ruleml:Ind>
+              <ruleml:Ind>undetermined</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>readingOutcome</ruleml:Rel>
+              <ruleml:Ind>second</ruleml:Ind>
+              <ruleml:Ind>undetermined</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:Or>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>comparison</ruleml:Rel>
+            <ruleml:Ind>undetermined</ruleml:Ind>
+            <ruleml:Ind>mergeReadingFlags</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="readingSettled">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>resolvedReadingsAgree</ruleml:Rel>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>comparison</ruleml:Rel>
+            <ruleml:Ind>settled</ruleml:Ind>
+            <ruleml:Ind>firstOutcome</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="readingDisputed">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>resolvedReadingsDisagree</ruleml:Rel>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>comparison</ruleml:Rel>
+            <ruleml:Ind>disputed</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

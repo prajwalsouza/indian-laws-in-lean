@@ -1,0 +1,268 @@
+<?xml version='1.0' encoding='utf-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec">
+  <lrml:Comment key="source_context">Article 49, Constitution of India, Part IV. Official consolidation of 10 September 2026, physical page 55, printed page 24. Rule variables refer to the same asset, actor and assessment period within a rule. The head specifies the State’s protective obligation. Assessment uses supplied evidence of performance for that particular threat. The choice of means remains open.</lrml:Comment>
+  <lrml:Comment key="evidence_gaps">Evidence gaps. Supply the asset’s type and artistic or historic interest, the legally effective national-importance declaration for that asset and period, and, for the delegated route, its Parliamentary basis. Supply each threat’s relevance and separate evidence of adequate protection. The extract gives no instruments, criteria of interest or adequacy, implementation measures, judicial annotations, or coercive authority. The amendment note gives an effective date; the assent date, transitional history and any instrument-specific temporal effects remain open.</lrml:Comment>
+  <lrml:Comment key="open_readings">Competing readings for review. “As the case may be” can be read as selecting only the applicable threats or as qualifying the way protection is provided against the listed threats. The rules implement the first reading and keep choice of measures open. “Under law made by Parliament” can raise a further question about what authorisation or instrument is sufficient. The rules require supplied evidence of legal effect and leave that question unresolved. These are textual alternatives; the extract gives no ruling resolving them.</lrml:Comment>
+  <lrml:LegalSources>
+    <lrml:LegalSource key="source_article" sameAs="article-49.akn.xml#art_49" />
+    <lrml:LegalSource key="source_duty" sameAs="article-49.akn.xml#art_49__duty" />
+    <lrml:LegalSource key="source_monument" sameAs="article-49.akn.xml#art_49__monument" />
+    <lrml:LegalSource key="source_place" sameAs="article-49.akn.xml#art_49__place" />
+    <lrml:LegalSource key="source_object" sameAs="article-49.akn.xml#art_49__object" />
+    <lrml:LegalSource key="source_artistic" sameAs="article-49.akn.xml#art_49__artistic" />
+    <lrml:LegalSource key="source_historic" sameAs="article-49.akn.xml#art_49__historic" />
+    <lrml:LegalSource key="source_direct" sameAs="article-49.akn.xml#art_49__direct" />
+    <lrml:LegalSource key="source_delegated" sameAs="article-49.akn.xml#art_49__delegated" />
+    <lrml:LegalSource key="source_importance" sameAs="article-49.akn.xml#art_49__importance" />
+    <lrml:LegalSource key="source_qualification" sameAs="article-49.akn.xml#art_49__as_the_case_may_be" />
+    <lrml:LegalSource key="source_former" sameAs="article-49.akn.xml#art_49__former_declaration" />
+    <lrml:LegalSource key="source_cutoff" sameAs="article-49.akn.xml#art_49__effective_date" />
+    <lrml:LegalSource key="source_spoliation" sameAs="article-49.akn.xml#art_49__spoliation" />
+    <lrml:LegalSource key="source_disfigurement" sameAs="article-49.akn.xml#art_49__disfigurement" />
+    <lrml:LegalSource key="source_destruction" sameAs="article-49.akn.xml#art_49__destruction" />
+    <lrml:LegalSource key="source_removal" sameAs="article-49.akn.xml#art_49__removal" />
+    <lrml:LegalSource key="source_disposal" sameAs="article-49.akn.xml#art_49__disposal" />
+    <lrml:LegalSource key="source_export" sameAs="article-49.akn.xml#art_49__export" />
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association key="article_conditions">
+      <lrml:appliesSource keyref="#source_article" />
+      <lrml:appliesSource keyref="#source_duty" />
+      <lrml:appliesSource keyref="#source_monument" />
+      <lrml:appliesSource keyref="#source_place" />
+      <lrml:appliesSource keyref="#source_object" />
+      <lrml:appliesSource keyref="#source_artistic" />
+      <lrml:appliesSource keyref="#source_historic" />
+      <lrml:appliesSource keyref="#source_direct" />
+      <lrml:appliesSource keyref="#source_delegated" />
+      <lrml:appliesSource keyref="#source_importance" />
+      <lrml:appliesSource keyref="#source_qualification" />
+      <lrml:appliesSource keyref="#source_former" />
+      <lrml:appliesSource keyref="#source_cutoff" />
+      <lrml:toTarget keyref="#protect_spoliation" />
+      <lrml:toTarget keyref="#protect_disfigurement" />
+      <lrml:toTarget keyref="#protect_destruction" />
+      <lrml:toTarget keyref="#protect_removal" />
+      <lrml:toTarget keyref="#protect_disposal" />
+      <lrml:toTarget keyref="#protect_export" />
+    </lrml:Association>
+    <lrml:Association key="link_spoliation">
+      <lrml:appliesSource keyref="#source_spoliation" />
+      <lrml:toTarget keyref="#protect_spoliation" />
+    </lrml:Association>
+    <lrml:Association key="link_disfigurement">
+      <lrml:appliesSource keyref="#source_disfigurement" />
+      <lrml:toTarget keyref="#protect_disfigurement" />
+    </lrml:Association>
+    <lrml:Association key="link_destruction">
+      <lrml:appliesSource keyref="#source_destruction" />
+      <lrml:toTarget keyref="#protect_destruction" />
+    </lrml:Association>
+    <lrml:Association key="link_removal">
+      <lrml:appliesSource keyref="#source_removal" />
+      <lrml:toTarget keyref="#protect_removal" />
+    </lrml:Association>
+    <lrml:Association key="link_disposal">
+      <lrml:appliesSource keyref="#source_disposal" />
+      <lrml:toTarget keyref="#protect_disposal" />
+    </lrml:Association>
+    <lrml:Association key="link_export">
+      <lrml:appliesSource keyref="#source_export" />
+      <lrml:toTarget keyref="#protect_export" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Statements>
+    <lrml:PrescriptiveStatement key="protect_spoliation">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom><ruleml:Rel>stateActor</ruleml:Rel><ruleml:Var>actor</ruleml:Var></ruleml:Atom>
+            <ruleml:Atom><ruleml:Rel>provisionOperative</ruleml:Rel><ruleml:Var>period</ruleml:Var></ruleml:Atom>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>assetKind</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Ind>monument</ruleml:Ind></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>assetKind</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Ind>place</ruleml:Ind></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>assetKind</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Ind>object</ruleml:Ind></ruleml:Atom>
+            </ruleml:Or>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>artisticInterest</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>historicInterest</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var></ruleml:Atom>
+            </ruleml:Or>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>directByParliamentaryLaw</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var><ruleml:Ind>national importance</ruleml:Ind></ruleml:Atom>
+              <ruleml:And>
+                <ruleml:Atom><ruleml:Rel>effectiveFrom</ruleml:Rel><ruleml:Var>period</ruleml:Var><ruleml:Ind>1956-11-01</ruleml:Ind></ruleml:Atom>
+                <ruleml:Atom><ruleml:Rel>underParliamentaryLaw</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var><ruleml:Ind>national importance</ruleml:Ind></ruleml:Atom>
+              </ruleml:And>
+            </ruleml:Or>
+            <ruleml:Atom><ruleml:Rel>threatApplies</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var><ruleml:Ind>spoliation</ruleml:Ind></ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <lrml:Obligation>
+            <ruleml:Atom><ruleml:Rel>protectedAgainst</ruleml:Rel><ruleml:Var>actor</ruleml:Var><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var><ruleml:Ind>spoliation</ruleml:Ind></ruleml:Atom>
+          </lrml:Obligation>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:PrescriptiveStatement>
+    <lrml:PrescriptiveStatement key="protect_disfigurement">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom><ruleml:Rel>stateActor</ruleml:Rel><ruleml:Var>actor</ruleml:Var></ruleml:Atom>
+            <ruleml:Atom><ruleml:Rel>provisionOperative</ruleml:Rel><ruleml:Var>period</ruleml:Var></ruleml:Atom>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>assetKind</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Ind>monument</ruleml:Ind></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>assetKind</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Ind>place</ruleml:Ind></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>assetKind</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Ind>object</ruleml:Ind></ruleml:Atom>
+            </ruleml:Or>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>artisticInterest</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>historicInterest</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var></ruleml:Atom>
+            </ruleml:Or>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>directByParliamentaryLaw</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var><ruleml:Ind>national importance</ruleml:Ind></ruleml:Atom>
+              <ruleml:And>
+                <ruleml:Atom><ruleml:Rel>effectiveFrom</ruleml:Rel><ruleml:Var>period</ruleml:Var><ruleml:Ind>1956-11-01</ruleml:Ind></ruleml:Atom>
+                <ruleml:Atom><ruleml:Rel>underParliamentaryLaw</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var><ruleml:Ind>national importance</ruleml:Ind></ruleml:Atom>
+              </ruleml:And>
+            </ruleml:Or>
+            <ruleml:Atom><ruleml:Rel>threatApplies</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var><ruleml:Ind>disfigurement</ruleml:Ind></ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <lrml:Obligation>
+            <ruleml:Atom><ruleml:Rel>protectedAgainst</ruleml:Rel><ruleml:Var>actor</ruleml:Var><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var><ruleml:Ind>disfigurement</ruleml:Ind></ruleml:Atom>
+          </lrml:Obligation>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:PrescriptiveStatement>
+    <lrml:PrescriptiveStatement key="protect_destruction">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom><ruleml:Rel>stateActor</ruleml:Rel><ruleml:Var>actor</ruleml:Var></ruleml:Atom>
+            <ruleml:Atom><ruleml:Rel>provisionOperative</ruleml:Rel><ruleml:Var>period</ruleml:Var></ruleml:Atom>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>assetKind</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Ind>monument</ruleml:Ind></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>assetKind</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Ind>place</ruleml:Ind></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>assetKind</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Ind>object</ruleml:Ind></ruleml:Atom>
+            </ruleml:Or>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>artisticInterest</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>historicInterest</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var></ruleml:Atom>
+            </ruleml:Or>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>directByParliamentaryLaw</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var><ruleml:Ind>national importance</ruleml:Ind></ruleml:Atom>
+              <ruleml:And>
+                <ruleml:Atom><ruleml:Rel>effectiveFrom</ruleml:Rel><ruleml:Var>period</ruleml:Var><ruleml:Ind>1956-11-01</ruleml:Ind></ruleml:Atom>
+                <ruleml:Atom><ruleml:Rel>underParliamentaryLaw</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var><ruleml:Ind>national importance</ruleml:Ind></ruleml:Atom>
+              </ruleml:And>
+            </ruleml:Or>
+            <ruleml:Atom><ruleml:Rel>threatApplies</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var><ruleml:Ind>destruction</ruleml:Ind></ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <lrml:Obligation>
+            <ruleml:Atom><ruleml:Rel>protectedAgainst</ruleml:Rel><ruleml:Var>actor</ruleml:Var><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var><ruleml:Ind>destruction</ruleml:Ind></ruleml:Atom>
+          </lrml:Obligation>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:PrescriptiveStatement>
+    <lrml:PrescriptiveStatement key="protect_removal">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom><ruleml:Rel>stateActor</ruleml:Rel><ruleml:Var>actor</ruleml:Var></ruleml:Atom>
+            <ruleml:Atom><ruleml:Rel>provisionOperative</ruleml:Rel><ruleml:Var>period</ruleml:Var></ruleml:Atom>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>assetKind</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Ind>monument</ruleml:Ind></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>assetKind</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Ind>place</ruleml:Ind></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>assetKind</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Ind>object</ruleml:Ind></ruleml:Atom>
+            </ruleml:Or>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>artisticInterest</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>historicInterest</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var></ruleml:Atom>
+            </ruleml:Or>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>directByParliamentaryLaw</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var><ruleml:Ind>national importance</ruleml:Ind></ruleml:Atom>
+              <ruleml:And>
+                <ruleml:Atom><ruleml:Rel>effectiveFrom</ruleml:Rel><ruleml:Var>period</ruleml:Var><ruleml:Ind>1956-11-01</ruleml:Ind></ruleml:Atom>
+                <ruleml:Atom><ruleml:Rel>underParliamentaryLaw</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var><ruleml:Ind>national importance</ruleml:Ind></ruleml:Atom>
+              </ruleml:And>
+            </ruleml:Or>
+            <ruleml:Atom><ruleml:Rel>threatApplies</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var><ruleml:Ind>removal</ruleml:Ind></ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <lrml:Obligation>
+            <ruleml:Atom><ruleml:Rel>protectedAgainst</ruleml:Rel><ruleml:Var>actor</ruleml:Var><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var><ruleml:Ind>removal</ruleml:Ind></ruleml:Atom>
+          </lrml:Obligation>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:PrescriptiveStatement>
+    <lrml:PrescriptiveStatement key="protect_disposal">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom><ruleml:Rel>stateActor</ruleml:Rel><ruleml:Var>actor</ruleml:Var></ruleml:Atom>
+            <ruleml:Atom><ruleml:Rel>provisionOperative</ruleml:Rel><ruleml:Var>period</ruleml:Var></ruleml:Atom>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>assetKind</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Ind>monument</ruleml:Ind></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>assetKind</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Ind>place</ruleml:Ind></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>assetKind</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Ind>object</ruleml:Ind></ruleml:Atom>
+            </ruleml:Or>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>artisticInterest</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>historicInterest</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var></ruleml:Atom>
+            </ruleml:Or>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>directByParliamentaryLaw</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var><ruleml:Ind>national importance</ruleml:Ind></ruleml:Atom>
+              <ruleml:And>
+                <ruleml:Atom><ruleml:Rel>effectiveFrom</ruleml:Rel><ruleml:Var>period</ruleml:Var><ruleml:Ind>1956-11-01</ruleml:Ind></ruleml:Atom>
+                <ruleml:Atom><ruleml:Rel>underParliamentaryLaw</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var><ruleml:Ind>national importance</ruleml:Ind></ruleml:Atom>
+              </ruleml:And>
+            </ruleml:Or>
+            <ruleml:Atom><ruleml:Rel>threatApplies</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var><ruleml:Ind>disposal</ruleml:Ind></ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <lrml:Obligation>
+            <ruleml:Atom><ruleml:Rel>protectedAgainst</ruleml:Rel><ruleml:Var>actor</ruleml:Var><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var><ruleml:Ind>disposal</ruleml:Ind></ruleml:Atom>
+          </lrml:Obligation>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:PrescriptiveStatement>
+    <lrml:PrescriptiveStatement key="protect_export">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom><ruleml:Rel>stateActor</ruleml:Rel><ruleml:Var>actor</ruleml:Var></ruleml:Atom>
+            <ruleml:Atom><ruleml:Rel>provisionOperative</ruleml:Rel><ruleml:Var>period</ruleml:Var></ruleml:Atom>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>assetKind</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Ind>monument</ruleml:Ind></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>assetKind</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Ind>place</ruleml:Ind></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>assetKind</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Ind>object</ruleml:Ind></ruleml:Atom>
+            </ruleml:Or>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>artisticInterest</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var></ruleml:Atom>
+              <ruleml:Atom><ruleml:Rel>historicInterest</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var></ruleml:Atom>
+            </ruleml:Or>
+            <ruleml:Or>
+              <ruleml:Atom><ruleml:Rel>directByParliamentaryLaw</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var><ruleml:Ind>national importance</ruleml:Ind></ruleml:Atom>
+              <ruleml:And>
+                <ruleml:Atom><ruleml:Rel>effectiveFrom</ruleml:Rel><ruleml:Var>period</ruleml:Var><ruleml:Ind>1956-11-01</ruleml:Ind></ruleml:Atom>
+                <ruleml:Atom><ruleml:Rel>underParliamentaryLaw</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var><ruleml:Ind>national importance</ruleml:Ind></ruleml:Atom>
+              </ruleml:And>
+            </ruleml:Or>
+            <ruleml:Atom><ruleml:Rel>threatApplies</ruleml:Rel><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var><ruleml:Ind>export</ruleml:Ind></ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <lrml:Obligation>
+            <ruleml:Atom><ruleml:Rel>protectedAgainst</ruleml:Rel><ruleml:Var>actor</ruleml:Var><ruleml:Var>asset</ruleml:Var><ruleml:Var>period</ruleml:Var><ruleml:Ind>export</ruleml:Ind></ruleml:Atom>
+          </lrml:Obligation>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:PrescriptiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

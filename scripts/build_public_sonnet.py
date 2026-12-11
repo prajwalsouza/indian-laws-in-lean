@@ -8,11 +8,12 @@ from urllib.parse import urldefrag
 from public_source_map import make_bundle
 from sonnet_outline import outline
 from check_three_formats import load as demo_data
+from check_format_catalog import load as checked_formats, SOURCE_PDF
 
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "explorer" / "src"
 OUT = ROOT / "docs" / "index.html"
-PARTS = {"III": "Fundamental rights", "V": "The Union", "VI": "The States",
+PARTS = {"II": "Citizenship", "III": "Fundamental rights", "IV": "Directive principles", "IVA": "Fundamental duties", "V": "The Union", "VI": "The States",
          "XII": "Finance, property and contracts"}
 AREAS = {"parliament": "V", "uncertain-time": "V",
          "convictions-education": "III", "magistrates": "VI",
@@ -81,13 +82,33 @@ def data():
           "summary": m["status"], "indexed": True, "open": "", "pages": "",
           "reviews": [], "code": code, "outline": groups, "references": m["further_sources"]})
     articles = {a for m in modules for a in m["articles"]}
+    formats = checked_formats()
+    form_articles = {x for e in formats for x in e["articles"]}
+    def art_key(label):
+        m = re.fullmatch(r"(\d+)([A-Z]*)", label)
+        return int(m[1]), m[2]
+    def part_of(label):
+        n = art_key(label)[0]
+        if 5 <= n <= 11:
+            return "II"
+        if 12 <= n <= 35:
+            return "III"
+        if 36 <= n <= 51:
+            return "IVA" if label == "51A" else "IV"
+        if 52 <= n <= 151:
+            return "V"
+        return None
+    for part in parts.values():
+        part["articles"] = sorted(set(part["articles"]) | {a for a in form_articles if part_of(a) == part["id"]}, key=art_key)
+
     act_sections = sum(len(m["outline"]) - 1 for m in modules if m["area"]=="law")
     acts = list({m["group"] for m in modules if m["area"]=="law"})
     return {"edition": "Public starter", "built": {},
             "parts": list(parts.values()), "omitted": [],
-            "totals": {"covered": len(articles), "articles": len(articles), "actSections": act_sections},
+            "totals": {"covered": len(articles), "articles": len(articles), "publicLabels": len(articles | form_articles), "actSections": act_sections},
             "modules": modules, "findings": [], "reviews": [], "acts": sorted(acts),
-            "oldEvidenceRoutes": public_links, "threeFormats": demo_data()}
+            "oldEvidenceRoutes": public_links, "threeFormats": demo_data(),
+            "checkedFormats": formats, "constitutionPdf": SOURCE_PDF}
 
 
 def main():

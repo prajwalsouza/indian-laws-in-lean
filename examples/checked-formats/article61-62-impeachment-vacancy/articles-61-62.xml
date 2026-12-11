@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <portion includedIn="#official-page-60">
+    <meta>
+      <identification source="#encoder">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/portion/articles-61-62" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution" />
+          <FRBRdate date="1949-11-26" name="adoption" />
+          <FRBRauthor href="#assembly" />
+          <FRBRcountry value="in" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/portion/articles-61-62" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10" />
+          <FRBRdate date="2026-09-10" name="source-consolidation" />
+          <FRBRauthor href="#legislative-department" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/portion/articles-61-62.xml" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/portion/articles-61-62.xml" />
+          <FRBRdate date="2026-12-11" name="excerpt-encoded" />
+          <FRBRauthor href="#encoder" />
+          <FRBRformat value="application/xml" />
+        </FRBRManifestation>
+      </identification>
+      <references source="#encoder">
+        <original eId="official-page-60" href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=60" showAs="Legislative Department consolidation, 10 September 2026, physical PDF page 60, printed page 29" />
+        <TLCOrganization eId="assembly" href="https://sansad.in/" showAs="Constituent Assembly of India" />
+        <TLCOrganization eId="legislative-department" href="https://www.legislative.gov.in/" showAs="Legislative Department, Government of India" />
+        <TLCOrganization eId="encoder" href="urn:constitution-excerpt:2026-09-10:articles-61-62" showAs="Isolated XML projection" />
+      </references>
+      <notes source="#encoder">
+        <note eId="editorial_scope">
+          <p>Editorial scope. The supplied extract gives no amendment history or judicial notes for these provisions. Article 56 is referenced in Article 62(2) and its text is outside this portion.</p>
+        </note>
+      </notes>
+    </meta>
+    <portionBody>
+      <part eId="part_V__portion_61_62">
+        <article eId="art_61">
+          <num>61.</num>
+          <heading>Procedure for impeachment of the President.—</heading>
+          <paragraph eId="art_61__para_1">
+            <num>(1)</num>
+            <content>
+              <p>When a President is to be impeached for violation of the Constitution, the charge shall be preferred by either House of Parliament.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="art_61__para_2">
+            <num>(2)</num>
+            <intro>
+              <p>No such charge shall be preferred unless—</p>
+            </intro>
+            <subparagraph eId="art_61__para_2__subpara_a">
+              <num>(a)</num>
+              <content>
+                <p>the proposal to prefer such charge is contained in a resolution which has been moved after at least fourteen days' notice in writing signed by not less than one-fourth of the total number of members of the House has been given of their intention to move the resolution, and</p>
+              </content>
+            </subparagraph>
+            <subparagraph eId="art_61__para_2__subpara_b">
+              <num>(b)</num>
+              <content>
+                <p>such resolution has been passed by a majority of not less than two-thirds of the total membership of the House.</p>
+              </content>
+            </subparagraph>
+          </paragraph>
+          <paragraph eId="art_61__para_3">
+            <num>(3)</num>
+            <content>
+              <p>When a charge has been so preferred by either House of Parliament, the other House shall investigate the charge or cause the charge to be investigated and the President shall have the right to appear and to be represented at such investigation.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="art_61__para_4">
+            <num>(4)</num>
+            <content>
+              <p>If as a result of the investigation a resolution is passed by a majority of not less than two-thirds of the total membership of the House by which the charge was investigated or caused to be investigated, declaring that the charge preferred against the President has been sustained, such resolution shall have the effect of removing the President from his office as from the date on which the resolution is so passed.</p>
+            </content>
+          </paragraph>
+        </article>
+        <article eId="art_62">
+          <num>62.</num>
+          <heading>Time of holding election to fill vacancy in the office of President and the term of office of person elected to fill casual vacancy.—</heading>
+          <paragraph eId="art_62__para_1">
+            <num>(1)</num>
+            <content>
+              <p>An election to fill a vacancy caused by the expiration of the term of office of President shall be completed before the expiration of the term.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="art_62__para_2">
+            <num>(2)</num>
+            <content>
+              <p>An election to fill a vacancy in the office of President occurring by reason of his death, resignation or removal, or otherwise shall be held as soon as possible after, and in no case later than six months from, the date of occurrence of the vacancy; and the person elected to fill the vacancy shall, subject to the provisions of article 56, be entitled to hold office for the full term of five years from the date on which he enters upon his office.</p>
+            </content>
+          </paragraph>
+        </article>
+      </part>
+    </portionBody>
+  </portion>
+</akomaNtoso>

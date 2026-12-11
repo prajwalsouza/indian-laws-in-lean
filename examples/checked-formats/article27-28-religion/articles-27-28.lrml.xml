@@ -1,0 +1,260 @@
+<?xml version='1.0' encoding='utf-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec">
+  <lrml:LegalSources>
+    <lrml:LegalSource key="art_27__2026_09_10" sameAs="articles-27-28.akn.xml#art_27__2026_09_10" />
+    <lrml:LegalSource key="art_27__2026_09_10__compelled_tax" sameAs="articles-27-28.akn.xml#art_27__2026_09_10__compelled_tax" />
+    <lrml:LegalSource key="art_27__2026_09_10__specific_appropriation" sameAs="articles-27-28.akn.xml#art_27__2026_09_10__specific_appropriation" />
+    <lrml:LegalSource key="art_27__2026_09_10__purpose_and_object" sameAs="articles-27-28.akn.xml#art_27__2026_09_10__purpose_and_object" />
+    <lrml:LegalSource key="art_28__2026_09_10__clause_1" sameAs="articles-27-28.akn.xml#art_28__2026_09_10__clause_1" />
+    <lrml:LegalSource key="art_28__2026_09_10__clause_1__instruction" sameAs="articles-27-28.akn.xml#art_28__2026_09_10__clause_1__instruction" />
+    <lrml:LegalSource key="art_28__2026_09_10__clause_1__institution_and_funding" sameAs="articles-27-28.akn.xml#art_28__2026_09_10__clause_1__institution_and_funding" />
+    <lrml:LegalSource key="art_28__2026_09_10__clause_2" sameAs="articles-27-28.akn.xml#art_28__2026_09_10__clause_2" />
+    <lrml:LegalSource key="art_28__2026_09_10__clause_2__exception" sameAs="articles-27-28.akn.xml#art_28__2026_09_10__clause_2__exception" />
+    <lrml:LegalSource key="art_28__2026_09_10__clause_2__administration" sameAs="articles-27-28.akn.xml#art_28__2026_09_10__clause_2__administration" />
+    <lrml:LegalSource key="art_28__2026_09_10__clause_2__foundation" sameAs="articles-27-28.akn.xml#art_28__2026_09_10__clause_2__foundation" />
+    <lrml:LegalSource key="art_28__2026_09_10__clause_2__instrument_requires_instruction" sameAs="articles-27-28.akn.xml#art_28__2026_09_10__clause_2__instrument_requires_instruction" />
+    <lrml:LegalSource key="art_28__2026_09_10__clause_3" sameAs="articles-27-28.akn.xml#art_28__2026_09_10__clause_3" />
+    <lrml:LegalSource key="art_28__2026_09_10__clause_3__attendance" sameAs="articles-27-28.akn.xml#art_28__2026_09_10__clause_3__attendance" />
+    <lrml:LegalSource key="art_28__2026_09_10__clause_3__recognition_or_aid" sameAs="articles-27-28.akn.xml#art_28__2026_09_10__clause_3__recognition_or_aid" />
+    <lrml:LegalSource key="art_28__2026_09_10__clause_3__compulsion" sameAs="articles-27-28.akn.xml#art_28__2026_09_10__clause_3__compulsion" />
+    <lrml:LegalSource key="art_28__2026_09_10__clause_3__instruction_venue" sameAs="articles-27-28.akn.xml#art_28__2026_09_10__clause_3__instruction_venue" />
+    <lrml:LegalSource key="art_28__2026_09_10__clause_3__worship_venue" sameAs="articles-27-28.akn.xml#art_28__2026_09_10__clause_3__worship_venue" />
+    <lrml:LegalSource key="art_28__2026_09_10__clause_3__consent" sameAs="articles-27-28.akn.xml#art_28__2026_09_10__clause_3__consent" />
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_28__2026_09_10__clause_1" />
+      <lrml:toTarget keyref="#a28-clause-1" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_28__2026_09_10__clause_1__instruction" />
+      <lrml:toTarget keyref="#a28-clause-1" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_28__2026_09_10__clause_1__institution_and_funding" />
+      <lrml:toTarget keyref="#a28-clause-1" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_28__2026_09_10__clause_2" />
+      <lrml:toTarget keyref="#a28-clause-1" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_28__2026_09_10__clause_2__exception" />
+      <lrml:toTarget keyref="#a28-clause-1" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_28__2026_09_10__clause_2__administration" />
+      <lrml:toTarget keyref="#a28-clause-1" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_28__2026_09_10__clause_2__foundation" />
+      <lrml:toTarget keyref="#a28-clause-1" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_28__2026_09_10__clause_2__instrument_requires_instruction" />
+      <lrml:toTarget keyref="#a28-clause-1" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_28__2026_09_10__clause_2" />
+      <lrml:toTarget keyref="#a28-clause-2" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_28__2026_09_10__clause_2__exception" />
+      <lrml:toTarget keyref="#a28-clause-2" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_28__2026_09_10__clause_2__administration" />
+      <lrml:toTarget keyref="#a28-clause-2" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_28__2026_09_10__clause_2__foundation" />
+      <lrml:toTarget keyref="#a28-clause-2" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_28__2026_09_10__clause_2__instrument_requires_instruction" />
+      <lrml:toTarget keyref="#a28-clause-2" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_28__2026_09_10__clause_3" />
+      <lrml:toTarget keyref="#a28-clause-3" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_28__2026_09_10__clause_3__attendance" />
+      <lrml:toTarget keyref="#a28-clause-3" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_28__2026_09_10__clause_3__recognition_or_aid" />
+      <lrml:toTarget keyref="#a28-clause-3" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_28__2026_09_10__clause_3__compulsion" />
+      <lrml:toTarget keyref="#a28-clause-3" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_28__2026_09_10__clause_3__instruction_venue" />
+      <lrml:toTarget keyref="#a28-clause-3" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_28__2026_09_10__clause_3__worship_venue" />
+      <lrml:toTarget keyref="#a28-clause-3" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_28__2026_09_10__clause_3__consent" />
+      <lrml:toTarget keyref="#a28-clause-3" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Statements key="articles-27-28-2026-09-10">
+    <lrml:ConstitutiveStatement key="a28-clause-1">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:religion-education:2026-09-10:a28-clause-1-supplied-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>educational</ruleml:Var>
+            <ruleml:Var>instruction</ruleml:Var>
+            <ruleml:Var>maintainedFromStateFunds</ruleml:Var>
+            <ruleml:Var>nonStateMaintenance</ruleml:Var>
+            <ruleml:Var>administeredByState</ruleml:Var>
+            <ruleml:Var>establishedUnderEndowmentOrTrust</ruleml:Var>
+            <ruleml:Var>foundingInstrumentRequiresInstructionHere</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:religion-education:2026-09-10:instruction-prohibited" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:religion-education:2026-09-10:and" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:religion-education:2026-09-10:and" />
+                <ruleml:Var>educational</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:religion-education:2026-09-10:religious-instruction" />
+                  <ruleml:Var>instruction</ruleml:Var>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:religion-education:2026-09-10:and" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:religion-education:2026-09-10:and" />
+                  <ruleml:Var>maintainedFromStateFunds</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:religion-education:2026-09-10:zero-non-state-maintenance" />
+                    <ruleml:Var>nonStateMaintenance</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:religion-education:2026-09-10:not" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:religion-education:2026-09-10:instruction-exception-applies" />
+                    <ruleml:Var>administeredByState</ruleml:Var>
+                    <ruleml:Var>establishedUnderEndowmentOrTrust</ruleml:Var>
+                    <ruleml:Var>foundingInstrumentRequiresInstructionHere</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a28-clause-2">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:religion-education:2026-09-10:a28-clause-2-supplied-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>administeredByState</ruleml:Var>
+            <ruleml:Var>establishedUnderEndowmentOrTrust</ruleml:Var>
+            <ruleml:Var>foundingInstrumentRequiresInstructionHere</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:religion-education:2026-09-10:instruction-exception-applies" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:religion-education:2026-09-10:and" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:religion-education:2026-09-10:and" />
+                <ruleml:Var>administeredByState</ruleml:Var>
+                <ruleml:Var>establishedUnderEndowmentOrTrust</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Var>foundingInstrumentRequiresInstructionHere</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a28-clause-3">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:religion-education:2026-09-10:a28-clause-3-supplied-inputs" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>educational</ruleml:Var>
+            <ruleml:Var>recognisedByState</ruleml:Var>
+            <ruleml:Var>receivesStateAid</ruleml:Var>
+            <ruleml:Var>personAttendsInstitution</ruleml:Var>
+            <ruleml:Var>requiredToParticipate</ruleml:Var>
+            <ruleml:Var>participation</ruleml:Var>
+            <ruleml:Var>minor</ruleml:Var>
+            <ruleml:Var>guardianConsent</ruleml:Var>
+            <ruleml:Var>personalConsent</ruleml:Var>
+            <ruleml:Var>instant</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:religion-education:2026-09-10:participation-prohibited" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:religion-education:2026-09-10:and" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:religion-education:2026-09-10:and" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:religion-education:2026-09-10:and" />
+                  <ruleml:Var>educational</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:religion-education:2026-09-10:or" />
+                    <ruleml:Var>recognisedByState</ruleml:Var>
+                    <ruleml:Var>receivesStateAid</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:religion-education:2026-09-10:and" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:religion-education:2026-09-10:and" />
+                    <ruleml:Var>personAttendsInstitution</ruleml:Var>
+                    <ruleml:Var>requiredToParticipate</ruleml:Var>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:religion-education:2026-09-10:participation-qualifies" />
+                    <ruleml:Var>participation</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:religion-education:2026-09-10:not" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:religion-education:2026-09-10:branch" />
+                  <ruleml:Var>minor</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:religion-education:2026-09-10:consent-at" />
+                    <ruleml:Var>guardianConsent</ruleml:Var>
+                    <ruleml:Var>instant</ruleml:Var>
+                  </ruleml:Expr>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:religion-education:2026-09-10:consent-at" />
+                    <ruleml:Var>personalConsent</ruleml:Var>
+                    <ruleml:Var>instant</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

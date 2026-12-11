@@ -1,0 +1,159 @@
+<?xml version='1.0' encoding='utf-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec">
+  <lrml:LegalSources>
+    <lrml:LegalSource key="art_17__2026_09_10__body" sameAs="article-17.akn.xml#art_17__2026_09_10__body" />
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_17__2026_09_10__body" />
+      <lrml:toTarget keyref="#a17-abolition-practice" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_17__2026_09_10__body" />
+      <lrml:toTarget keyref="#a17-abolition-enforcement" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_17__2026_09_10__body" />
+      <lrml:toTarget keyref="#a17-practice-forbidden" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_17__2026_09_10__body" />
+      <lrml:toTarget keyref="#a17-enforcement-offence" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_17__2026_09_10__body" />
+      <lrml:toTarget keyref="#a17-applicable-punishment-law" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Statements key="a17-2026-09-10">
+    <lrml:ConstitutiveStatement key="a17-abolition-practice">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article17:inputs-abolition-practice" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>start</ruleml:Var>
+            <ruleml:Var>end</ruleml:Var>
+            <ruleml:Var>practiceTime</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article17:abolition-practice" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article17:active" />
+              <ruleml:Var>start</ruleml:Var>
+              <ruleml:Var>end</ruleml:Var>
+              <ruleml:Var>practiceTime</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a17-abolition-enforcement">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article17:inputs-abolition-enforcement" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>start</ruleml:Var>
+            <ruleml:Var>end</ruleml:Var>
+            <ruleml:Var>enforcementTime</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article17:abolition-enforcement" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article17:active" />
+              <ruleml:Var>start</ruleml:Var>
+              <ruleml:Var>end</ruleml:Var>
+              <ruleml:Var>enforcementTime</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a17-practice-forbidden">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article17:inputs-practice-forbidden" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>activePractice</ruleml:Var>
+            <ruleml:Var>practiceOccurred</ruleml:Var>
+            <ruleml:Var>isUntouchability</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article17:practice-forbidden" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article17:and" />
+              <ruleml:Var>activePractice</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article17:and" />
+                <ruleml:Var>practiceOccurred</ruleml:Var>
+                <ruleml:Var>isUntouchability</ruleml:Var>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a17-enforcement-offence">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article17:inputs-enforcement-offence" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>activeEnforcement</ruleml:Var>
+            <ruleml:Var>disabilityEnforced</ruleml:Var>
+            <ruleml:Var>arisesFromUntouchability</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article17:enforcement-offence" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article17:and" />
+              <ruleml:Var>activeEnforcement</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article17:and" />
+                <ruleml:Var>disabilityEnforced</ruleml:Var>
+                <ruleml:Var>arisesFromUntouchability</ruleml:Var>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a17-applicable-punishment-law">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article17:inputs-applicable-punishment-law" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>enforcementOffence</ruleml:Var>
+            <ruleml:Var>governingLawSupplied</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article17:applicable-punishment-law" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article17:and" />
+              <ruleml:Var>enforcementOffence</ruleml:Var>
+              <ruleml:Var>governingLawSupplied</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

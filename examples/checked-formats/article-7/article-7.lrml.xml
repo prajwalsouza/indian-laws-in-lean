@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec">
+  <lrml:LegalSources>
+    <lrml:LegalSource key="src7-body" sameAs="article-7.akn.xml#art_7__para_body" />
+    <lrml:LegalSource key="src7-proviso" sameAs="article-7.akn.xml#art_7__para_proviso" />
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src7-body" />
+      <lrml:toTarget keyref="#art7-excludes-after-cutoff" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src7-proviso" />
+      <lrml:toTarget keyref="#art7-linked-return-exception" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Statements key="article-7-rules">
+    <lrml:ConstitutiveStatement key="art7-excludes-after-cutoff">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:ill:predicate:qualifying-outward-migration" />
+              <ruleml:Var>C</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:ill:predicate:after-1947-03-01" />
+              <ruleml:Var>C</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:ill:predicate:complete-history-rules-out-qualifying-return" />
+              <ruleml:Var>C</ruleml:Var>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:ill:predicate:excludes-despite-art5-and-art6" />
+            <ruleml:Var>C</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="art7-linked-return-exception">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:ill:predicate:qualifying-outward-migration" />
+              <ruleml:Var>C</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:ill:predicate:after-1947-03-01" />
+              <ruleml:Var>C</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:ill:predicate:history-establishes-linked-authorized-return" />
+              <ruleml:Var>C</ruleml:Var>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:ill:predicate:exception-with-deemed-late-art6b" />
+            <ruleml:Var>C</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

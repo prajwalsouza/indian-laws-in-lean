@@ -1,0 +1,581 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec">
+  <lrml:Comment>Assessment rules for the English 10 September 2026 consolidation, physical page 54. Findings are yes, no, or unknown. Each condition computes a binding for result from its input terms, including when that binding is no or unknown. verify.py defines this local predicate profile and evaluates statement collections over supplied hypothetical evidence.</lrml:Comment>
+  <lrml:Comment>Articles 44 and 45 record State endeavour and means independently of the achieved objectives. The evidence supplies effort and any choice of plan. A plan reference carries no finding of adequacy. No rule supplies a remedy.</lrml:Comment>
+  <lrml:Comment>Article 44 leaves the meaning of uniform open. One reading requires identical rules. The other accepts a common framework with compatible departures. Whether a code has been secured, its nationwide reach for citizens, its framework and the compatibility of departures require evidence. The two results and their agreement status are kept separate.</lrml:Comment>
+  <lrml:Comment>Article 45 uses completed years and inclusive evidence bounds. Missing or straddling bounds may leave application uncertain. Both care and education require evidence, as does roster completeness. The text gives no standards for qualifying services. Footnote 2 dates the replacement to 1 April 2010. The earlier wording and further history remain open.</lrml:Comment>
+  <lrml:Comment>Article 46 treats Scheduled Castes and Scheduled Tribes as named emphasis without priority between them. The separate weaker-section finding requires caller evidence. Classification criteria, individual identity, designation and actual eligibility remain open. Special care in each promotion domain, protection measures, exploitation inventory completeness and assessed population completeness require evidence.</lrml:Comment>
+  <lrml:LegalSources>
+    <lrml:LegalSource key="source_art_44__endeavour" sameAs="articles44-46.xml#art_44__endeavour" />
+    <lrml:LegalSource key="source_art_44__objective" sameAs="articles44-46.xml#art_44__objective" />
+    <lrml:LegalSource key="source_art_45__age" sameAs="articles44-46.xml#art_45__age" />
+    <lrml:LegalSource key="source_art_45__objective" sameAs="articles44-46.xml#art_45__objective" />
+    <lrml:LegalSource key="source_art_45__note_2" sameAs="articles44-46.xml#art_45__note_2" />
+    <lrml:LegalSource key="source_art_45__endeavour" sameAs="articles44-46.xml#art_45__endeavour" />
+    <lrml:LegalSource key="source_art_46__named" sameAs="articles44-46.xml#art_46__named" />
+    <lrml:LegalSource key="source_art_46__weaker" sameAs="articles44-46.xml#art_46__weaker" />
+    <lrml:LegalSource key="source_art_46__promotion" sameAs="articles44-46.xml#art_46__promotion" />
+    <lrml:LegalSource key="source_art_46__protection" sameAs="articles44-46.xml#art_46__protection" />
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association key="association_art_44__endeavour">
+      <lrml:appliesSource keyref="#source_art_44__endeavour" />
+      <lrml:toTarget keyref="#rule_endeavour44" />
+      <lrml:toTarget keyref="#rule_assessment44" />
+    </lrml:Association>
+    <lrml:Association key="association_art_44__objective">
+      <lrml:appliesSource keyref="#source_art_44__objective" />
+      <lrml:toTarget keyref="#rule_common44" />
+      <lrml:toTarget keyref="#rule_identical44" />
+      <lrml:toTarget keyref="#rule_compatibleRules44" />
+      <lrml:toTarget keyref="#rule_compatible44" />
+      <lrml:toTarget keyref="#rule_status44" />
+      <lrml:toTarget keyref="#rule_assessment44" />
+    </lrml:Association>
+    <lrml:Association key="association_art_45__age">
+      <lrml:appliesSource keyref="#source_art_45__age" />
+      <lrml:toTarget keyref="#rule_ageApplies45" />
+      <lrml:toTarget keyref="#rule_childApplication45" />
+      <lrml:toTarget keyref="#rule_childRequirement45" />
+    </lrml:Association>
+    <lrml:Association key="association_art_45__objective">
+      <lrml:appliesSource keyref="#source_art_45__objective" />
+      <lrml:toTarget keyref="#rule_services45" />
+      <lrml:toTarget keyref="#rule_childApplication45" />
+      <lrml:toTarget keyref="#rule_childRequirement45" />
+      <lrml:toTarget keyref="#rule_objective45" />
+      <lrml:toTarget keyref="#rule_assessment45" />
+    </lrml:Association>
+    <lrml:Association key="association_art_45__note_2">
+      <lrml:appliesSource keyref="#source_art_45__note_2" />
+      <lrml:toTarget keyref="#rule_effective45" />
+      <lrml:toTarget keyref="#rule_assessment45" />
+    </lrml:Association>
+    <lrml:Association key="association_art_45__endeavour">
+      <lrml:appliesSource keyref="#source_art_45__endeavour" />
+      <lrml:toTarget keyref="#rule_endeavour45" />
+      <lrml:toTarget keyref="#rule_assessment45" />
+    </lrml:Association>
+    <lrml:Association key="association_art_46__named">
+      <lrml:appliesSource keyref="#source_art_46__named" />
+      <lrml:toTarget keyref="#rule_namedEmphasis46" />
+      <lrml:toTarget keyref="#rule_eligible46" />
+      <lrml:toTarget keyref="#rule_sectionApplication46" />
+      <lrml:toTarget keyref="#rule_sectionRequirement46" />
+      <lrml:toTarget keyref="#rule_overall46" />
+      <lrml:toTarget keyref="#rule_assessment46" />
+    </lrml:Association>
+    <lrml:Association key="association_art_46__weaker">
+      <lrml:appliesSource keyref="#source_art_46__weaker" />
+      <lrml:toTarget keyref="#rule_eligible46" />
+      <lrml:toTarget keyref="#rule_sectionApplication46" />
+      <lrml:toTarget keyref="#rule_sectionRequirement46" />
+      <lrml:toTarget keyref="#rule_overall46" />
+      <lrml:toTarget keyref="#rule_assessment46" />
+    </lrml:Association>
+    <lrml:Association key="association_art_46__promotion">
+      <lrml:appliesSource keyref="#source_art_46__promotion" />
+      <lrml:toTarget keyref="#rule_education46" />
+      <lrml:toTarget keyref="#rule_economy46" />
+      <lrml:toTarget keyref="#rule_duties46" />
+      <lrml:toTarget keyref="#rule_sectionApplication46" />
+      <lrml:toTarget keyref="#rule_dutiesSatisfied46" />
+      <lrml:toTarget keyref="#rule_sectionRequirement46" />
+      <lrml:toTarget keyref="#rule_overall46" />
+      <lrml:toTarget keyref="#rule_assessment46" />
+    </lrml:Association>
+    <lrml:Association key="association_art_46__protection">
+      <lrml:appliesSource keyref="#source_art_46__protection" />
+      <lrml:toTarget keyref="#rule_exploitation46" />
+      <lrml:toTarget keyref="#rule_duties46" />
+      <lrml:toTarget keyref="#rule_sectionApplication46" />
+      <lrml:toTarget keyref="#rule_dutiesSatisfied46" />
+      <lrml:toTarget keyref="#rule_sectionRequirement46" />
+      <lrml:toTarget keyref="#rule_overall46" />
+      <lrml:toTarget keyref="#rule_assessment46" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Statements key="article44">
+    <lrml:ConstitutiveStatement key="rule_endeavour44">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>record</ruleml:Rel>
+            <ruleml:Var>effort</ruleml:Var>
+            <ruleml:Var>means</ruleml:Var>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>endeavour44</ruleml:Rel>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="rule_common44">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>all</ruleml:Rel>
+            <ruleml:Var>secured</ruleml:Var>
+            <ruleml:Var>nationwideCitizenReach</ruleml:Var>
+            <ruleml:Var>commonFramework</ruleml:Var>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>common44</ruleml:Rel>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="rule_identical44">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>all</ruleml:Rel>
+            <ruleml:Var>common44</ruleml:Var>
+            <ruleml:Var>identicalRules</ruleml:Var>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>identical44</ruleml:Rel>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="rule_compatibleRules44">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>any</ruleml:Rel>
+            <ruleml:Var>identicalRules</ruleml:Var>
+            <ruleml:Var>compatibleDepartures</ruleml:Var>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>compatibleRules44</ruleml:Rel>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="rule_compatible44">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>all</ruleml:Rel>
+            <ruleml:Var>common44</ruleml:Var>
+            <ruleml:Var>compatibleRules44</ruleml:Var>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>compatible44</ruleml:Rel>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="rule_status44">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>readingStatus</ruleml:Rel>
+            <ruleml:Var>identical44</ruleml:Var>
+            <ruleml:Var>compatible44</ruleml:Var>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>status44</ruleml:Rel>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="rule_assessment44">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>record</ruleml:Rel>
+            <ruleml:Var>endeavour44</ruleml:Var>
+            <ruleml:Var>identical44</ruleml:Var>
+            <ruleml:Var>compatible44</ruleml:Var>
+            <ruleml:Var>status44</ruleml:Var>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>assessment44</ruleml:Rel>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+  <lrml:Statements key="child">
+    <lrml:ConstitutiveStatement key="rule_ageApplies45">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>below</ruleml:Rel>
+            <ruleml:Var>completedYears</ruleml:Var>
+            <ruleml:Ind>6</ruleml:Ind>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>ageApplies45</ruleml:Rel>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="rule_services45">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>all</ruleml:Rel>
+            <ruleml:Var>care</ruleml:Var>
+            <ruleml:Var>education</ruleml:Var>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>services45</ruleml:Rel>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="rule_childApplication45">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>applyWithin</ruleml:Rel>
+            <ruleml:Var>ageApplies45</ruleml:Var>
+            <ruleml:Var>services45</ruleml:Var>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>childApplication45</ruleml:Rel>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="rule_childRequirement45">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>conditionalRequirement</ruleml:Rel>
+            <ruleml:Var>childApplication45</ruleml:Var>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>childRequirement45</ruleml:Rel>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+  <lrml:Statements key="article45">
+    <lrml:ConstitutiveStatement key="rule_effective45">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>onOrAfter</ruleml:Rel>
+            <ruleml:Var>date</ruleml:Var>
+            <ruleml:Ind>20100401</ruleml:Ind>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>effective45</ruleml:Rel>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="rule_endeavour45">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>record</ruleml:Rel>
+            <ruleml:Var>effort</ruleml:Var>
+            <ruleml:Var>means</ruleml:Var>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>endeavour45</ruleml:Rel>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="rule_objective45">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>universal</ruleml:Rel>
+            <ruleml:Var>rosterComplete</ruleml:Var>
+            <ruleml:Var>child__childRequirement45</ruleml:Var>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>objective45</ruleml:Rel>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="rule_assessment45">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>version</ruleml:Rel>
+            <ruleml:Var>effective45</ruleml:Var>
+            <ruleml:Var>endeavour45</ruleml:Var>
+            <ruleml:Var>objective45</ruleml:Var>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>assessment45</ruleml:Rel>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+  <lrml:Statements key="section">
+    <lrml:ConstitutiveStatement key="rule_namedEmphasis46">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>any</ruleml:Rel>
+            <ruleml:Var>scheduledCaste</ruleml:Var>
+            <ruleml:Var>scheduledTribe</ruleml:Var>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>namedEmphasis46</ruleml:Rel>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="rule_eligible46">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>any</ruleml:Rel>
+            <ruleml:Var>namedEmphasis46</ruleml:Var>
+            <ruleml:Var>weakerSection</ruleml:Var>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>eligible46</ruleml:Rel>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="rule_education46">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>all</ruleml:Rel>
+            <ruleml:Var>educationalPromotion</ruleml:Var>
+            <ruleml:Var>educationalSpecialCare</ruleml:Var>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>education46</ruleml:Rel>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="rule_economy46">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>all</ruleml:Rel>
+            <ruleml:Var>economicPromotion</ruleml:Var>
+            <ruleml:Var>economicSpecialCare</ruleml:Var>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>economy46</ruleml:Rel>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="rule_exploitation46">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>universal</ruleml:Rel>
+            <ruleml:Var>formsComplete</ruleml:Var>
+            <ruleml:Var>protectionByForm</ruleml:Var>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>exploitation46</ruleml:Rel>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="rule_duties46">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>record</ruleml:Rel>
+            <ruleml:Var>education46</ruleml:Var>
+            <ruleml:Var>economy46</ruleml:Var>
+            <ruleml:Var>socialInjusticeProtection</ruleml:Var>
+            <ruleml:Var>exploitation46</ruleml:Var>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>duties46</ruleml:Rel>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="rule_sectionApplication46">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>applyWithin</ruleml:Rel>
+            <ruleml:Var>eligible46</ruleml:Var>
+            <ruleml:Var>duties46</ruleml:Var>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>sectionApplication46</ruleml:Rel>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="rule_dutiesSatisfied46">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>allRecord</ruleml:Rel>
+            <ruleml:Var>duties46</ruleml:Var>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>dutiesSatisfied46</ruleml:Rel>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="rule_sectionRequirement46">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>conditionalRequirement</ruleml:Rel>
+            <ruleml:Var>sectionApplication46</ruleml:Var>
+            <ruleml:Var>dutiesSatisfied46</ruleml:Var>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>sectionRequirement46</ruleml:Rel>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+  <lrml:Statements key="article46">
+    <lrml:ConstitutiveStatement key="rule_overall46">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>universal</ruleml:Rel>
+            <ruleml:Var>scopeComplete</ruleml:Var>
+            <ruleml:Var>section__sectionRequirement46</ruleml:Var>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>overall46</ruleml:Rel>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="rule_assessment46">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>record</ruleml:Rel>
+            <ruleml:Var>means</ruleml:Var>
+            <ruleml:Var>section__sectionApplication46</ruleml:Var>
+            <ruleml:Var>overall46</ruleml:Var>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>assessment46</ruleml:Rel>
+            <ruleml:Var>result</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

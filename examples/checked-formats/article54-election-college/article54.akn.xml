@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <portion includedIn="#official-source">
+    <meta>
+      <identification source="#encoding">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/!art_54"/>
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution"/>
+          <FRBRdate date="1949-11-26" name="adoption"/>
+          <FRBRauthor href="#constituent-assembly"/>
+          <FRBRcountry value="in"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/!art_54"/>
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10"/>
+          <FRBRdate date="2026-09-10" name="source-consolidation"/>
+          <FRBRauthor href="#legislative-department"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/!art_54.xml"/>
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/!art_54.xml"/>
+          <FRBRdate date="2026-12-11" name="excerpt-encoded"/>
+          <FRBRauthor href="#encoding"/>
+          <FRBRformat value="application/xml"/>
+        </FRBRManifestation>
+      </identification>
+      <references source="#encoding">
+        <original eId="official-source" href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=57" showAs="Official consolidation of 10 September 2026, physical PDF page 57, printed page 26"/>
+        <TLCOrganization eId="encoding" href="urn:article54:xml-encoding" showAs="Article 54 XML encoding"/>
+        <TLCOrganization eId="constituent-assembly" href="urn:in:constituent-assembly" showAs="Constituent Assembly of India"/>
+        <TLCOrganization eId="legislative-department" href="urn:in:legislative-department" showAs="Legislative Department, Government of India"/>
+      </references>
+    </meta>
+    <portionBody>
+      <article eId="art_54">
+        <num>54.</num>
+        <heading>Election of President.—</heading>
+        <intro eId="art_54__intro">
+          <p>The President shall be elected by the members of an electoral college consisting of—</p>
+        </intro>
+        <point eId="art_54__point_a">
+          <num>(a)</num>
+          <content><p>the elected members of both Houses of Parliament; and</p></content>
+        </point>
+        <point eId="art_54__point_b">
+          <num>(b)</num>
+          <content><p>the elected members of the Legislative Assemblies of the States.</p></content>
+        </point>
+        <wrapUp eId="art_54__explanation">
+          <p><authorialNote eId="art_54__note_1" marker="1" placement="bottom">
+            <p>Ins. by the Constitution (Seventieth Amendment) Act, 1992, s. 2 (w.e.f. <date date="1995-06-01">1-6-1995</date>).</p>
+          </authorialNote>Explanation.—In this article and in article 55, “State” includes the National Capital Territory of Delhi and the Union territory of <authorialNote eId="art_54__note_star" marker="*" placement="bottom">
+            <p>Now Puducherry vide the Pondicherry (Alteration of Name) Act, 2006 (44 of 2006), s. 3 (w.e.f. <date date="2006-10-01">1-10-2006</date>).</p>
+          </authorialNote>Puducherry.</p>
+        </wrapUp>
+      </article>
+    </portionBody>
+  </portion>
+</akomaNtoso>

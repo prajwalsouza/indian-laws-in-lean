@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <portion includedIn="#official-extract">
+    <meta>
+      <identification source="#project">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/main" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution" />
+          <FRBRdate date="1949-11-26" name="adoption" />
+          <FRBRauthor href="#constituent-assembly" />
+          <FRBRcountry value="in" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/main" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10" />
+          <FRBRdate date="2026-09-10" name="source-consolidation" />
+          <FRBRauthor href="#legislative-department" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/portion/Articles27-28.xml" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/portion/Articles27-28.xml" />
+          <FRBRdate date="2026-12-11" name="excerpt-encoded" />
+          <FRBRauthor href="#project" />
+          <FRBRformat value="application/xml" />
+        </FRBRManifestation>
+      </identification>
+      <references source="#project">
+        <original eId="official-extract" href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=46" showAs="Legislative Department consolidation, 10 September 2026, PDF p. 46 (printed p. 15), supplied extraction" />
+        <TLCOrganization eId="project" href="urn:indian-laws:religion-education" showAs="Private Constitution interoperability project" />
+        <TLCOrganization eId="constituent-assembly" href="https://sansad.in/" showAs="Constituent Assembly of India" />
+        <TLCOrganization eId="legislative-department" href="https://www.legislative.gov.in/" showAs="Legislative Department, Government of India" />
+      </references>
+    </meta>
+    <portionBody>
+      <part eId="part_III__2026_09_10">
+        <num>Part III.</num>
+        <heading>Fundamental Rights</heading>
+        <article eId="art_27__2026_09_10">
+          <num>27.</num>
+          <heading>Freedom as to payment of taxes for promotion of any particular religion.—</heading>
+          <content>
+            <p><span eId="art_27__2026_09_10__compelled_tax">No person shall be compelled to pay any taxes</span>, <span eId="art_27__2026_09_10__specific_appropriation">the proceeds of which are specifically appropriated in payment of expenses</span> <span eId="art_27__2026_09_10__purpose_and_object">for the promotion or maintenance of any particular religion or religious denomination</span>.</p>
+          </content>
+        </article>
+        <article eId="art_28__2026_09_10">
+          <num>28.</num>
+          <heading>Freedom as to attendance at religious instruction or religious worship in certain educational institutions.—</heading>
+          <paragraph eId="art_28__2026_09_10__clause_1">
+            <num>(1)</num>
+            <content>
+              <p><span eId="art_28__2026_09_10__clause_1__instruction">No religious instruction shall be provided</span> <span eId="art_28__2026_09_10__clause_1__institution_and_funding">in any educational institution wholly maintained out of State funds</span>.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="art_28__2026_09_10__clause_2">
+            <num>(2)</num>
+            <content>
+              <p><span eId="art_28__2026_09_10__clause_2__exception">Nothing in clause (1) shall apply</span> to an educational institution which is <span eId="art_28__2026_09_10__clause_2__administration">administered by the State</span> but has been <span eId="art_28__2026_09_10__clause_2__foundation">established under any endowment or trust</span> which <span eId="art_28__2026_09_10__clause_2__instrument_requires_instruction">requires that religious instruction shall be imparted in such institution</span>.</p>
+            </content>
+          </paragraph>
+          <paragraph eId="art_28__2026_09_10__clause_3">
+            <num>(3)</num>
+            <content>
+              <p><span eId="art_28__2026_09_10__clause_3__attendance">No person attending any educational institution</span> <span eId="art_28__2026_09_10__clause_3__recognition_or_aid">recognised by the State or receiving aid out of State funds</span> <span eId="art_28__2026_09_10__clause_3__compulsion">shall be required to take part</span> in any <span eId="art_28__2026_09_10__clause_3__instruction_venue">religious instruction that may be imparted in such institution</span> or to attend any <span eId="art_28__2026_09_10__clause_3__worship_venue">religious worship that may be conducted in such institution or in any premises attached thereto</span> <span eId="art_28__2026_09_10__clause_3__consent">unless such person or, if such person is a minor, his guardian has given his consent thereto</span>.</p>
+            </content>
+          </paragraph>
+        </article>
+      </part>
+    </portionBody>
+  </portion>
+</akomaNtoso>

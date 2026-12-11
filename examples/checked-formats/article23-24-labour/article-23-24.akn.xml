@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <portion includedIn="#official-pdf">
+    <meta>
+      <identification source="#project">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/main" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution" />
+          <FRBRdate date="1949-11-26" name="adoption" />
+          <FRBRauthor href="#constituent-assembly" />
+          <FRBRcountry value="in" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/main" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10" />
+          <FRBRdate date="2026-09-10" name="source-consolidation" />
+          <FRBRauthor href="#legislative-department" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/portion/Articles23-24.xml" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10" />
+          <FRBRdate date="2026-12-11" name="excerpt-encoded" />
+          <FRBRauthor href="#project" />
+          <FRBRformat value="application/xml" />
+        </FRBRManifestation>
+      </identification>
+      <references source="#project">
+        <original eId="official-pdf" href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=45" showAs="Legislative Department consolidation, 10 September 2026; supplied extraction" />
+        <TLCOrganization eId="project" href="urn:indian-laws:isolated-xml-catchup:2026-12-10" showAs="Isolated XML catch-up projection" />
+        <TLCOrganization eId="constituent-assembly" href="https://sansad.in/" showAs="Constituent Assembly of India" />
+        <TLCOrganization eId="legislative-department" href="https://www.legislative.gov.in/" showAs="Legislative Department, Government of India" />
+      </references>
+    </meta>
+    <portionBody>
+      <hcontainer eId="right_against_exploitation__2026_09_10" name="rights-group">
+        <heading>Right against Exploitation</heading>
+        <article eId="art_23__2026_09_10">
+          <num>23.</num>
+          <heading>Prohibition of traffic in human beings and forced labour.—</heading>
+          <paragraph eId="art_23__2026_09_10__clause_1">
+            <num>(1)</num>
+            <content>
+              <p eId="art_23__2026_09_10__clause_1__text"><span eId="art_23__2026_09_10__clause_1__prohibition">Traffic in human beings and begar and other similar forms of forced labour are prohibited</span> and <span eId="art_23__2026_09_10__clause_1__offence">any contravention of this provision shall be an offence punishable in accordance with law.</span></p>
+            </content>
+          </paragraph>
+          <paragraph eId="art_23__2026_09_10__clause_2">
+            <num>(2)</num>
+            <content>
+              <p eId="art_23__2026_09_10__clause_2__text"><span eId="art_23__2026_09_10__clause_2__public_service">Nothing in this article shall prevent the State from imposing compulsory service for public purposes</span>, and <span eId="art_23__2026_09_10__clause_2__discrimination">in imposing such service the State shall not make any discrimination on grounds only of religion, race, caste or class or any of them.</span></p>
+            </content>
+          </paragraph>
+        </article>
+        <article eId="art_24__2026_09_10">
+          <num>24.</num>
+          <heading>Prohibition of employment of children in factories, etc.—</heading>
+          <content>
+            <p eId="art_24__2026_09_10__text"><span eId="art_24__2026_09_10__age">No child below the age of fourteen years</span> shall be <span eId="art_24__2026_09_10__factory_mine">employed to work in any factory or mine</span> or <span eId="art_24__2026_09_10__other_hazard">engaged in any other hazardous employment.</span></p>
+          </content>
+        </article>
+      </hcontainer>
+    </portionBody>
+  </portion>
+</akomaNtoso>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <portion includedIn="#official-page-55">
+    <meta>
+      <identification source="#editor">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/portion/articles-50-51"/>
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution"/>
+          <FRBRdate date="1949-11-26" name="adoption"/>
+          <FRBRauthor href="#constituent-assembly"/>
+          <FRBRcountry value="in"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/portion/articles-50-51"/>
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10"/>
+          <FRBRdate date="2026-09-10" name="source-consolidation"/>
+          <FRBRauthor href="#legislative-department"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/portion/articles-50-51.xml"/>
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/portion/articles-50-51.xml"/>
+          <FRBRdate date="2026-12-11" name="excerpt-encoded"/>
+          <FRBRauthor href="#editor"/>
+          <FRBRformat value="application/xml"/>
+        </FRBRManifestation>
+      </identification>
+      <references source="#editor">
+        <original eId="official-page-55" href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=55" showAs="Official consolidation of 10 September 2026, physical PDF page 55, printed page 24"/>
+        <TLCOrganization eId="constituent-assembly" href="urn:in:constituent-assembly" showAs="Constituent Assembly of India"/>
+        <TLCOrganization eId="legislative-department" href="urn:in:legislative-department" showAs="Legislative Department, Government of India"/>
+        <TLCOrganization eId="editor" href="urn:in:constitution:xml-projection:articles-50-51" showAs="Excerpt encoding"/>
+      </references>
+      <notes source="#editor">
+        <note eId="editorial-50">
+          <p>Editorial annotation on <ref href="#art_50">Article 50</ref>. The review concerns steps within State public services during a supplied period. A completed separation and qualifying steps are different evidentiary questions. The excerpt supplies no threshold, timetable, or prescribed means. The Lean projection places public-service coverage in the conduct test. Treating it as a threshold of applicability could give a different result, and the excerpt supplies no adjudication of that reading.</p>
+        </note>
+        <note eId="editorial-51">
+          <p>Editorial annotation on <ref href="#art_51">Article 51</ref>. The review concerns qualifying endeavours toward each stated aim. A common course of conduct could support several aims, and the projection asks for both stated objects in each of (a), (b), and (c). A holistic appraisal of paired language is an open reading. Clause (c) locates both objects in dealings of organised peoples with one another. Clause (d) identifies encouragement of arbitration for international disputes. The excerpt leaves the choice of implementing measures and their actual use open.</p>
+        </note>
+        <note eId="editorial-source">
+          <p>Editorial source note. The extract supplies no amendment or judicial annotation for Articles 50 and 51. The footnote on the page pertains to the preceding article. Applicability, legal operativity, enforceability, and facts about implementation remain open.</p>
+        </note>
+      </notes>
+    </meta>
+    <portionBody>
+      <hcontainer name="excerpt" eId="articles_50_51">
+        <article eId="art_50">
+          <num>50.</num>
+          <heading>Separation of judiciary from executive.—</heading>
+          <content>
+            <p>The State shall take steps to separate the judiciary from the executive in the public services of the State.</p>
+          </content>
+        </article>
+        <article eId="art_51">
+          <num>51.</num>
+          <heading>Promotion of international peace and security.—</heading>
+          <intro>
+            <p>The State shall endeavour to—</p>
+          </intro>
+          <paragraph eId="art_51__para_a">
+            <num>(a)</num>
+            <content><p>promote international peace and security;</p></content>
+          </paragraph>
+          <paragraph eId="art_51__para_b">
+            <num>(b)</num>
+            <content><p>maintain just and honourable relations between nations;</p></content>
+          </paragraph>
+          <paragraph eId="art_51__para_c">
+            <num>(c)</num>
+            <content><p>foster respect for international law and treaty obligations in the dealings of organised peoples with one another; and</p></content>
+          </paragraph>
+          <paragraph eId="art_51__para_d">
+            <num>(d)</num>
+            <content><p>encourage settlement of international disputes by arbitration.</p></content>
+          </paragraph>
+        </article>
+      </hcontainer>
+    </portionBody>
+  </portion>
+</akomaNtoso>

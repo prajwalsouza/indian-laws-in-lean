@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <portion includedIn="#official-pdf">
+    <meta>
+      <identification source="#project">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/main" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution" />
+          <FRBRdate date="1949-11-26" name="adoption" />
+          <FRBRauthor href="#constituent-assembly" />
+          <FRBRcountry value="in" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/main" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10" />
+          <FRBRdate date="2026-09-10" name="source-consolidation" />
+          <FRBRauthor href="#legislative-department" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/portion/Article32.xml" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10" />
+          <FRBRdate date="2026-12-11" name="excerpt-encoded" />
+          <FRBRauthor href="#project" />
+          <FRBRformat value="application/xml" />
+        </FRBRManifestation>
+      </identification>
+      <references source="#project">
+        <original eId="official-pdf" href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=50" showAs="Legislative Department consolidation, 10 September 2026, PDF page 50 (printed page 19); supplied extraction" />
+        <TLCOrganization eId="project" href="urn:indian-laws:article32:projection" showAs="Isolated XML catch-up projection" />
+        <TLCOrganization eId="constituent-assembly" href="https://sansad.in/" showAs="Constituent Assembly of India" />
+        <TLCOrganization eId="legislative-department" href="https://www.legislative.gov.in/" showAs="Legislative Department, Government of India" />
+      </references>
+    </meta>
+    <portionBody>
+      <article eId="art_32__2026_09_10">
+        <num>32.</num>
+        <heading>Remedies for enforcement of rights conferred by this Part.—</heading>
+        <paragraph eId="art_32__2026_09_10__clause_1">
+          <num>(1)</num>
+          <content>
+            <p>The right to move the Supreme Court by appropriate proceedings for the enforcement of the rights conferred by this Part is guaranteed.</p>
+          </content>
+        </paragraph>
+        <paragraph eId="art_32__2026_09_10__clause_2">
+          <num>(2)</num>
+          <content>
+            <p>The Supreme Court shall have power to issue directions or orders or writs, including writs in the nature of habeas corpus, mandamus, prohibition, quo warranto and certiorari, whichever may be appropriate, for the enforcement of any of the rights conferred by this Part.</p>
+          </content>
+        </paragraph>
+        <paragraph eId="art_32__2026_09_10__clause_3">
+          <num>(3)</num>
+          <content>
+            <p>Without prejudice to the powers conferred on the Supreme Court by clauses (1) and (2), Parliament may by law empower any other court to exercise within the local limits of its jurisdiction all or any of the powers exercisable by the Supreme Court under clause (2).</p>
+          </content>
+        </paragraph>
+        <paragraph eId="art_32__2026_09_10__clause_4">
+          <num>(4)</num>
+          <content>
+            <p>The right guaranteed by this article shall not be suspended except as otherwise provided for by this Constitution.</p>
+          </content>
+        </paragraph>
+      </article>
+    </portionBody>
+  </portion>
+</akomaNtoso>

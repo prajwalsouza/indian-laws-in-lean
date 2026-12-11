@@ -1,0 +1,475 @@
+<?xml version='1.0' encoding='utf-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec" key="partIVA_duty_pilot">
+  <lrml:Comment>Evidence values are yes, no and unknown. Dates are inclusive bounds in YYYYMMDD. Scope and conduct evidence feed the assessment rules. The rules supply no criteria to resolve citizenship or evaluate qualifying conduct.</lrml:Comment>
+  <lrml:Comment>The AKN portion preserves clauses (b), (c), (d), (e), (f), (i) and (j) as source text only. The supplied extract gives no judicial annotation or additional commencement history.</lrml:Comment>
+  <lrml:Comment>Conjunction gives no if any operand is no and yes if all are yes. Disjunction gives yes if any operand is yes and no if all are no. Other combinations are unknown. Missing dates and ages are unknown. A date interval straddling a cutoff or an age interval partly overlapping a window is unknown.</lrml:Comment>
+  <lrml:References>
+    <lrml:Reference refersTo="part_IVA__art_51A__intro" refID="part-iva.xml#part_IVA__art_51A__intro" />
+    <lrml:Reference refersTo="fn_1" refID="part-iva.xml#fn_1" />
+    <lrml:Reference refersTo="fn_2" refID="part-iva.xml#fn_2" />
+    <lrml:Reference refersTo="part_IVA__art_51A__para_a" refID="part-iva.xml#part_IVA__art_51A__para_a" />
+    <lrml:Reference refersTo="part_IVA__art_51A__para_g" refID="part-iva.xml#part_IVA__art_51A__para_g" />
+    <lrml:Reference refersTo="part_IVA__art_51A__para_h" refID="part-iva.xml#part_IVA__art_51A__para_h" />
+    <lrml:Reference refersTo="part_IVA__art_51A__para_k" refID="part-iva.xml#part_IVA__art_51A__para_k" />
+  </lrml:References>
+  <lrml:Associations>
+    <lrml:Association key="source_duty_a">
+      <lrml:appliesSource keyref="#part_IVA__art_51A__para_a" />
+      <lrml:appliesSource keyref="#part_IVA__art_51A__intro" />
+      <lrml:appliesSource keyref="#fn_1" />
+      <lrml:toTarget keyref="#duty_a" />
+    </lrml:Association>
+    <lrml:Association key="source_duty_g">
+      <lrml:appliesSource keyref="#part_IVA__art_51A__para_g" />
+      <lrml:appliesSource keyref="#part_IVA__art_51A__intro" />
+      <lrml:appliesSource keyref="#fn_1" />
+      <lrml:toTarget keyref="#duty_g" />
+    </lrml:Association>
+    <lrml:Association key="source_duty_h">
+      <lrml:appliesSource keyref="#part_IVA__art_51A__para_h" />
+      <lrml:appliesSource keyref="#part_IVA__art_51A__intro" />
+      <lrml:appliesSource keyref="#fn_1" />
+      <lrml:toTarget keyref="#duty_h" />
+    </lrml:Association>
+    <lrml:Association key="source_duty_k_strictlyBetweenAnniversaries">
+      <lrml:appliesSource keyref="#part_IVA__art_51A__para_k" />
+      <lrml:appliesSource keyref="#part_IVA__art_51A__intro" />
+      <lrml:appliesSource keyref="#fn_1" />
+      <lrml:appliesSource keyref="#fn_2" />
+      <lrml:toTarget keyref="#duty_k_strictlyBetweenAnniversaries" />
+    </lrml:Association>
+    <lrml:Association key="source_duty_k_fromSixUntilFourteen">
+      <lrml:appliesSource keyref="#part_IVA__art_51A__para_k" />
+      <lrml:appliesSource keyref="#part_IVA__art_51A__intro" />
+      <lrml:appliesSource keyref="#fn_1" />
+      <lrml:appliesSource keyref="#fn_2" />
+      <lrml:toTarget keyref="#duty_k_fromSixUntilFourteen" />
+    </lrml:Association>
+    <lrml:Association key="source_duty_k_throughFourteenthAnniversary">
+      <lrml:appliesSource keyref="#part_IVA__art_51A__para_k" />
+      <lrml:appliesSource keyref="#part_IVA__art_51A__intro" />
+      <lrml:appliesSource keyref="#fn_1" />
+      <lrml:appliesSource keyref="#fn_2" />
+      <lrml:toTarget keyref="#duty_k_throughFourteenthAnniversary" />
+    </lrml:Association>
+    <lrml:Association key="source_duty_k_throughCompletedAgeFourteen">
+      <lrml:appliesSource keyref="#part_IVA__art_51A__para_k" />
+      <lrml:appliesSource keyref="#part_IVA__art_51A__intro" />
+      <lrml:appliesSource keyref="#fn_1" />
+      <lrml:appliesSource keyref="#fn_2" />
+      <lrml:toTarget keyref="#duty_k_throughCompletedAgeFourteen" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Statements key="dutiesAndAssessment">
+    <lrml:PrescriptiveStatement key="duty_a">
+      <lrml:Comment>Abiding by the Constitution and respect for each named object enter the aggregate as supplied evidence.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>citizenOfIndia</ruleml:Rel>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>effectiveFrom</ruleml:Rel>
+              <ruleml:Ind>19770103</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <lrml:Obligation>
+            <ruleml:And>
+              <ruleml:Atom>
+                <ruleml:Rel>abideByConstitution</ruleml:Rel>
+              </ruleml:Atom>
+              <ruleml:Atom>
+                <ruleml:Rel>respectConstitutionalIdeals</ruleml:Rel>
+              </ruleml:Atom>
+              <ruleml:Atom>
+                <ruleml:Rel>respectConstitutionalInstitutions</ruleml:Rel>
+              </ruleml:Atom>
+              <ruleml:Atom>
+                <ruleml:Rel>respectNationalFlag</ruleml:Rel>
+              </ruleml:Atom>
+              <ruleml:Atom>
+                <ruleml:Rel>respectNationalAnthem</ruleml:Rel>
+              </ruleml:Atom>
+            </ruleml:And>
+          </lrml:Obligation>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:PrescriptiveStatement>
+    <lrml:PrescriptiveStatement key="duty_g">
+      <lrml:Comment>Full-scope model aggregate. The overall natural environment and each named domain require separate protection and improvement evidence. Compassion is a separate input. The extract gives no complete list of domains or standards of adequacy.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>citizenOfIndia</ruleml:Rel>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>effectiveFrom</ruleml:Rel>
+              <ruleml:Ind>19770103</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <lrml:Obligation>
+            <ruleml:And>
+              <ruleml:Atom>
+                <ruleml:Rel>protectEnvironment</ruleml:Rel>
+                <ruleml:Ind>naturalEnvironment</ruleml:Ind>
+              </ruleml:Atom>
+              <ruleml:Atom>
+                <ruleml:Rel>improveEnvironment</ruleml:Rel>
+                <ruleml:Ind>naturalEnvironment</ruleml:Ind>
+              </ruleml:Atom>
+              <ruleml:Atom>
+                <ruleml:Rel>protectEnvironment</ruleml:Rel>
+                <ruleml:Ind>forests</ruleml:Ind>
+              </ruleml:Atom>
+              <ruleml:Atom>
+                <ruleml:Rel>improveEnvironment</ruleml:Rel>
+                <ruleml:Ind>forests</ruleml:Ind>
+              </ruleml:Atom>
+              <ruleml:Atom>
+                <ruleml:Rel>protectEnvironment</ruleml:Rel>
+                <ruleml:Ind>lakes</ruleml:Ind>
+              </ruleml:Atom>
+              <ruleml:Atom>
+                <ruleml:Rel>improveEnvironment</ruleml:Rel>
+                <ruleml:Ind>lakes</ruleml:Ind>
+              </ruleml:Atom>
+              <ruleml:Atom>
+                <ruleml:Rel>protectEnvironment</ruleml:Rel>
+                <ruleml:Ind>rivers</ruleml:Ind>
+              </ruleml:Atom>
+              <ruleml:Atom>
+                <ruleml:Rel>improveEnvironment</ruleml:Rel>
+                <ruleml:Ind>rivers</ruleml:Ind>
+              </ruleml:Atom>
+              <ruleml:Atom>
+                <ruleml:Rel>protectEnvironment</ruleml:Rel>
+                <ruleml:Ind>wildlife</ruleml:Ind>
+              </ruleml:Atom>
+              <ruleml:Atom>
+                <ruleml:Rel>improveEnvironment</ruleml:Rel>
+                <ruleml:Ind>wildlife</ruleml:Ind>
+              </ruleml:Atom>
+              <ruleml:Atom>
+                <ruleml:Rel>compassionForLivingCreatures</ruleml:Rel>
+              </ruleml:Atom>
+            </ruleml:And>
+          </lrml:Obligation>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:PrescriptiveStatement>
+    <lrml:PrescriptiveStatement key="duty_h">
+      <lrml:Comment>Scientific temper, humanism, inquiry and reform enter as separate supplied conduct facts. The extract gives no assessment standards.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>citizenOfIndia</ruleml:Rel>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>effectiveFrom</ruleml:Rel>
+              <ruleml:Ind>19770103</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <lrml:Obligation>
+            <ruleml:And>
+              <ruleml:Atom>
+                <ruleml:Rel>developScientificTemper</ruleml:Rel>
+              </ruleml:Atom>
+              <ruleml:Atom>
+                <ruleml:Rel>developHumanism</ruleml:Rel>
+              </ruleml:Atom>
+              <ruleml:Atom>
+                <ruleml:Rel>developSpiritOfInquiry</ruleml:Rel>
+              </ruleml:Atom>
+              <ruleml:Atom>
+                <ruleml:Rel>developSpiritOfReform</ruleml:Rel>
+              </ruleml:Atom>
+            </ruleml:And>
+          </lrml:Obligation>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:PrescriptiveStatement>
+    <lrml:PrescriptiveStatement key="duty_k_strictlyBetweenAnniversaries">
+      <lrml:Comment>Candidate reading of “between the age of six and fourteen years” (after the sixth anniversary and before the fourteenth). Relationship and age evidence concern the same child or ward as the opportunities supplied. The age reckoning, endpoint interpretation and adequacy of opportunities remain open.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>citizenOfIndia</ruleml:Rel>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>effectiveFrom</ruleml:Rel>
+              <ruleml:Ind>19770103</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>effectiveFrom</ruleml:Rel>
+              <ruleml:Ind>20100401</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Or>
+              <ruleml:Atom>
+                <ruleml:Rel>parentOfChild</ruleml:Rel>
+              </ruleml:Atom>
+              <ruleml:Atom>
+                <ruleml:Rel>guardianOfWard</ruleml:Rel>
+              </ruleml:Atom>
+            </ruleml:Or>
+            <ruleml:Atom>
+              <ruleml:Rel>ageWithinInclusiveBands</ruleml:Rel>
+              <ruleml:Ind>13</ruleml:Ind>
+              <ruleml:Ind>27</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <lrml:Obligation>
+            <ruleml:Atom>
+              <ruleml:Rel>providedEducationOpportunities</ruleml:Rel>
+            </ruleml:Atom>
+          </lrml:Obligation>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:PrescriptiveStatement>
+    <lrml:PrescriptiveStatement key="duty_k_fromSixUntilFourteen">
+      <lrml:Comment>Candidate reading of “between the age of six and fourteen years” (from the sixth anniversary up to but excluding the fourteenth). Relationship and age evidence concern the same child or ward as the opportunities supplied. The age reckoning, endpoint interpretation and adequacy of opportunities remain open.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>citizenOfIndia</ruleml:Rel>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>effectiveFrom</ruleml:Rel>
+              <ruleml:Ind>19770103</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>effectiveFrom</ruleml:Rel>
+              <ruleml:Ind>20100401</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Or>
+              <ruleml:Atom>
+                <ruleml:Rel>parentOfChild</ruleml:Rel>
+              </ruleml:Atom>
+              <ruleml:Atom>
+                <ruleml:Rel>guardianOfWard</ruleml:Rel>
+              </ruleml:Atom>
+            </ruleml:Or>
+            <ruleml:Atom>
+              <ruleml:Rel>ageWithinInclusiveBands</ruleml:Rel>
+              <ruleml:Ind>12</ruleml:Ind>
+              <ruleml:Ind>27</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <lrml:Obligation>
+            <ruleml:Atom>
+              <ruleml:Rel>providedEducationOpportunities</ruleml:Rel>
+            </ruleml:Atom>
+          </lrml:Obligation>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:PrescriptiveStatement>
+    <lrml:PrescriptiveStatement key="duty_k_throughFourteenthAnniversary">
+      <lrml:Comment>Candidate reading of “between the age of six and fourteen years” (from the sixth through the fourteenth anniversary). Relationship and age evidence concern the same child or ward as the opportunities supplied. The age reckoning, endpoint interpretation and adequacy of opportunities remain open.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>citizenOfIndia</ruleml:Rel>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>effectiveFrom</ruleml:Rel>
+              <ruleml:Ind>19770103</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>effectiveFrom</ruleml:Rel>
+              <ruleml:Ind>20100401</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Or>
+              <ruleml:Atom>
+                <ruleml:Rel>parentOfChild</ruleml:Rel>
+              </ruleml:Atom>
+              <ruleml:Atom>
+                <ruleml:Rel>guardianOfWard</ruleml:Rel>
+              </ruleml:Atom>
+            </ruleml:Or>
+            <ruleml:Atom>
+              <ruleml:Rel>ageWithinInclusiveBands</ruleml:Rel>
+              <ruleml:Ind>12</ruleml:Ind>
+              <ruleml:Ind>28</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <lrml:Obligation>
+            <ruleml:Atom>
+              <ruleml:Rel>providedEducationOpportunities</ruleml:Rel>
+            </ruleml:Atom>
+          </lrml:Obligation>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:PrescriptiveStatement>
+    <lrml:PrescriptiveStatement key="duty_k_throughCompletedAgeFourteen">
+      <lrml:Comment>Candidate reading of “between the age of six and fourteen years” (from the sixth anniversary until before the fifteenth). Relationship and age evidence concern the same child or ward as the opportunities supplied. The age reckoning, endpoint interpretation and adequacy of opportunities remain open.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>citizenOfIndia</ruleml:Rel>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>effectiveFrom</ruleml:Rel>
+              <ruleml:Ind>19770103</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>effectiveFrom</ruleml:Rel>
+              <ruleml:Ind>20100401</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Or>
+              <ruleml:Atom>
+                <ruleml:Rel>parentOfChild</ruleml:Rel>
+              </ruleml:Atom>
+              <ruleml:Atom>
+                <ruleml:Rel>guardianOfWard</ruleml:Rel>
+              </ruleml:Atom>
+            </ruleml:Or>
+            <ruleml:Atom>
+              <ruleml:Rel>ageWithinInclusiveBands</ruleml:Rel>
+              <ruleml:Ind>12</ruleml:Ind>
+              <ruleml:Ind>29</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <lrml:Obligation>
+            <ruleml:Atom>
+              <ruleml:Rel>providedEducationOpportunities</ruleml:Rel>
+            </ruleml:Atom>
+          </lrml:Obligation>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:PrescriptiveStatement>
+    <lrml:ConstitutiveStatement key="assessment_outOfScope">
+      <lrml:Comment>Assessment of evidence supplied to the model.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>scopeEvidence</ruleml:Rel>
+              <ruleml:Ind>no</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>assessmentOutcome</ruleml:Rel>
+            <ruleml:Ind>outOfScope</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="assessment_scopeUnknown">
+      <lrml:Comment>Assessment of evidence supplied to the model.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>scopeEvidence</ruleml:Rel>
+              <ruleml:Ind>unknown</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>assessmentOutcome</ruleml:Rel>
+            <ruleml:Ind>scopeUnknown</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="assessment_met">
+      <lrml:Comment>Assessment of evidence supplied to the model.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>scopeEvidence</ruleml:Rel>
+              <ruleml:Ind>yes</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>conductEvidence</ruleml:Rel>
+              <ruleml:Ind>yes</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>assessmentOutcome</ruleml:Rel>
+            <ruleml:Ind>met</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="assessment_unmet">
+      <lrml:Comment>Assessment of evidence supplied to the model.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>scopeEvidence</ruleml:Rel>
+              <ruleml:Ind>yes</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>conductEvidence</ruleml:Rel>
+              <ruleml:Ind>no</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>assessmentOutcome</ruleml:Rel>
+            <ruleml:Ind>unmet</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="assessment_conductUnknown">
+      <lrml:Comment>Assessment of evidence supplied to the model.</lrml:Comment>
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>scopeEvidence</ruleml:Rel>
+              <ruleml:Ind>yes</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>conductEvidence</ruleml:Rel>
+              <ruleml:Ind>unknown</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>assessmentOutcome</ruleml:Rel>
+            <ruleml:Ind>conductUnknown</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+  <lrml:Alternatives key="clause_k_age_readings">
+    <lrml:Comment>Four competing readings of clause (k). The exact anniversary of age n is band 2n. The time after that anniversary and before the next is band 2n+1. A definite divergence requires two different resolved outcomes. The extract leaves the choice of reading open.</lrml:Comment>
+    <lrml:hasAlternative keyref="#duty_k_strictlyBetweenAnniversaries" />
+    <lrml:hasAlternative keyref="#duty_k_fromSixUntilFourteen" />
+    <lrml:hasAlternative keyref="#duty_k_throughFourteenthAnniversary" />
+    <lrml:hasAlternative keyref="#duty_k_throughCompletedAgeFourteen" />
+  </lrml:Alternatives>
+</lrml:LegalRuleML>

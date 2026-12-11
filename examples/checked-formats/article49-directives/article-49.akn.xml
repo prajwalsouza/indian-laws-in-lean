@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <act name="constitution-extract">
+    <meta>
+      <identification source="#source-extract">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/constitution/india/!art_49"/>
+          <FRBRuri value="/akn/in/act/constitution/india"/>
+          <FRBRdate date="2026-09-10" name="source-consolidation"/>
+          <FRBRauthor href="#constitution"/>
+          <FRBRcountry value="in"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/constitution/india/eng@2026-09-10/!art_49"/>
+          <FRBRuri value="/akn/in/act/constitution/india/eng@2026-09-10"/>
+          <FRBRdate date="2026-09-10" name="consolidation"/>
+          <FRBRauthor href="#constitution"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/constitution/india/eng@2026-09-10/!art_49.xml"/>
+          <FRBRuri value="/akn/in/act/constitution/india/eng@2026-09-10/!art_49.xml"/>
+          <FRBRdate date="2026-09-10" name="source-consolidation"/>
+          <FRBRauthor href="#source-extract"/>
+          <FRBRformat value="application/xml"/>
+        </FRBRManifestation>
+      </identification>
+      <references source="#source-extract">
+        <TLCReference eId="source-extract" name="extract" href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=55" showAs="Official consolidation of 10 September 2026, physical page 55 (printed page 24)"/>
+        <TLCReference eId="constitution" name="constitution" href="/akn/in/act/constitution/india" showAs="The Constitution of India"/>
+      </references>
+      <notes source="#source-extract">
+        <note eId="art_49__note_1" marker="1" placementBase="art_49__declaration">
+          <p>Subs. by the Constitution (Seventh Amendment) Act, 1956, s. 27, for “<inline name="former-wording" eId="art_49__former_declaration">declared by Parliament by law</inline>” (w.e.f. <date eId="art_49__effective_date" date="1956-11-01">1-11-1956</date>).</p>
+        </note>
+      </notes>
+    </meta>
+    <body>
+      <article eId="art_49">
+        <num>49.</num>
+        <heading>Protection of monuments and places and objects of national importance.</heading>
+        <content eId="art_49__content">
+          <p eId="art_49__text"><inline name="duty" eId="art_49__duty">It shall be the obligation of the State to protect</inline> every <inline name="asset-kind" eId="art_49__monument">monument</inline> or <inline name="asset-kind" eId="art_49__place">place</inline> or <inline name="asset-kind" eId="art_49__object">object</inline> of <inline name="interest" eId="art_49__artistic">artistic</inline> or <inline name="interest" eId="art_49__historic">historic</inline> interest, <noteRef href="#art_49__note_1" marker="1"/><inline name="declaration" eId="art_49__declaration">declared <inline name="direct-route" eId="art_49__direct">by</inline> or <inline name="delegated-route" eId="art_49__delegated">under</inline> law made by Parliament</inline> to be of <inline name="declaration-object" eId="art_49__importance">national importance</inline>, from <inline name="threat" eId="art_49__spoliation">spoliation</inline>, <inline name="threat" eId="art_49__disfigurement">disfigurement</inline>, <inline name="threat" eId="art_49__destruction">destruction</inline>, <inline name="threat" eId="art_49__removal">removal</inline>, <inline name="threat" eId="art_49__disposal">disposal</inline> or <inline name="threat" eId="art_49__export">export</inline>, <inline name="threat-qualification" eId="art_49__as_the_case_may_be">as the case may be</inline>.</p>
+        </content>
+      </article>
+    </body>
+  </act>
+</akomaNtoso>

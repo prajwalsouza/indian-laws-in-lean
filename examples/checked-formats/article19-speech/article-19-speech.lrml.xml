@@ -1,0 +1,317 @@
+<?xml version='1.0' encoding='utf-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec">
+  <lrml:LegalSources>
+    <lrml:LegalSource key="art_19__2026_09_10__clause_1__a" sameAs="article-19-speech.akn.xml#art_19__2026_09_10__clause_1__a" />
+    <lrml:LegalSource key="art_19__2026_09_10__clause_2" sameAs="article-19-speech.akn.xml#art_19__2026_09_10__clause_2" />
+    <lrml:LegalSource key="art_19__2026_09_10__clause_2__note_4" sameAs="article-19-speech.akn.xml#art_19__2026_09_10__clause_2__note_4" />
+    <lrml:LegalSource key="art_19__2026_09_10__clause_2__note_3" sameAs="article-19-speech.akn.xml#art_19__2026_09_10__clause_2__note_3" />
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_19__2026_09_10__clause_1__a" />
+      <lrml:toTarget keyref="#a19-right" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_19__2026_09_10__clause_2" />
+      <lrml:toTarget keyref="#a19-saved" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_19__2026_09_10__clause_2__note_4" />
+      <lrml:toTarget keyref="#a19-saved" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_19__2026_09_10__clause_2__note_3" />
+      <lrml:toTarget keyref="#a19-saved" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_19__2026_09_10__clause_1__a" />
+      <lrml:toTarget keyref="#a19-bar" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_19__2026_09_10__clause_2" />
+      <lrml:toTarget keyref="#a19-bar" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_19__2026_09_10__clause_2__note_4" />
+      <lrml:toTarget keyref="#a19-bar" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_19__2026_09_10__clause_2__note_3" />
+      <lrml:toTarget keyref="#a19-bar" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Statements key="a19-speech-2026-09-10">
+    <lrml:ConstitutiveStatement key="a19-right">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article19:speech:right-supplied-evidence" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>activity</ruleml:Var>
+            <ruleml:Var>date</ruleml:Var>
+            <ruleml:Var>inForce</ruleml:Var>
+            <ruleml:Var>citizen</ruleml:Var>
+            <ruleml:Var>routeEligible</ruleml:Var>
+            <ruleml:Var>reasonable</ruleml:Var>
+            <ruleml:Var>stateSecurity</ruleml:Var>
+            <ruleml:Var>friendlyForeignRelations</ruleml:Var>
+            <ruleml:Var>publicOrder</ruleml:Var>
+            <ruleml:Var>decency</ruleml:Var>
+            <ruleml:Var>morality</ruleml:Var>
+            <ruleml:Var>contemptOfCourt</ruleml:Var>
+            <ruleml:Var>defamation</ruleml:Var>
+            <ruleml:Var>incitementToOffence</ruleml:Var>
+            <ruleml:Var>sovereignty</ruleml:Var>
+            <ruleml:Var>retroEvidence</ruleml:Var>
+            <ruleml:Var>burden</ruleml:Var>
+            <ruleml:Var>scope-true</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article19:speech:right-finding" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article19:speech:and" />
+              <ruleml:Var>inForce</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article19:speech:and" />
+                <ruleml:Var>citizen</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article19:speech:needs-edition" />
+                  <ruleml:Var>date</ruleml:Var>
+                  <ruleml:Var>scope-true</ruleml:Var>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a19-saved">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article19:speech:saved-supplied-evidence" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>activity</ruleml:Var>
+            <ruleml:Var>date</ruleml:Var>
+            <ruleml:Var>inForce</ruleml:Var>
+            <ruleml:Var>citizen</ruleml:Var>
+            <ruleml:Var>routeEligible</ruleml:Var>
+            <ruleml:Var>reasonable</ruleml:Var>
+            <ruleml:Var>stateSecurity</ruleml:Var>
+            <ruleml:Var>friendlyForeignRelations</ruleml:Var>
+            <ruleml:Var>publicOrder</ruleml:Var>
+            <ruleml:Var>decency</ruleml:Var>
+            <ruleml:Var>morality</ruleml:Var>
+            <ruleml:Var>contemptOfCourt</ruleml:Var>
+            <ruleml:Var>defamation</ruleml:Var>
+            <ruleml:Var>incitementToOffence</ruleml:Var>
+            <ruleml:Var>sovereignty</ruleml:Var>
+            <ruleml:Var>retroEvidence</ruleml:Var>
+            <ruleml:Var>burden</ruleml:Var>
+            <ruleml:Var>scope-true</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article19:speech:saved-finding" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article19:speech:and" />
+              <ruleml:Var>inForce</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article19:speech:and" />
+                <ruleml:Var>routeEligible</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article19:speech:needs-edition" />
+                  <ruleml:Var>date</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:article19:speech:needs-text" />
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:article19:speech:or" />
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:article19:speech:on-or-after-1951" />
+                        <ruleml:Var>date</ruleml:Var>
+                      </ruleml:Expr>
+                      <ruleml:Var>retroEvidence</ruleml:Var>
+                    </ruleml:Expr>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:article19:speech:and" />
+                      <ruleml:Var>reasonable</ruleml:Var>
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:article19:speech:or" />
+                        <ruleml:Expr>
+                          <ruleml:Fun iri="urn:indian-laws:article19:speech:or" />
+                          <ruleml:Var>stateSecurity</ruleml:Var>
+                          <ruleml:Expr>
+                            <ruleml:Fun iri="urn:indian-laws:article19:speech:or" />
+                            <ruleml:Var>friendlyForeignRelations</ruleml:Var>
+                            <ruleml:Expr>
+                              <ruleml:Fun iri="urn:indian-laws:article19:speech:or" />
+                              <ruleml:Var>publicOrder</ruleml:Var>
+                              <ruleml:Expr>
+                                <ruleml:Fun iri="urn:indian-laws:article19:speech:or" />
+                                <ruleml:Var>decency</ruleml:Var>
+                                <ruleml:Expr>
+                                  <ruleml:Fun iri="urn:indian-laws:article19:speech:or" />
+                                  <ruleml:Var>morality</ruleml:Var>
+                                  <ruleml:Expr>
+                                    <ruleml:Fun iri="urn:indian-laws:article19:speech:or" />
+                                    <ruleml:Var>contemptOfCourt</ruleml:Var>
+                                    <ruleml:Expr>
+                                      <ruleml:Fun iri="urn:indian-laws:article19:speech:or" />
+                                      <ruleml:Var>defamation</ruleml:Var>
+                                      <ruleml:Var>incitementToOffence</ruleml:Var>
+                                    </ruleml:Expr>
+                                  </ruleml:Expr>
+                                </ruleml:Expr>
+                              </ruleml:Expr>
+                            </ruleml:Expr>
+                          </ruleml:Expr>
+                        </ruleml:Expr>
+                        <ruleml:Expr>
+                          <ruleml:Fun iri="urn:indian-laws:article19:speech:and" />
+                          <ruleml:Expr>
+                            <ruleml:Fun iri="urn:indian-laws:article19:speech:on-or-after-1963" />
+                            <ruleml:Var>date</ruleml:Var>
+                          </ruleml:Expr>
+                          <ruleml:Var>sovereignty</ruleml:Var>
+                        </ruleml:Expr>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a19-bar">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article19:speech:bar-supplied-evidence" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>activity</ruleml:Var>
+            <ruleml:Var>date</ruleml:Var>
+            <ruleml:Var>inForce</ruleml:Var>
+            <ruleml:Var>citizen</ruleml:Var>
+            <ruleml:Var>routeEligible</ruleml:Var>
+            <ruleml:Var>reasonable</ruleml:Var>
+            <ruleml:Var>stateSecurity</ruleml:Var>
+            <ruleml:Var>friendlyForeignRelations</ruleml:Var>
+            <ruleml:Var>publicOrder</ruleml:Var>
+            <ruleml:Var>decency</ruleml:Var>
+            <ruleml:Var>morality</ruleml:Var>
+            <ruleml:Var>contemptOfCourt</ruleml:Var>
+            <ruleml:Var>defamation</ruleml:Var>
+            <ruleml:Var>incitementToOffence</ruleml:Var>
+            <ruleml:Var>sovereignty</ruleml:Var>
+            <ruleml:Var>retroEvidence</ruleml:Var>
+            <ruleml:Var>burden</ruleml:Var>
+            <ruleml:Var>scope-true</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:article19:speech:bar-finding" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:article19:speech:and" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article19:speech:and" />
+                <ruleml:Var>inForce</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article19:speech:and" />
+                  <ruleml:Var>citizen</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:article19:speech:needs-edition" />
+                    <ruleml:Var>date</ruleml:Var>
+                    <ruleml:Var>scope-true</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:article19:speech:and" />
+                <ruleml:Var>burden</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:article19:speech:not" />
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:article19:speech:and" />
+                    <ruleml:Var>inForce</ruleml:Var>
+                    <ruleml:Expr>
+                      <ruleml:Fun iri="urn:indian-laws:article19:speech:and" />
+                      <ruleml:Var>routeEligible</ruleml:Var>
+                      <ruleml:Expr>
+                        <ruleml:Fun iri="urn:indian-laws:article19:speech:needs-edition" />
+                        <ruleml:Var>date</ruleml:Var>
+                        <ruleml:Expr>
+                          <ruleml:Fun iri="urn:indian-laws:article19:speech:needs-text" />
+                          <ruleml:Expr>
+                            <ruleml:Fun iri="urn:indian-laws:article19:speech:or" />
+                            <ruleml:Expr>
+                              <ruleml:Fun iri="urn:indian-laws:article19:speech:on-or-after-1951" />
+                              <ruleml:Var>date</ruleml:Var>
+                            </ruleml:Expr>
+                            <ruleml:Var>retroEvidence</ruleml:Var>
+                          </ruleml:Expr>
+                          <ruleml:Expr>
+                            <ruleml:Fun iri="urn:indian-laws:article19:speech:and" />
+                            <ruleml:Var>reasonable</ruleml:Var>
+                            <ruleml:Expr>
+                              <ruleml:Fun iri="urn:indian-laws:article19:speech:or" />
+                              <ruleml:Expr>
+                                <ruleml:Fun iri="urn:indian-laws:article19:speech:or" />
+                                <ruleml:Var>stateSecurity</ruleml:Var>
+                                <ruleml:Expr>
+                                  <ruleml:Fun iri="urn:indian-laws:article19:speech:or" />
+                                  <ruleml:Var>friendlyForeignRelations</ruleml:Var>
+                                  <ruleml:Expr>
+                                    <ruleml:Fun iri="urn:indian-laws:article19:speech:or" />
+                                    <ruleml:Var>publicOrder</ruleml:Var>
+                                    <ruleml:Expr>
+                                      <ruleml:Fun iri="urn:indian-laws:article19:speech:or" />
+                                      <ruleml:Var>decency</ruleml:Var>
+                                      <ruleml:Expr>
+                                        <ruleml:Fun iri="urn:indian-laws:article19:speech:or" />
+                                        <ruleml:Var>morality</ruleml:Var>
+                                        <ruleml:Expr>
+                                          <ruleml:Fun iri="urn:indian-laws:article19:speech:or" />
+                                          <ruleml:Var>contemptOfCourt</ruleml:Var>
+                                          <ruleml:Expr>
+                                            <ruleml:Fun iri="urn:indian-laws:article19:speech:or" />
+                                            <ruleml:Var>defamation</ruleml:Var>
+                                            <ruleml:Var>incitementToOffence</ruleml:Var>
+                                          </ruleml:Expr>
+                                        </ruleml:Expr>
+                                      </ruleml:Expr>
+                                    </ruleml:Expr>
+                                  </ruleml:Expr>
+                                </ruleml:Expr>
+                              </ruleml:Expr>
+                              <ruleml:Expr>
+                                <ruleml:Fun iri="urn:indian-laws:article19:speech:and" />
+                                <ruleml:Expr>
+                                  <ruleml:Fun iri="urn:indian-laws:article19:speech:on-or-after-1963" />
+                                  <ruleml:Var>date</ruleml:Var>
+                                </ruleml:Expr>
+                                <ruleml:Var>sovereignty</ruleml:Var>
+                              </ruleml:Expr>
+                            </ruleml:Expr>
+                          </ruleml:Expr>
+                        </ruleml:Expr>
+                      </ruleml:Expr>
+                    </ruleml:Expr>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

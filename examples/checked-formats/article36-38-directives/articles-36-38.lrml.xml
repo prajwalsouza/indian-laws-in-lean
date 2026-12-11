@@ -1,0 +1,663 @@
+<?xml version='1.0' encoding='utf-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec">
+  <lrml:LegalSources>
+    <lrml:LegalSource key="src-definition" sameAs="articles-36-38.akn.xml#art_36__2026_09_10__definition" />
+    <lrml:LegalSource key="src-court" sameAs="articles-36-38.akn.xml#art_37__2026_09_10__court" />
+    <lrml:LegalSource key="src-governance" sameAs="articles-36-38.akn.xml#art_37__2026_09_10__governance" />
+    <lrml:LegalSource key="src-lawmaking" sameAs="articles-36-38.akn.xml#art_37__2026_09_10__lawmaking" />
+    <lrml:LegalSource key="src-welfare" sameAs="articles-36-38.akn.xml#art_38__2026_09_10__clause_1" />
+    <lrml:LegalSource key="src-inequality" sameAs="articles-36-38.akn.xml#art_38__2026_09_10__clause_2" />
+    <lrml:LegalSource key="src-renumbering-note" sameAs="articles-36-38.akn.xml#art_38__2026_09_10__note_1" />
+    <lrml:LegalSource key="src-insertion-note" sameAs="articles-36-38.akn.xml#art_38__2026_09_10__note_2" />
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-definition" />
+      <lrml:toTarget keyref="#state-membership" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-governance" />
+      <lrml:toTarget keyref="#fundamental-in-governance" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-court" />
+      <lrml:toTarget keyref="#court-enforcement-bar" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-lawmaking" />
+      <lrml:appliesSource keyref="#src-definition" />
+      <lrml:toTarget keyref="#lawmaking-duty" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-lawmaking" />
+      <lrml:appliesSource keyref="#src-definition" />
+      <lrml:toTarget keyref="#failure-to-apply-in-lawmaking" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-insertion-note" />
+      <lrml:appliesSource keyref="#src-renumbering-note" />
+      <lrml:toTarget keyref="#amendment-reached" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-welfare" />
+      <lrml:appliesSource keyref="#src-renumbering-note" />
+      <lrml:toTarget keyref="#welfare-text-applies" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-inequality" />
+      <lrml:appliesSource keyref="#src-insertion-note" />
+      <lrml:toTarget keyref="#inequality-text-applies" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-welfare" />
+      <lrml:appliesSource keyref="#src-definition" />
+      <lrml:toTarget keyref="#welfare-duty" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-welfare" />
+      <lrml:toTarget keyref="#welfare-effort-shortfall" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-welfare" />
+      <lrml:toTarget keyref="#welfare-target-reached" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-inequality" />
+      <lrml:appliesSource keyref="#src-definition" />
+      <lrml:toTarget keyref="#inequality-duty" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-inequality" />
+      <lrml:toTarget keyref="#income-effort-shortfall" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-inequality" />
+      <lrml:toTarget keyref="#status-effort-shortfall" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-inequality" />
+      <lrml:toTarget keyref="#facilities-effort-shortfall" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#src-inequality" />
+      <lrml:toTarget keyref="#opportunities-effort-shortfall" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Statements key="articles36-38-2026-09-10">
+    <lrml:ConstitutiveStatement key="state-membership">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles36-38:inputs:state-membership" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>days</ruleml:Var>
+            <ruleml:Var>snapshotDay</ruleml:Var>
+            <ruleml:Var>definitionAttestation</ruleml:Var>
+            <ruleml:Var>context</ruleml:Var>
+            <ruleml:Var>partIIIMembership</ruleml:Var>
+            <ruleml:Var>contextualMembership</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles36-38:finding:state-membership" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:known-text-membership" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:supplied-text" />
+                <ruleml:Var>days</ruleml:Var>
+                <ruleml:Var>snapshotDay</ruleml:Var>
+                <ruleml:Var>definitionAttestation</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:contextual-membership" />
+                <ruleml:Var>context</ruleml:Var>
+                <ruleml:Var>partIIIMembership</ruleml:Var>
+                <ruleml:Var>contextualMembership</ruleml:Var>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="fundamental-in-governance">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles36-38:inputs:fundamental-in-governance" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>days</ruleml:Var>
+            <ruleml:Var>snapshotDay</ruleml:Var>
+            <ruleml:Var>article37Attestation</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles36-38:truth:fundamental-in-governance" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:supplied-text" />
+              <ruleml:Var>days</ruleml:Var>
+              <ruleml:Var>snapshotDay</ruleml:Var>
+              <ruleml:Var>article37Attestation</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="court-enforcement-bar">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles36-38:inputs:court-enforcement-bar" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>days</ruleml:Var>
+            <ruleml:Var>snapshotDay</ruleml:Var>
+            <ruleml:Var>article37Attestation</ruleml:Var>
+            <ruleml:Var>forumIsCourt</ruleml:Var>
+            <ruleml:Var>directlyEnforcesPartIVProvision</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles36-38:finding:court-enforcement-bar" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:all" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:supplied-text" />
+                <ruleml:Var>days</ruleml:Var>
+                <ruleml:Var>snapshotDay</ruleml:Var>
+                <ruleml:Var>article37Attestation</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Var>forumIsCourt</ruleml:Var>
+              <ruleml:Var>directlyEnforcesPartIVProvision</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="lawmaking-duty">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:articles36-38:inputs:lawmaking-duty" />
+              <ruleml:Var>case</ruleml:Var>
+              <ruleml:Var>days</ruleml:Var>
+              <ruleml:Var>snapshotDay</ruleml:Var>
+              <ruleml:Var>article37Attestation</ruleml:Var>
+              <ruleml:Var>makingLaws</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:articles36-38:finding:state-membership" />
+              <ruleml:Var>case</ruleml:Var>
+              <ruleml:Var>member</ruleml:Var>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles36-38:finding:lawmaking-duty" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:all" />
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:supplied-text" />
+                <ruleml:Var>days</ruleml:Var>
+                <ruleml:Var>snapshotDay</ruleml:Var>
+                <ruleml:Var>article37Attestation</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Var>member</ruleml:Var>
+              <ruleml:Var>makingLaws</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="failure-to-apply-in-lawmaking">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:articles36-38:inputs:failure-to-apply-in-lawmaking" />
+              <ruleml:Var>case</ruleml:Var>
+              <ruleml:Var>appliedPrinciplesInMakingLaws</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:articles36-38:finding:lawmaking-duty" />
+              <ruleml:Var>case</ruleml:Var>
+              <ruleml:Var>duty</ruleml:Var>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles36-38:finding:failure-to-apply-in-lawmaking" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:all" />
+              <ruleml:Var>duty</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:negate" />
+                <ruleml:Var>appliedPrinciplesInMakingLaws</ruleml:Var>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="amendment-reached">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles36-38:inputs:amendment-reached" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>days</ruleml:Var>
+            <ruleml:Var>insertionDay</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles36-38:truth:amendment-reached" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:at-least-day" />
+              <ruleml:Var>days</ruleml:Var>
+              <ruleml:Var>insertionDay</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="welfare-text-applies">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles36-38:inputs:welfare-text-applies" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>days</ruleml:Var>
+            <ruleml:Var>renumberingDay</ruleml:Var>
+            <ruleml:Var>snapshotDay</ruleml:Var>
+            <ruleml:Var>welfareProvision</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles36-38:truth:welfare-text-applies" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:at-amendment-or-supplied" />
+              <ruleml:Var>days</ruleml:Var>
+              <ruleml:Var>renumberingDay</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:supplied-text" />
+                <ruleml:Var>days</ruleml:Var>
+                <ruleml:Var>snapshotDay</ruleml:Var>
+                <ruleml:Var>welfareProvision</ruleml:Var>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="inequality-text-applies">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:articles36-38:inputs:inequality-text-applies" />
+              <ruleml:Var>case</ruleml:Var>
+              <ruleml:Var>days</ruleml:Var>
+              <ruleml:Var>insertionDay</ruleml:Var>
+              <ruleml:Var>snapshotDay</ruleml:Var>
+              <ruleml:Var>inequalityProvision</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:articles36-38:truth:amendment-reached" />
+              <ruleml:Var>case</ruleml:Var>
+              <ruleml:Var>reached</ruleml:Var>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles36-38:truth:inequality-text-applies" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:all" />
+              <ruleml:Var>reached</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:at-amendment-or-supplied" />
+                <ruleml:Var>days</ruleml:Var>
+                <ruleml:Var>insertionDay</ruleml:Var>
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:supplied-text" />
+                  <ruleml:Var>days</ruleml:Var>
+                  <ruleml:Var>snapshotDay</ruleml:Var>
+                  <ruleml:Var>inequalityProvision</ruleml:Var>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="welfare-duty">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:articles36-38:inputs:welfare-duty" />
+              <ruleml:Var>case</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:articles36-38:truth:welfare-text-applies" />
+              <ruleml:Var>case</ruleml:Var>
+              <ruleml:Var>operative</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:articles36-38:finding:state-membership" />
+              <ruleml:Var>case</ruleml:Var>
+              <ruleml:Var>member</ruleml:Var>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles36-38:finding:welfare-duty" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:all" />
+              <ruleml:Var>operative</ruleml:Var>
+              <ruleml:Var>member</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="welfare-effort-shortfall">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:articles36-38:inputs:welfare-effort-shortfall" />
+              <ruleml:Var>case</ruleml:Var>
+              <ruleml:Var>aimsAtWelfare</ruleml:Var>
+              <ruleml:Var>strivesToSecure</ruleml:Var>
+              <ruleml:Var>strivesToProtect</ruleml:Var>
+              <ruleml:Var>aimsAtJustice</ruleml:Var>
+              <ruleml:Var>effectiveness</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:articles36-38:finding:welfare-duty" />
+              <ruleml:Var>case</ruleml:Var>
+              <ruleml:Var>duty</ruleml:Var>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles36-38:finding:welfare-effort-shortfall" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:all" />
+              <ruleml:Var>duty</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:negate" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:all" />
+                  <ruleml:Var>aimsAtWelfare</ruleml:Var>
+                  <ruleml:Var>strivesToSecure</ruleml:Var>
+                  <ruleml:Var>strivesToProtect</ruleml:Var>
+                  <ruleml:Var>aimsAtJustice</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:meets-effectiveness" />
+                    <ruleml:Var>effectiveness</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="welfare-target-reached">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles36-38:inputs:welfare-target-reached" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Var>welfarePromoted</ruleml:Var>
+            <ruleml:Var>orderSecured</ruleml:Var>
+            <ruleml:Var>orderProtected</ruleml:Var>
+            <ruleml:Var>lackingSocial</ruleml:Var>
+            <ruleml:Var>lackingEconomic</ruleml:Var>
+            <ruleml:Var>lackingPolitical</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles36-38:finding:welfare-target-reached" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:all" />
+              <ruleml:Var>welfarePromoted</ruleml:Var>
+              <ruleml:Var>orderSecured</ruleml:Var>
+              <ruleml:Var>orderProtected</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:zero-lacking" />
+                <ruleml:Var>lackingSocial</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:zero-lacking" />
+                <ruleml:Var>lackingEconomic</ruleml:Var>
+              </ruleml:Expr>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:zero-lacking" />
+                <ruleml:Var>lackingPolitical</ruleml:Var>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="inequality-duty">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:articles36-38:inputs:inequality-duty" />
+              <ruleml:Var>case</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:articles36-38:truth:inequality-text-applies" />
+              <ruleml:Var>case</ruleml:Var>
+              <ruleml:Var>operative</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:articles36-38:finding:state-membership" />
+              <ruleml:Var>case</ruleml:Var>
+              <ruleml:Var>member</ruleml:Var>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles36-38:finding:inequality-duty" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:all" />
+              <ruleml:Var>operative</ruleml:Var>
+              <ruleml:Var>member</ruleml:Var>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="income-effort-shortfall">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:articles36-38:inputs:income-effort-shortfall" />
+              <ruleml:Var>case</ruleml:Var>
+              <ruleml:Var>incomeScope</ruleml:Var>
+              <ruleml:Var>strivesToMinimiseIncome</ruleml:Var>
+              <ruleml:Var>incomeIndividuals</ruleml:Var>
+              <ruleml:Var>incomeAreas</ruleml:Var>
+              <ruleml:Var>incomeVocations</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:articles36-38:finding:inequality-duty" />
+              <ruleml:Var>case</ruleml:Var>
+              <ruleml:Var>duty</ruleml:Var>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles36-38:finding:income-effort-shortfall" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:all" />
+              <ruleml:Var>duty</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:negate" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:income-effort" />
+                  <ruleml:Var>incomeScope</ruleml:Var>
+                  <ruleml:Var>strivesToMinimiseIncome</ruleml:Var>
+                  <ruleml:Expr>
+                    <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:all" />
+                    <ruleml:Var>incomeIndividuals</ruleml:Var>
+                    <ruleml:Var>incomeAreas</ruleml:Var>
+                    <ruleml:Var>incomeVocations</ruleml:Var>
+                  </ruleml:Expr>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="status-effort-shortfall">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:articles36-38:inputs:status-effort-shortfall" />
+              <ruleml:Var>case</ruleml:Var>
+              <ruleml:Var>statusIndividuals</ruleml:Var>
+              <ruleml:Var>statusAreas</ruleml:Var>
+              <ruleml:Var>statusVocations</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:articles36-38:finding:inequality-duty" />
+              <ruleml:Var>case</ruleml:Var>
+              <ruleml:Var>duty</ruleml:Var>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles36-38:finding:status-effort-shortfall" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:all" />
+              <ruleml:Var>duty</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:negate" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:all" />
+                  <ruleml:Var>statusIndividuals</ruleml:Var>
+                  <ruleml:Var>statusAreas</ruleml:Var>
+                  <ruleml:Var>statusVocations</ruleml:Var>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="facilities-effort-shortfall">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:articles36-38:inputs:facilities-effort-shortfall" />
+              <ruleml:Var>case</ruleml:Var>
+              <ruleml:Var>facilitiesIndividuals</ruleml:Var>
+              <ruleml:Var>facilitiesAreas</ruleml:Var>
+              <ruleml:Var>facilitiesVocations</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:articles36-38:finding:inequality-duty" />
+              <ruleml:Var>case</ruleml:Var>
+              <ruleml:Var>duty</ruleml:Var>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles36-38:finding:facilities-effort-shortfall" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:all" />
+              <ruleml:Var>duty</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:negate" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:all" />
+                  <ruleml:Var>facilitiesIndividuals</ruleml:Var>
+                  <ruleml:Var>facilitiesAreas</ruleml:Var>
+                  <ruleml:Var>facilitiesVocations</ruleml:Var>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="opportunities-effort-shortfall">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:articles36-38:inputs:opportunities-effort-shortfall" />
+              <ruleml:Var>case</ruleml:Var>
+              <ruleml:Var>opportunitiesIndividuals</ruleml:Var>
+              <ruleml:Var>opportunitiesAreas</ruleml:Var>
+              <ruleml:Var>opportunitiesVocations</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:articles36-38:finding:inequality-duty" />
+              <ruleml:Var>case</ruleml:Var>
+              <ruleml:Var>duty</ruleml:Var>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:articles36-38:finding:opportunities-effort-shortfall" />
+            <ruleml:Var>case</ruleml:Var>
+            <ruleml:Expr>
+              <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:all" />
+              <ruleml:Var>duty</ruleml:Var>
+              <ruleml:Expr>
+                <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:negate" />
+                <ruleml:Expr>
+                  <ruleml:Fun iri="urn:indian-laws:articles36-38:operator:all" />
+                  <ruleml:Var>opportunitiesIndividuals</ruleml:Var>
+                  <ruleml:Var>opportunitiesAreas</ruleml:Var>
+                  <ruleml:Var>opportunitiesVocations</ruleml:Var>
+                </ruleml:Expr>
+              </ruleml:Expr>
+            </ruleml:Expr>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

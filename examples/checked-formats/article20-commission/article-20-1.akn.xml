@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <portion includedIn="#a20-source-p42">
+    <meta>
+      <identification source="#a20-project">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/main"/>
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution"/>
+          <FRBRdate date="1949-11-26" name="adoption"/>
+          <FRBRauthor href="#a20-constituent-assembly"/>
+          <FRBRcountry value="in"/>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/main"/>
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10"/>
+          <FRBRdate date="2026-09-10" name="source-consolidation"/>
+          <FRBRauthor href="#a20-legislative-department"/>
+          <FRBRlanguage language="eng"/>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/portion/article-20-1.akn.xml"/>
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/portion/article-20-1.akn.xml"/>
+          <FRBRdate date="2026-09-10" name="reproduced-source-edition"/>
+          <FRBRauthor href="#a20-project"/>
+          <FRBRformat value="application/xml"/>
+        </FRBRManifestation>
+      </identification>
+      <references source="#a20-project">
+        <original eId="a20-source-p42" href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=42" showAs="Supplied extraction of official consolidation, 10 September 2026, PDF page 42 (printed page 11)"/>
+        <TLCOrganization eId="a20-project" href="urn:indian-laws:article20:interoperability" showAs="Constitution interoperability project"/>
+        <TLCOrganization eId="a20-constituent-assembly" href="urn:in:constituent-assembly" showAs="Constituent Assembly of India"/>
+        <TLCOrganization eId="a20-legislative-department" href="urn:in:legislative-department" showAs="Legislative Department, Government of India"/>
+      </references>
+    </meta>
+    <portionBody>
+      <article eId="art_20__2026_09_10">
+        <num>20.</num>
+        <heading>Protection in respect of conviction for offences.—</heading>
+        <paragraph eId="art_20__2026_09_10__clause_1">
+          <num>(1)</num>
+          <content>
+            <p><span eId="art_20__2026_09_10__clause_1__conviction">No person shall be convicted of any offence except for violation of a law in force at the time of the commission of the Act charged as an offence,</span> <span eId="art_20__2026_09_10__clause_1__penalty">nor be subjected to a penalty greater than that which might have been inflicted under the law in force at the time of the commission of the offence.</span></p>
+          </content>
+        </paragraph>
+      </article>
+    </portionBody>
+  </portion>
+</akomaNtoso>

@@ -1,0 +1,929 @@
+[
+  {
+    "id": "article-5",
+    "articles": [
+      "5"
+    ],
+    "title": "Article 5: who was a citizen when the Constitution began",
+    "summary": "Check a person’s connection to India and one of three routes in the text.",
+    "limits": "This is a historical starting rule, not a way to decide current citizenship.",
+    "comparisons": 405,
+    "controls": 0,
+    "pages": [
+      35
+    ],
+    "akn": [
+      "article-5.akn.xml"
+    ],
+    "lrml": "article-5.lrml.xml",
+    "lean": "CitizenshipAtCommencement.lean"
+  },
+  {
+    "id": "articles-6-and-8",
+    "articles": [
+      "6",
+      "8"
+    ],
+    "title": "Articles 6 and 8: citizenship routes for migration or life abroad",
+    "summary": "Compare the old migration routes from Pakistan with the registration route for people of Indian origin living abroad.",
+    "limits": "The two articles set different conditions. The check does not decide anyone’s current citizenship.",
+    "comparisons": 51833,
+    "controls": 0,
+    "pages": [
+      35,
+      36
+    ],
+    "akn": [
+      "article-6.akn.xml",
+      "article-8.akn.xml"
+    ],
+    "lrml": "rules.lrml.xml",
+    "lean": "CitizenshipMigration.lean"
+  },
+  {
+    "id": "article-7",
+    "articles": [
+      "7"
+    ],
+    "title": "Article 7: migration from India to Pakistan",
+    "summary": "Check the historical rule for people who migrated, and the separate route for a return under a qualifying permit.",
+    "limits": "The permit, date and migration facts have to be established. This historical model does not decide current citizenship.",
+    "comparisons": 10,
+    "controls": 2,
+    "metric": "synthetic cases matched Lean",
+    "pages": [
+      35,
+      36
+    ],
+    "akn": [
+      "article-7.akn.xml"
+    ],
+    "lrml": "article-7.lrml.xml",
+    "lean": "Model.lean"
+  },
+  {
+    "id": "article-9",
+    "articles": [
+      "9"
+    ],
+    "title": "Article 9: taking another citizenship voluntarily",
+    "summary": "Check what voluntary acquisition of a foreign citizenship means for the routes named in this article.",
+    "limits": "Having a second citizenship does not prove that it was acquired voluntarily.",
+    "comparisons": 9,
+    "controls": 0,
+    "pages": [
+      36
+    ],
+    "akn": [
+      "article-9.akn.xml"
+    ],
+    "lrml": "article-9.lrml.xml",
+    "lean": "CitizenshipMigration.lean"
+  },
+  {
+    "id": "article-10",
+    "articles": [
+      "10"
+    ],
+    "title": "Article 10: when an existing citizenship continues",
+    "summary": "Check what it means to continue an existing claim to citizenship, subject to a law made by Parliament.",
+    "limits": "We do not decide if a real person qualifies or which later law applies. Article 394 is linked only to explain dates.",
+    "comparisons": 1308,
+    "controls": 0,
+    "pages": [
+      36
+    ],
+    "akn": [
+      "article-10.akn.xml",
+      "context-article-394.akn.xml"
+    ],
+    "lrml": "article-10.lrml.xml",
+    "lean": "CitizenshipContinuation.lean"
+  },
+  {
+    "id": "article-11",
+    "articles": [
+      "11"
+    ],
+    "title": "Article 11: Parliament’s power over citizenship",
+    "summary": "Check how the earlier articles leave Parliament’s citizenship lawmaking power in place.",
+    "limits": "This does not decide if any particular law is valid or determine a person’s status.",
+    "comparisons": 138,
+    "controls": 0,
+    "pages": [
+      36
+    ],
+    "akn": [
+      "article-11.akn.xml"
+    ],
+    "lrml": "article-11.lrml.xml",
+    "lean": "CitizenshipContinuation.lean"
+  },
+  {
+    "id": "article-12",
+    "articles": [
+      "12"
+    ],
+    "title": "Article 12: what “the State” means here",
+    "summary": "Check which institutions the definition lists and what changes when the context requires a different reading.",
+    "limits": "The model does not decide the status of a real organisation.",
+    "comparisons": 179,
+    "controls": 0,
+    "pages": [
+      37
+    ],
+    "akn": [
+      "article-12.akn.xml"
+    ],
+    "lrml": "article-12.lrml.xml",
+    "lean": "StateAndEquality.lean"
+  },
+  {
+    "id": "article-14",
+    "articles": [
+      "14"
+    ],
+    "title": "Article 14: equality before the law",
+    "summary": "Compare two parts of the equality rule and how missing facts can leave an answer open.",
+    "limits": "These are examples, not a judgment on any real discrimination claim or a complete account of court doctrine.",
+    "comparisons": 735,
+    "controls": 0,
+    "pages": [
+      37
+    ],
+    "akn": [
+      "article-14.akn.xml"
+    ],
+    "lrml": "article-14.lrml.xml",
+    "lean": "StateAndEquality.lean"
+  },
+  {
+    "id": "article17",
+    "articles": [
+      "17"
+    ],
+    "title": "Article 17: abolition of Untouchability",
+    "summary": "Separate the abolition, forbidden practices, enforcement of a disability and the law that could supply a punishment.",
+    "limits": "The model requires supplied facts about the event and the disability. It neither classifies an actual practice nor identifies a punishment or finds anyone guilty.",
+    "comparisons": 3130,
+    "controls": 3,
+    "pages": [
+      40
+    ],
+    "akn": [
+      "article-17.akn.xml"
+    ],
+    "lrml": "article-17.lrml.xml",
+    "lean": "UntouchabilityTitles.lean"
+  },
+  {
+    "id": "article18",
+    "articles": [
+      "18"
+    ],
+    "title": "Article 18: titles and foreign offers",
+    "summary": "Check four rules about titles, offices, presents and other things accepted from foreign sources.",
+    "limits": "The source of the offer, the nature and dates of any office, and Presidential consent are supplied evidence. No real person’s title or office is classified.",
+    "comparisons": 6090,
+    "controls": 3,
+    "pages": [
+      40
+    ],
+    "akn": [
+      "article-18.akn.xml"
+    ],
+    "lrml": "article-18.lrml.xml",
+    "lean": "UntouchabilityTitles.lean"
+  },
+  {
+    "id": "article19-assembly",
+    "articles": [
+      "19"
+    ],
+    "title": "Article 19(1)(b) and (3): peaceful assembly",
+    "summary": "Check both conditions for an assembly and the conditions the text places on restrictions.",
+    "limits": "Whether an assembly is peaceful and unarmed, and whether a restriction is reasonable and connected to a listed ground, are inputs. This does not decide a real protest or restriction.",
+    "comparisons": 879,
+    "controls": 2,
+    "pages": [
+      40,
+      41
+    ],
+    "akn": [
+      "article-19-assembly.akn.xml"
+    ],
+    "lrml": "article-19-assembly.lrml.xml",
+    "lean": "SpeechMovementProfession.lean"
+  },
+  {
+    "id": "article19-association",
+    "articles": [
+      "19"
+    ],
+    "title": "Article 19(1)(c) and (4): associations, unions and co-operatives",
+    "summary": "Check the right to form associations or unions and the later addition for co-operative societies.",
+    "limits": "The dates, classification of the activity and reasons for a restriction are supplied. The rules do not resolve a real association or co-operative dispute.",
+    "comparisons": 1824,
+    "controls": 2,
+    "pages": [
+      40,
+      41
+    ],
+    "akn": [
+      "article-19-association.akn.xml"
+    ],
+    "lrml": "article-19-association.lrml.xml",
+    "lean": "SpeechMovementProfession.lean"
+  },
+  {
+    "id": "article19-former-f",
+    "articles": [
+      "19"
+    ],
+    "title": "Former Article 19(1)(f): record of the omission",
+    "summary": "Record the removal date and check what the current consolidation does and does not tell us.",
+    "limits": "Documentary only, not an active right. The earlier wording, historical saving and any property-rights decision are not reconstructed.",
+    "comparisons": 198,
+    "controls": 2,
+    "pages": [
+      41
+    ],
+    "akn": [
+      "article-19-former-f.akn.xml"
+    ],
+    "lrml": "article-19-former-f.lrml.xml",
+    "lean": "SpeechMovementProfession.lean"
+  },
+  {
+    "id": "article19-movement",
+    "articles": [
+      "19"
+    ],
+    "title": "Article 19(1)(d)–(e) and (5): movement, residence and settlement",
+    "summary": "Check movement, residence and settlement in India under the wording after the Forty-fourth Amendment.",
+    "limits": "Whether an activity is in India and whether a restriction is reasonable and serves a listed purpose are supplied findings. The earlier wording and omitted clause are outside this model.",
+    "comparisons": 882,
+    "controls": 2,
+    "pages": [
+      40,
+      41
+    ],
+    "akn": [
+      "article-19-movement-residence.akn.xml"
+    ],
+    "lrml": "article-19-movement-residence.lrml.xml",
+    "lean": "SpeechMovementProfession.lean"
+  },
+  {
+    "id": "article19-profession",
+    "articles": [
+      "19"
+    ],
+    "title": "Article 19(1)(g) and (6): professions, trades and business",
+    "summary": "Compare two readings of whether qualifications and State operation are independent exceptions or part of the general restriction rule.",
+    "limits": "These are alternative readings, not a court’s conclusion. Which qualifications or rules apply, who owns or controls an operator, and any factual burden are supplied evidence.",
+    "comparisons": 2715,
+    "controls": 2,
+    "pages": [
+      40,
+      41,
+      42
+    ],
+    "akn": [
+      "article-19-profession.akn.xml"
+    ],
+    "lrml": "article-19-profession.lrml.xml",
+    "lean": "SpeechMovementProfession.lean"
+  },
+  {
+    "id": "article19-speech",
+    "articles": [
+      "19"
+    ],
+    "title": "Article 19(1)(a) and (2): speech and expression",
+    "summary": "Check the speech and expression clause and the conditions the text places on restrictions.",
+    "limits": "Citizenship, effective dates, the law’s scope and its connection to a listed ground are supplied findings. Earlier wording and the reach of the 1951 change are not inferred.",
+    "comparisons": 2412,
+    "controls": 2,
+    "pages": [
+      40,
+      41
+    ],
+    "akn": [
+      "article-19-speech.akn.xml"
+    ],
+    "lrml": "article-19-speech.lrml.xml",
+    "lean": "SpeechMovementProfession.lean"
+  },
+  {
+    "id": "article20-commission",
+    "articles": [
+      "20"
+    ],
+    "title": "Article 20(1): no retroactive conviction or heavier penalty",
+    "summary": "Check what law applied when the act happened and whether the penalty got heavier.",
+    "limits": "Whether the act broke a law and which penalties are comparable are supplied facts, not findings about a real case.",
+    "comparisons": 210,
+    "controls": 2,
+    "metric": "findings checked",
+    "pages": [
+      42
+    ],
+    "akn": [
+      "article-20-1.akn.xml"
+    ],
+    "lrml": "article-20-1.lrml.xml",
+    "lean": "Model.lean"
+  },
+  {
+    "id": "article20-proceedings",
+    "articles": [
+      "20"
+    ],
+    "title": "Article 20(2)–(3): repeated prosecution and compelled testimony",
+    "summary": "Check when a second case for the same offence is barred and when an accused person can’t be made to testify against themselves.",
+    "limits": "Whether two proceedings concern the same offence, and whether testimony was compelled, are supplied facts. The model keeps different readings separate.",
+    "comparisons": 104,
+    "controls": 2,
+    "metric": "checks passed",
+    "pages": [
+      42
+    ],
+    "akn": [
+      "article-20-2-3.akn.xml"
+    ],
+    "lrml": "article-20-2-3.lrml.xml",
+    "lean": "Model.lean"
+  },
+  {
+    "id": "article21-education",
+    "articles": [
+      "21",
+      "21A"
+    ],
+    "title": "Articles 21 and 21A: liberty and education",
+    "summary": "Compare the rules about taking away life or personal liberty and free, compulsory education for children aged six to fourteen.",
+    "limits": "The model does not decide which legal procedure is valid, the rights beyond the age window, or a child’s entitlement under a separate Act.",
+    "comparisons": 96,
+    "controls": 2,
+    "metric": "checks passed",
+    "pages": [
+      42
+    ],
+    "akn": [
+      "articles-21-21a.akn.xml"
+    ],
+    "lrml": "articles-21-21a.lrml.xml",
+    "lean": "Model.lean"
+  },
+  {
+    "id": "article22-ordinary-arrest",
+    "articles": [
+      "22"
+    ],
+    "title": "Article 22(1)–(3): safeguards after arrest",
+    "summary": "Check notice of the reason for arrest, access to a lawyer, and how the trip to a magistrate affects the 24-hour limit.",
+    "limits": "This covers clauses (1)–(3), not preventive detention rules under later clauses. It compares readings of travel time on made-up facts.",
+    "comparisons": 960,
+    "controls": 2,
+    "metric": "findings checked",
+    "pages": [
+      42,
+      43
+    ],
+    "akn": [
+      "article-22.akn.xml"
+    ],
+    "lrml": "article-22.lrml.xml",
+    "lean": "Model.lean"
+  },
+  {
+    "id": "article23-24-labour",
+    "articles": [
+      "23",
+      "24"
+    ],
+    "title": "Articles 23–24: forced labour and work by children",
+    "summary": "Check the protections against forced labour, when a public service duty is treated differently, and the rule about children under fourteen in hazardous work.",
+    "limits": "Whether work is forced or hazardous, and the scope and facts of a compulsory public service duty, are supplied inputs.",
+    "comparisons": 61,
+    "controls": 2,
+    "metric": "shared scenarios checked",
+    "pages": [
+      45
+    ],
+    "akn": [
+      "article-23-24.akn.xml"
+    ],
+    "lrml": "article-23-24.lrml.xml",
+    "lean": "Model.lean"
+  },
+  {
+    "id": "article25-26-religion",
+    "articles": [
+      "25",
+      "26"
+    ],
+    "title": "Articles 25–26: freedom of religion",
+    "summary": "Compare individual religious freedom and what religious groups can manage, subject to the limits in these articles.",
+    "limits": "This does not decide whether a practice is protected or how a limit or another right applies in a real dispute.",
+    "comparisons": 588,
+    "controls": 2,
+    "metric": "findings checked",
+    "pages": [
+      45,
+      46
+    ],
+    "akn": [
+      "articles-25-26.akn.xml"
+    ],
+    "lrml": "articles-25-26.lrml.xml",
+    "lean": "Model.lean"
+  },
+  {
+    "id": "article27-exact-existing",
+    "articles": [
+      "27"
+    ],
+    "title": "Article 27: taxes for a particular religion",
+    "summary": "Check whether someone was made to pay a tax whose proceeds were set aside for a particular religion or denomination.",
+    "limits": "Whether a charge is a tax and how its money was allocated need evidence. An incomplete list of uses does not prove that none qualifies.",
+    "comparisons": 49,
+    "controls": 2,
+    "metric": "checks passed",
+    "pages": [
+      46
+    ],
+    "akn": [
+      "article27.akn.xml"
+    ],
+    "lrml": "article27.lrml.xml",
+    "lean": "Model.lean"
+  },
+  {
+    "id": "article27-28-religion",
+    "articles": [
+      "28"
+    ],
+    "title": "Article 28: religious instruction and participation",
+    "summary": "Check when a school can offer religious instruction and when a student’s consent matters.",
+    "limits": "Article 27 appears here as source context only; it has a separate checked example. The school’s funding, founding document and consent are supplied facts.",
+    "comparisons": 85,
+    "controls": 2,
+    "metric": "comparisons passed",
+    "pages": [
+      46
+    ],
+    "akn": [
+      "articles-27-28.akn.xml"
+    ],
+    "lrml": "articles-27-28.lrml.xml",
+    "lean": "Model.lean"
+  },
+  {
+    "id": "article29-30-education",
+    "articles": [
+      "29",
+      "30"
+    ],
+    "title": "Articles 29–30: culture and minority-run schools",
+    "summary": "Check protection for language and culture, admission to certain schools, and some rights for minority-run schools.",
+    "limits": "Minority status and how a law affects the institution are supplied facts. This does not decide a real admission or land acquisition dispute.",
+    "comparisons": 279,
+    "controls": 2,
+    "metric": "comparisons passed",
+    "pages": [
+      46,
+      47
+    ],
+    "akn": [
+      "articles-29-30.akn.xml"
+    ],
+    "lrml": "articles-29-30.lrml.xml",
+    "lean": "Model.lean"
+  },
+  {
+    "id": "article31ab-estate",
+    "articles": [
+      "31A",
+      "31B"
+    ],
+    "title": "Articles 31A–31B: land reforms and the Ninth Schedule",
+    "summary": "Compare which kinds of laws the text protects, and how the protection in the Ninth Schedule is recorded.",
+    "limits": "This is a separately checked text model, not a judgment on any particular law or a check of the limits courts can apply. It does not merge this model into the private main branch.",
+    "comparisons": 119,
+    "controls": 2,
+    "metric": "Lean examples passed",
+    "pages": [
+      47,
+      48,
+      49
+    ],
+    "akn": [
+      "article-31ab.akn.xml"
+    ],
+    "lrml": "article-31ab.lrml.xml",
+    "lean": "Model.lean"
+  },
+  {
+    "id": "article32-remedies",
+    "articles": [
+      "32"
+    ],
+    "title": "Article 32: asking the Supreme Court to enforce rights",
+    "summary": "Compare going to court to enforce a fundamental right with separate questions about court powers and limits.",
+    "limits": "The model does not say a real request will succeed or whether any emergency order is valid.",
+    "comparisons": 292,
+    "controls": 2,
+    "metric": "comparisons passed",
+    "pages": [
+      50
+    ],
+    "akn": [
+      "article-32.akn.xml"
+    ],
+    "lrml": "article-32.lrml.xml",
+    "lean": "Model.lean"
+  },
+  {
+    "id": "article33-35-authority",
+    "articles": [
+      "33",
+      "34",
+      "35"
+    ],
+    "title": "Articles 33–35: who can make certain laws about rights",
+    "summary": "Check when Parliament is given special powers involving rights, martial law and legislation covered by these articles.",
+    "limits": "This is a check of the powers described in the text, not approval of any real restriction or claim.",
+    "comparisons": 394,
+    "controls": 2,
+    "metric": "comparisons passed",
+    "pages": [
+      50,
+      51
+    ],
+    "akn": [
+      "articles-33-35.akn.xml"
+    ],
+    "lrml": "articles-33-35.lrml.xml",
+    "lean": "Model.lean"
+  },
+  {
+    "id": "article36-38-directives",
+    "articles": [
+      "36",
+      "37",
+      "38"
+    ],
+    "title": "Articles 36–38: how the Constitution guides government",
+    "summary": "See how these principles guide government, how that differs from court enforcement, and what the welfare goals ask the State to try to do.",
+    "limits": "This is not a finding about whether a particular government met a policy goal or about other ways a court may use the principles.",
+    "comparisons": 1216,
+    "controls": 2,
+    "metric": "findings checked",
+    "pages": [
+      52
+    ],
+    "akn": [
+      "articles-36-38.akn.xml"
+    ],
+    "lrml": "articles-36-38.lrml.xml",
+    "lean": "Model.lean"
+  },
+  {
+    "id": "article39-40-directives",
+    "articles": [
+      "39",
+      "39A",
+      "40"
+    ],
+    "title": "Articles 39, 39A and 40: policy, legal aid and village councils",
+    "summary": "Check selected parts about concentration of wealth, equal access to justice, and steps to organise village councils.",
+    "limits": "Only Article 39(c) and the version label for 39(f) were compared with Lean. Other Article 39 clauses remain in the source text; this does not assess a real policy.",
+    "comparisons": 50,
+    "controls": 2,
+    "metric": "checks passed",
+    "pages": [
+      52,
+      53
+    ],
+    "akn": [
+      "constitution.akn.xml"
+    ],
+    "lrml": "directives.lrml.xml",
+    "lean": "Model.lean"
+  },
+  {
+    "id": "article41-43-directives",
+    "articles": [
+      "41",
+      "42",
+      "43"
+    ],
+    "title": "Articles 41–43: work, help and living conditions",
+    "summary": "See how the text addresses public help within the State’s means, working conditions, maternity relief and decent living conditions for workers.",
+    "limits": "These are checks of supplied facts and policy efforts. They do not decide whether a person can claim a benefit under another law.",
+    "comparisons": 60,
+    "controls": 2,
+    "metric": "checks passed",
+    "pages": [
+      53
+    ],
+    "akn": [
+      "constitution.xml"
+    ],
+    "lrml": "directives.lrml.xml",
+    "lean": "Model.lean"
+  },
+  {
+    "id": "article43ab-directives",
+    "articles": [
+      "43A",
+      "43B"
+    ],
+    "title": "Articles 43A–43B: worker participation and co-operatives",
+    "summary": "Compare steps toward involving workers in management and encouraging co-operative societies.",
+    "limits": "We compare recorded steps and stated features. Whether any real measure is enough, and other legal developments, are outside this check.",
+    "comparisons": 55,
+    "controls": 2,
+    "metric": "case and date checks passed",
+    "pages": [
+      53,
+      54
+    ],
+    "akn": [
+      "constitution.xml"
+    ],
+    "lrml": "rules.xml",
+    "lean": "Model.lean"
+  },
+  {
+    "id": "article44-46-directives",
+    "articles": [
+      "44",
+      "45",
+      "46"
+    ],
+    "title": "Articles 44–46: civil code, early childhood and weaker sections",
+    "summary": "Compare what the text asks the State to work toward on a civil code, early childhood care, education and protection of weaker sections.",
+    "limits": "This is a check of stated goals and supplied facts, not a judgment on any current law or the success of any government programme.",
+    "comparisons": 233,
+    "controls": 2,
+    "metric": "comparisons passed",
+    "pages": [
+      54
+    ],
+    "akn": [
+      "articles44-46.xml"
+    ],
+    "lrml": "articles44-46.lrml.xml",
+    "lean": "Model.lean"
+  },
+  {
+    "id": "article47-48a-directives",
+    "articles": [
+      "47",
+      "48",
+      "48A"
+    ],
+    "title": "Articles 47–48A: health, farming and the environment",
+    "summary": "Compare State aims for living standards, health, agriculture, animal husbandry, and protecting the environment.",
+    "limits": "This does not decide what a real government has done, whether a substance is harmful, or which other laws apply.",
+    "comparisons": 54,
+    "controls": 2,
+    "metric": "shared cases checked",
+    "pages": [
+      54
+    ],
+    "akn": [
+      "constitution.xml"
+    ],
+    "lrml": "rules.lrml.xml",
+    "lean": "Model.lean"
+  },
+  {
+    "id": "article49-directives",
+    "articles": [
+      "49"
+    ],
+    "title": "Protecting things of national importance",
+    "summary": "The checks distinguish three kinds of property and six kinds of harm. The model asks what the declaration and threat evidence support; missing information can leave the answer open.",
+    "limits": "The checks compare only the duty status. How a government chooses to protect a specific site, actual declarations, and historical or judicial answers are not verified.",
+    "comparisons": 59,
+    "metric": "Lean status witnesses",
+    "controls": 2,
+    "pages": [
+      55
+    ],
+    "akn": [
+      "article-49.akn.xml"
+    ],
+    "lrml": "article-49.lrml.xml",
+    "lean": "Model.lean"
+  },
+  {
+    "id": "article50-51-directives",
+    "articles": [
+      "50",
+      "51"
+    ],
+    "title": "Separating courts and encouraging peace",
+    "summary": "The checks ask whether the supplied evidence supports steps separating the courts from the executive, or efforts toward the four international aims named in Article 51.",
+    "limits": "There are 58 test cases, yielding 61 status checks and 58 checks for the recorded choice of means. No court holding, practical success, or specific required policy is established.",
+    "comparisons": 119,
+    "metric": "Lean outcome comparisons",
+    "controls": 2,
+    "pages": [
+      55
+    ],
+    "akn": [
+      "articles-50-51.akn.xml"
+    ],
+    "lrml": "articles-50-51.lrml.xml",
+    "lean": "Model.lean"
+  },
+  {
+    "id": "article51a-duties",
+    "articles": [
+      "51A"
+    ],
+    "title": "Four citizen duties tested",
+    "summary": "The checks cover respect for constitutional and national symbols, care for the environment and living things, habits of inquiry, and providing children education opportunities.",
+    "limits": "Only (a), (g), (h) and (k) are model-checked. The other seven clauses are source text only. Questions of age reckoning, which reading is legally authoritative, enforcement, and actual cases remain open. There were also 18 separate age-reading divergence checks.",
+    "comparisons": 112,
+    "metric": "Lean assessment outcomes",
+    "controls": 2,
+    "pages": [
+      56
+    ],
+    "akn": [
+      "part-iva.xml"
+    ],
+    "lrml": "article51a.lrml.xml",
+    "lean": "Model.lean"
+  },
+  {
+    "id": "article52-53-president",
+    "articles": [
+      "52",
+      "53"
+    ],
+    "title": "The President’s office and powers",
+    "summary": "These checks ask whether the office exists, who holds Union executive power, and when an existing assignment or a power given by Parliament stays in place.",
+    "limits": "The military command clause records the stated holder and the regulation by law in the text. The test does not check how that command can be exercised or whether any actual act is authorised.",
+    "comparisons": 42,
+    "metric": "Lean witnesses",
+    "controls": 2,
+    "pages": [
+      57
+    ],
+    "akn": [
+      "constitution.xml"
+    ],
+    "lrml": "rules.xml",
+    "lean": "Model.lean"
+  },
+  {
+    "id": "article54-election-college",
+    "articles": [
+      "54"
+    ],
+    "title": "Who can vote for the President?",
+    "summary": "The checks distinguish elected members from nominees, check which assemblies are included, and leave the answer open for an incomplete or uncertain list.",
+    "limits": "The tests use made-up rosters and dates, not the membership or eligibility of real people. Vote weights are a separate package.",
+    "comparisons": 52,
+    "metric": "Lean comparisons",
+    "controls": 2,
+    "pages": [
+      57
+    ],
+    "akn": [
+      "article54.akn.xml"
+    ],
+    "lrml": "article54.lrml.xml",
+    "lean": "Model.lean"
+  },
+  {
+    "id": "article55-election-weight",
+    "articles": [
+      "55"
+    ],
+    "title": "How presidential votes are weighted",
+    "summary": "The checks compare the census-selection and rounding rules, and the requirement for a secret ballot and a single transferable vote. A half-way rounding case differs for Parliament and State assemblies.",
+    "limits": "Only the specified calculations and checks are tested on supplied facts. This does not compute a full voting schedule, establish a real census or election result, or model preference transfers.",
+    "comparisons": 60,
+    "metric": "Lean witnesses",
+    "controls": 2,
+    "pages": [
+      57,
+      58
+    ],
+    "akn": [
+      "article55.akn.xml"
+    ],
+    "lrml": "article55.lrml.xml",
+    "lean": "Model.lean"
+  },
+  {
+    "id": "article56-57-tenure",
+    "articles": [
+      "56",
+      "57"
+    ],
+    "title": "Articles 56–57: when a President’s term ends",
+    "summary": "Check entry, term length, resignation, and when another term is possible.",
+    "limits": "We use made-up dates and facts. We don’t establish when any real term or resignation took effect.",
+    "comparisons": 66,
+    "controls": 2,
+    "pages": [
+      58,
+      59
+    ],
+    "akn": [
+      "constitution.xml"
+    ],
+    "lrml": "rules.xml",
+    "lean": "Model.lean"
+  },
+  {
+    "id": "article58-60-qualification-oath",
+    "articles": [
+      "58",
+      "60"
+    ],
+    "title": "Articles 58 and 60: who qualifies and the oath",
+    "summary": "Check who qualifies to be President and what the oath or affirmation must cover before taking office.",
+    "limits": "Article 59 is not in this package. The model depends on supplied facts about age, other qualifications, timing and who witnessed the oath.",
+    "comparisons": 60,
+    "controls": 2,
+    "pages": [
+      59,
+      60
+    ],
+    "akn": [
+      "constitution.xml"
+    ],
+    "lrml": "rules.xml",
+    "lean": "Model.lean"
+  },
+  {
+    "id": "article-59",
+    "articles": [
+      "59"
+    ],
+    "title": "Article 59(1): when an old seat is left empty",
+    "summary": "Try two readings of when a President’s previous seat becomes vacant: at the time of taking office, or for the whole date.",
+    "limits": "This is an illustration of two readings, not a court ruling or a check of the rest of Article 59.",
+    "comparisons": 8,
+    "controls": 0,
+    "metric": "illustrative cases matched",
+    "pages": [
+      59
+    ],
+    "akn": [
+      "article-59.akn.xml"
+    ],
+    "lrml": "article-59.lrml.xml",
+    "lean": "Model.lean"
+  },
+  {
+    "id": "article61-62-impeachment-vacancy",
+    "articles": [
+      "61",
+      "62"
+    ],
+    "title": "Articles 61–62: removal and filling a vacancy",
+    "summary": "Check the steps for impeachment, the votes needed and when a replacement election must happen.",
+    "limits": "We use made-up vote counts and dates. The model does not judge a real charge or establish the facts of any election.",
+    "comparisons": 101,
+    "controls": 2,
+    "pages": [
+      60
+    ],
+    "akn": [
+      "articles-61-62.xml"
+    ],
+    "lrml": "articles-61-62.lrml.xml",
+    "lean": "Model.lean"
+  },
+  {
+    "id": "article-100",
+    "articles": [
+      "100"
+    ],
+    "title": "Article 100(3)–(4): how many people must be there?",
+    "summary": "Check the minimum attendance, then whether the person in the chair must pause or end the sitting.",
+    "limits": "We use made-up headcounts. This does not assume the default rule always applies, or decide whether any actual bill passed.",
+    "comparisons": 12,
+    "controls": 0,
+    "metric": "synthetic cases matched Lean",
+    "pages": [
+      75
+    ],
+    "akn": [
+      "article-100.akn.xml"
+    ],
+    "lrml": "article-100.lrml.xml",
+    "lean": "Model.lean"
+  }
+]

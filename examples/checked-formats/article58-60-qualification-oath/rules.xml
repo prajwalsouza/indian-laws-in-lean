@@ -1,0 +1,419 @@
+<?xml version='1.0' encoding='utf-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec">
+  <lrml:Comment key="profile">Scoped three-valued assessment profile. Each constitutive head names the finding computed by evaluating its body on supplied evidence. And, Or and Neg use strong Kleene operations. Finding-valued inputs are yes, no or unknown. Local predicates bind RuleML variables to the corresponding synthetic evidence fields. The obligation states the prescribed conduct for the covered capacities.</lrml:Comment>
+  <lrml:Comment key="evidence58">Open evidence: legally applicable assessment instant, verified completed years at that instant, citizenship, qualification for election to the House of the People, actual office holding, profit, governmental control, independent basis and completeness of the inventory. House membership is separate and supplies no qualification finding. Synthetic dates label supplied age evidence. Calendar and electoral-law determinations remain open.</lrml:Comment>
+  <lrml:Comment key="reading58">Office basis may be attributed solely to a listed role or to a separate holding. Track each distinct holding. The supplied amendment note records an omission effective in 1956. Earlier wording, wider amendment history and case law remain open.</lrml:Comment>
+  <lrml:Comment key="evidence60">Open evidence: capacity, entry and act instants, attested presence at each act, absence of the Chief Justice of India, the senior-most Supreme Court judge available on the occasion, identity, words spoken and subscribed, and whether both acts concern the same declaration.</lrml:Comment>
+  <lrml:Comment key="reading60">The model maps both acting and discharging-functions capacities to the functions pledge. The office pledge is a competing reading for a person acting as President given the alternatives in the prescribed form. The model tests each act for timely authorized presence. Any additional requirement of one joint occasion or the same witness across the acts remains open. Consequences of a deficient ceremony remain open.</lrml:Comment>
+  <lrml:LegalSources>
+    <lrml:LegalSource key="src_art_58__cl_1__para_a" sameAs="constitution.xml#art_58__cl_1__para_a" />
+    <lrml:LegalSource key="src_art_58__cl_1__para_b" sameAs="constitution.xml#art_58__cl_1__para_b" />
+    <lrml:LegalSource key="src_art_58__cl_1__para_c" sameAs="constitution.xml#art_58__cl_1__para_c" />
+    <lrml:LegalSource key="src_art_58__cl_2" sameAs="constitution.xml#art_58__cl_2" />
+    <lrml:LegalSource key="src_art_58__explanation" sameAs="constitution.xml#art_58__explanation" />
+    <lrml:LegalSource key="src_art_60__capacity" sameAs="constitution.xml#art_60__capacity" />
+    <lrml:LegalSource key="src_art_60__timing" sameAs="constitution.xml#art_60__timing" />
+    <lrml:LegalSource key="src_art_60__acts" sameAs="constitution.xml#art_60__acts" />
+    <lrml:LegalSource key="src_art_60__witness" sameAs="constitution.xml#art_60__witness" />
+    <lrml:LegalSource key="src_art_60__form" sameAs="constitution.xml#art_60__form" />
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association key="assoc_electionEligible">
+      <lrml:appliesSource keyref="#src_art_58__cl_1__para_a" />
+      <lrml:appliesSource keyref="#src_art_58__cl_1__para_b" />
+      <lrml:appliesSource keyref="#src_art_58__cl_1__para_c" />
+      <lrml:appliesSource keyref="#src_art_58__cl_2" />
+      <lrml:appliesSource keyref="#src_art_58__explanation" />
+      <lrml:toTarget keyref="#electionEligible" />
+    </lrml:Association>
+    <lrml:Association key="assoc_officeDisqualifies">
+      <lrml:appliesSource keyref="#src_art_58__cl_2" />
+      <lrml:appliesSource keyref="#src_art_58__explanation" />
+      <lrml:toTarget keyref="#officeDisqualifies" />
+    </lrml:Association>
+    <lrml:Association key="assoc_coveredAuthority">
+      <lrml:appliesSource keyref="#src_art_58__cl_2" />
+      <lrml:toTarget keyref="#coveredAuthority" />
+    </lrml:Association>
+    <lrml:Association key="assoc_countedBasis">
+      <lrml:appliesSource keyref="#src_art_58__explanation" />
+      <lrml:toTarget keyref="#countedBasis" />
+    </lrml:Association>
+    <lrml:Association key="assoc_oathDuty">
+      <lrml:appliesSource keyref="#src_art_60__capacity" />
+      <lrml:appliesSource keyref="#src_art_60__timing" />
+      <lrml:appliesSource keyref="#src_art_60__acts" />
+      <lrml:appliesSource keyref="#src_art_60__witness" />
+      <lrml:appliesSource keyref="#src_art_60__form" />
+      <lrml:toTarget keyref="#oathDuty" />
+    </lrml:Association>
+    <lrml:Association key="assoc_ceremonyComplies">
+      <lrml:appliesSource keyref="#src_art_60__capacity" />
+      <lrml:appliesSource keyref="#src_art_60__timing" />
+      <lrml:appliesSource keyref="#src_art_60__acts" />
+      <lrml:appliesSource keyref="#src_art_60__witness" />
+      <lrml:appliesSource keyref="#src_art_60__form" />
+      <lrml:toTarget keyref="#ceremonyComplies" />
+    </lrml:Association>
+    <lrml:Association key="assoc_actBeforeEntry">
+      <lrml:appliesSource keyref="#src_art_60__timing" />
+      <lrml:appliesSource keyref="#src_art_60__acts" />
+      <lrml:toTarget keyref="#actBeforeEntry" />
+    </lrml:Association>
+    <lrml:Association key="assoc_authorizedPresence">
+      <lrml:appliesSource keyref="#src_art_60__witness" />
+      <lrml:toTarget keyref="#authorizedPresence" />
+    </lrml:Association>
+    <lrml:Association key="assoc_chiefJusticeAuthority">
+      <lrml:appliesSource keyref="#src_art_60__witness" />
+      <lrml:toTarget keyref="#chiefJusticeAuthority" />
+    </lrml:Association>
+    <lrml:Association key="assoc_substituteAuthority">
+      <lrml:appliesSource keyref="#src_art_60__witness" />
+      <lrml:toTarget keyref="#substituteAuthority" />
+    </lrml:Association>
+    <lrml:Association key="assoc_rejected">
+      <lrml:appliesSource keyref="#src_art_60__witness" />
+      <lrml:toTarget keyref="#rejected" />
+    </lrml:Association>
+    <lrml:Association key="assoc_declarationConforms">
+      <lrml:appliesSource keyref="#src_art_60__capacity" />
+      <lrml:appliesSource keyref="#src_art_60__form" />
+      <lrml:toTarget keyref="#declarationConforms" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Statements>
+    <lrml:ConstitutiveStatement key="electionEligible">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>finding</ruleml:Rel>
+              <ruleml:Var>citizen</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>atLeastFromText</ruleml:Rel>
+              <ruleml:Var>years</ruleml:Var>
+              <ruleml:Ind>constitution.xml#art_58__cl_1__para_b__age</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>finding</ruleml:Rel>
+              <ruleml:Var>houseQualification</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Neg>
+              <ruleml:Atom>
+                <ruleml:Rel>anyInInventory</ruleml:Rel>
+                <ruleml:Var>offices</ruleml:Var>
+                <ruleml:Var>inventoryComplete</ruleml:Var>
+                <ruleml:Ind>officeDisqualifies</ruleml:Ind>
+              </ruleml:Atom>
+            </ruleml:Neg>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>electionEligible</ruleml:Rel>
+            <ruleml:Var>evidence</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="officeDisqualifies">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>finding</ruleml:Rel>
+              <ruleml:Var>held</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>finding</ruleml:Rel>
+              <ruleml:Var>profit</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>call</ruleml:Rel>
+              <ruleml:Ind>coveredAuthority</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>call</ruleml:Rel>
+              <ruleml:Ind>countedBasis</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>officeDisqualifies</ruleml:Rel>
+            <ruleml:Var>evidence</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="coveredAuthority">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>coveredAuthorityKind</ruleml:Rel>
+            <ruleml:Var>authority</ruleml:Var>
+            <ruleml:Var>controlled</ruleml:Var>
+            <ruleml:Ind>governmentIndia</ruleml:Ind>
+            <ruleml:Ind>governmentState</ruleml:Ind>
+            <ruleml:Ind>localAuthority</ruleml:Ind>
+            <ruleml:Ind>otherAuthority</ruleml:Ind>
+            <ruleml:Ind>outsideCoveredAuthorities</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>coveredAuthority</ruleml:Rel>
+            <ruleml:Var>evidence</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="countedBasis">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>countedOfficeBasis</ruleml:Rel>
+            <ruleml:Var>basis</ruleml:Var>
+            <ruleml:Var>listedRole</ruleml:Var>
+            <ruleml:Ind>independentlyHeld</ruleml:Ind>
+            <ruleml:Ind>president</ruleml:Ind>
+            <ruleml:Ind>vicePresident</ruleml:Ind>
+            <ruleml:Ind>governor</ruleml:Ind>
+            <ruleml:Ind>unionMinister</ruleml:Ind>
+            <ruleml:Ind>stateMinister</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>countedBasis</ruleml:Rel>
+            <ruleml:Var>evidence</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:PrescriptiveStatement key="oathDuty">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>oneOf</ruleml:Rel>
+            <ruleml:Var>capacity</ruleml:Var>
+            <ruleml:Ind>president</ruleml:Ind>
+            <ruleml:Ind>actingAsPresident</ruleml:Ind>
+            <ruleml:Ind>dischargingPresidentialFunctions</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <lrml:Obligation>
+            <ruleml:Atom>
+              <ruleml:Rel>ceremonyComplies</ruleml:Rel>
+              <ruleml:Var>evidence</ruleml:Var>
+            </ruleml:Atom>
+          </lrml:Obligation>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:PrescriptiveStatement>
+    <lrml:ConstitutiveStatement key="ceremonyComplies">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>call</ruleml:Rel>
+              <ruleml:Ind>declarationConforms</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>finding</ruleml:Rel>
+              <ruleml:Var>sameDeclaration</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>call</ruleml:Rel>
+              <ruleml:Ind>actBeforeEntry</ruleml:Ind>
+              <ruleml:Var>made</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>call</ruleml:Rel>
+              <ruleml:Ind>authorizedPresence</ruleml:Ind>
+              <ruleml:Var>made</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>call</ruleml:Rel>
+              <ruleml:Ind>actBeforeEntry</ruleml:Ind>
+              <ruleml:Var>subscribed</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>call</ruleml:Rel>
+              <ruleml:Ind>authorizedPresence</ruleml:Ind>
+              <ruleml:Var>subscribed</ruleml:Var>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>ceremonyComplies</ruleml:Rel>
+            <ruleml:Var>evidence</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="actBeforeEntry">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>precedes</ruleml:Rel>
+            <ruleml:Var>time</ruleml:Var>
+            <ruleml:Var>entry</ruleml:Var>
+            <ruleml:Ind>strict</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>actBeforeEntry</ruleml:Rel>
+            <ruleml:Var>evidence</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="authorizedPresence">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>finding</ruleml:Rel>
+              <ruleml:Var>presence</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>dispatch</ruleml:Rel>
+              <ruleml:Var>witness</ruleml:Var>
+              <ruleml:Ind>chiefJusticeOfIndia</ruleml:Ind>
+              <ruleml:Ind>chiefJusticeAuthority</ruleml:Ind>
+              <ruleml:Ind>supremeCourtJudge</ruleml:Ind>
+              <ruleml:Ind>substituteAuthority</ruleml:Ind>
+              <ruleml:Ind>other</ruleml:Ind>
+              <ruleml:Ind>rejected</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>authorizedPresence</ruleml:Rel>
+            <ruleml:Var>evidence</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="chiefJusticeAuthority">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Neg>
+            <ruleml:Atom>
+              <ruleml:Rel>finding</ruleml:Rel>
+              <ruleml:Var>chiefJusticeAbsent</ruleml:Var>
+            </ruleml:Atom>
+          </ruleml:Neg>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>chiefJusticeAuthority</ruleml:Rel>
+            <ruleml:Var>evidence</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="substituteAuthority">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>finding</ruleml:Rel>
+              <ruleml:Var>chiefJusticeAbsent</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>matches</ruleml:Rel>
+              <ruleml:Var>seniorAvailable</ruleml:Var>
+              <ruleml:Var>judgeId</ruleml:Var>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>substituteAuthority</ruleml:Rel>
+            <ruleml:Var>evidence</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="rejected">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel>finding</ruleml:Rel>
+            <ruleml:Ind>no</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>rejected</ruleml:Rel>
+            <ruleml:Var>evidence</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="declarationConforms">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom>
+              <ruleml:Rel>matches</ruleml:Rel>
+              <ruleml:Var>named</ruleml:Var>
+              <ruleml:Var>personId</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>oneOf</ruleml:Rel>
+              <ruleml:Var>opening</ruleml:Var>
+              <ruleml:Ind>oathInNameOfGod</ruleml:Ind>
+              <ruleml:Ind>solemnAffirmation</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>pledgeForCapacity</ruleml:Rel>
+              <ruleml:Var>pledge</ruleml:Var>
+              <ruleml:Var>capacity</ruleml:Var>
+              <ruleml:Ind>president</ruleml:Ind>
+              <ruleml:Ind>executePresidentialOffice</ruleml:Ind>
+              <ruleml:Ind>actingAsPresident</ruleml:Ind>
+              <ruleml:Ind>dischargePresidentialFunctions</ruleml:Ind>
+              <ruleml:Ind>dischargingPresidentialFunctions</ruleml:Ind>
+              <ruleml:Ind>dischargePresidentialFunctions</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>finding</ruleml:Rel>
+              <ruleml:Var>faithful</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>finding</ruleml:Rel>
+              <ruleml:Var>defence</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>finding</ruleml:Rel>
+              <ruleml:Var>service</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel>matchesPrescribedWords</ruleml:Rel>
+              <ruleml:Var>words</ruleml:Var>
+              <ruleml:Var>personId</ruleml:Var>
+              <ruleml:Var>opening</ruleml:Var>
+              <ruleml:Var>pledge</ruleml:Var>
+              <ruleml:Ind>constitution.xml#art_60__form</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel>declarationConforms</ruleml:Rel>
+            <ruleml:Var>evidence</ruleml:Var>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

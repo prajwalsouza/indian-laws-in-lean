@@ -1,0 +1,174 @@
+<?xml version='1.0' encoding='utf-8'?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/" xmlns:ruleml="http://ruleml.org/spec">
+  <lrml:LegalSources>
+    <lrml:LegalSource key="art_11__2026_09_10__body" sameAs="article-11.akn.xml#art_11__2026_09_10__body" />
+    <lrml:LegalSource key="art_394__2026_09_10__body" sameAs="../article-10/context-article-394.akn.xml#art_394__2026_09_10__body" />
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_11__2026_09_10__body" />
+      <lrml:toTarget keyref="#a11-non-derogation-yes" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_394__2026_09_10__body" />
+      <lrml:toTarget keyref="#a11-non-derogation-yes" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_11__2026_09_10__body" />
+      <lrml:toTarget keyref="#a11-non-derogation-no" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_394__2026_09_10__body" />
+      <lrml:toTarget keyref="#a11-non-derogation-no" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_11__2026_09_10__body" />
+      <lrml:toTarget keyref="#a11-non-derogation-unknown" />
+    </lrml:Association>
+    <lrml:Association>
+      <lrml:appliesSource keyref="#art_394__2026_09_10__body" />
+      <lrml:toTarget keyref="#a11-non-derogation-unknown" />
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Statements key="a11-part-ii-scope-2026-09-10">
+    <lrml:ConstitutiveStatement key="a11-non-derogation-yes">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:evidence:a11:commencement-lawmaker-legal-form-topic" />
+            <ruleml:Var>scope</ruleml:Var>
+            <ruleml:Ind>yes</ruleml:Ind>
+            <ruleml:Ind>yes</ruleml:Ind>
+            <ruleml:Ind>yes</ruleml:Ind>
+            <ruleml:Ind>yes</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:finding:a11:power-not-derogated-by-part-ii" />
+            <ruleml:Var>scope</ruleml:Var>
+            <ruleml:Ind>yes</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a11-non-derogation-no">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Or>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:evidence:a11:commencement-lawmaker-legal-form-topic" />
+              <ruleml:Var>scope</ruleml:Var>
+              <ruleml:Ind>no</ruleml:Ind>
+              <ruleml:Var>anyLawmaker</ruleml:Var>
+              <ruleml:Var>anyLegalForm</ruleml:Var>
+              <ruleml:Var>anyCitizenshipTopic</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:evidence:a11:commencement-lawmaker-legal-form-topic" />
+              <ruleml:Var>scope</ruleml:Var>
+              <ruleml:Var>anyCommencement</ruleml:Var>
+              <ruleml:Ind>no</ruleml:Ind>
+              <ruleml:Var>anyLegalForm</ruleml:Var>
+              <ruleml:Var>anyCitizenshipTopic</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:evidence:a11:commencement-lawmaker-legal-form-topic" />
+              <ruleml:Var>scope</ruleml:Var>
+              <ruleml:Var>anyCommencement</ruleml:Var>
+              <ruleml:Var>anyLawmaker</ruleml:Var>
+              <ruleml:Ind>no</ruleml:Ind>
+              <ruleml:Var>anyCitizenshipTopic</ruleml:Var>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:evidence:a11:commencement-lawmaker-legal-form-topic" />
+              <ruleml:Var>scope</ruleml:Var>
+              <ruleml:Var>anyCommencement</ruleml:Var>
+              <ruleml:Var>anyLawmaker</ruleml:Var>
+              <ruleml:Var>anyLegalForm</ruleml:Var>
+              <ruleml:Ind>no</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:Or>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:finding:a11:power-not-derogated-by-part-ii" />
+            <ruleml:Var>scope</ruleml:Var>
+            <ruleml:Ind>no</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+    <lrml:ConstitutiveStatement key="a11-non-derogation-unknown">
+      <ruleml:Rule closure="universal">
+        <ruleml:if>
+          <ruleml:Or>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:evidence:a11:commencement-lawmaker-legal-form-topic" />
+              <ruleml:Var>scope</ruleml:Var>
+              <ruleml:Ind>yes</ruleml:Ind>
+              <ruleml:Ind>yes</ruleml:Ind>
+              <ruleml:Ind>yes</ruleml:Ind>
+              <ruleml:Ind>unknown</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:evidence:a11:commencement-lawmaker-legal-form-topic" />
+              <ruleml:Var>scope</ruleml:Var>
+              <ruleml:Ind>yes</ruleml:Ind>
+              <ruleml:Ind>yes</ruleml:Ind>
+              <ruleml:Ind>unknown</ruleml:Ind>
+              <ruleml:Ind>yes</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:evidence:a11:commencement-lawmaker-legal-form-topic" />
+              <ruleml:Var>scope</ruleml:Var>
+              <ruleml:Ind>yes</ruleml:Ind>
+              <ruleml:Ind>yes</ruleml:Ind>
+              <ruleml:Ind>unknown</ruleml:Ind>
+              <ruleml:Ind>unknown</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:evidence:a11:commencement-lawmaker-legal-form-topic" />
+              <ruleml:Var>scope</ruleml:Var>
+              <ruleml:Ind>yes</ruleml:Ind>
+              <ruleml:Ind>unknown</ruleml:Ind>
+              <ruleml:Ind>yes</ruleml:Ind>
+              <ruleml:Ind>yes</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:evidence:a11:commencement-lawmaker-legal-form-topic" />
+              <ruleml:Var>scope</ruleml:Var>
+              <ruleml:Ind>yes</ruleml:Ind>
+              <ruleml:Ind>unknown</ruleml:Ind>
+              <ruleml:Ind>yes</ruleml:Ind>
+              <ruleml:Ind>unknown</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:evidence:a11:commencement-lawmaker-legal-form-topic" />
+              <ruleml:Var>scope</ruleml:Var>
+              <ruleml:Ind>yes</ruleml:Ind>
+              <ruleml:Ind>unknown</ruleml:Ind>
+              <ruleml:Ind>unknown</ruleml:Ind>
+              <ruleml:Ind>yes</ruleml:Ind>
+            </ruleml:Atom>
+            <ruleml:Atom>
+              <ruleml:Rel iri="urn:indian-laws:evidence:a11:commencement-lawmaker-legal-form-topic" />
+              <ruleml:Var>scope</ruleml:Var>
+              <ruleml:Ind>yes</ruleml:Ind>
+              <ruleml:Ind>unknown</ruleml:Ind>
+              <ruleml:Ind>unknown</ruleml:Ind>
+              <ruleml:Ind>unknown</ruleml:Ind>
+            </ruleml:Atom>
+          </ruleml:Or>
+        </ruleml:if>
+        <ruleml:then>
+          <ruleml:Atom>
+            <ruleml:Rel iri="urn:indian-laws:finding:a11:power-not-derogated-by-part-ii" />
+            <ruleml:Var>scope</ruleml:Var>
+            <ruleml:Ind>unknown</ruleml:Ind>
+          </ruleml:Atom>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:ConstitutiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>

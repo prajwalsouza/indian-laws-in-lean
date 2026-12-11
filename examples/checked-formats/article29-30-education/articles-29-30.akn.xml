@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <portion includedIn="#official-pdf">
+    <meta>
+      <identification source="#project">
+        <FRBRWork>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/main" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution" />
+          <FRBRdate date="1949-11-26" name="adoption" />
+          <FRBRauthor href="#constituent-assembly" />
+          <FRBRcountry value="in" />
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/main" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10" />
+          <FRBRdate date="2026-09-10" name="source-consolidation" />
+          <FRBRauthor href="#legislative-department" />
+          <FRBRlanguage language="eng" />
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10/portion/Articles29-30.xml" />
+          <FRBRuri value="/akn/in/act/1949-11-26/constitution/eng@2026-09-10" />
+          <FRBRdate date="2026-12-11" name="excerpt-encoded" />
+          <FRBRauthor href="#project" />
+          <FRBRformat value="application/xml" />
+        </FRBRManifestation>
+      </identification>
+      <references source="#project">
+        <original eId="official-pdf" href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf#page=46" showAs="Legislative Department consolidation, 10 September 2026, PDF pp. 46–47 (supplied text extraction)" />
+        <TLCOrganization eId="project" href="urn:indian-laws:isolated-xml-catchup:2026-12-10" showAs="Isolated XML catch-up projection" />
+        <TLCOrganization eId="constituent-assembly" href="https://sansad.in/" showAs="Constituent Assembly of India" />
+        <TLCOrganization eId="legislative-department" href="https://www.legislative.gov.in/" showAs="Legislative Department, Government of India" />
+      </references>
+      <notes source="#project">
+        <note eId="art_30__2026_09_10__clause_1A__note_1" marker="1" placement="bottom">
+          <p>Ins. by the Constitution (Forty-fourth Amendment) Act, 1978, s. 4 (w.e.f. <date eId="art_30__2026_09_10__clause_1A__effective_date" date="1979-06-20">20-6-1979</date>).</p>
+        </note>
+      </notes>
+    </meta>
+    <portionBody>
+      <hcontainer name="culturalAndEducationalRights" eId="cultural_educational_rights__2026_09_10">
+        <heading>Cultural and Educational Rights</heading>
+        <article eId="art_29__2026_09_10">
+          <num>29.</num>
+          <heading>Protection of interests of minorities.—</heading>
+          <paragraph eId="art_29__2026_09_10__clause_1">
+            <num>(1)</num>
+            <content>
+              <p><span eId="art_29__2026_09_10__clause_1__citizens_residence">Any section of the citizens residing in the territory of India or any part thereof</span> <span eId="art_29__2026_09_10__clause_1__distinct_feature">having a distinct language, script or culture of its own</span> <span eId="art_29__2026_09_10__clause_1__conservation">shall have the right to conserve the same.</span></p>
+            </content>
+          </paragraph>
+          <paragraph eId="art_29__2026_09_10__clause_2">
+            <num>(2)</num>
+            <content>
+              <p><span eId="art_29__2026_09_10__clause_2__citizen_admission">No citizen shall be denied admission into any educational institution</span> <span eId="art_29__2026_09_10__clause_2__state_support">maintained by the State or receiving aid out of State funds</span> <span eId="art_29__2026_09_10__clause_2__grounds">on grounds only of religion, race, caste, language or any of them.</span></p>
+            </content>
+          </paragraph>
+        </article>
+        <article eId="art_30__2026_09_10">
+          <num>30.</num>
+          <heading>Right of minorities to establish and administer educational institutions.—</heading>
+          <paragraph eId="art_30__2026_09_10__clause_1">
+            <num>(1)</num>
+            <content>
+              <p><span eId="art_30__2026_09_10__clause_1__minority_bases">All minorities, whether based on religion or language,</span> <span eId="art_30__2026_09_10__clause_1__educational_choice">shall have the right to establish and administer educational institutions of their choice.</span></p>
+            </content>
+          </paragraph>
+          <paragraph eId="art_30__2026_09_10__clause_1A">
+            <num><noteRef eId="art_30__2026_09_10__clause_1A__note_ref_1" marker="1" href="#art_30__2026_09_10__clause_1A__note_1" />[(1A)</num>
+            <content>
+              <p><span eId="art_30__2026_09_10__clause_1A__acquisition_law">In making any law providing for the compulsory acquisition</span> <span eId="art_30__2026_09_10__clause_1A__institution_property">of any property of an educational institution established and administered by a minority, referred to in clause (1),</span> <span eId="art_30__2026_09_10__clause_1A__amount">the State shall ensure that the amount fixed by or determined under such law for the acquisition of such property</span> <span eId="art_30__2026_09_10__clause_1A__preservation">is such as would not restrict or abrogate the right guaranteed under that clause.</span>]</p>
+            </content>
+          </paragraph>
+          <paragraph eId="art_30__2026_09_10__clause_2">
+            <num>(2)</num>
+            <content>
+              <p><span eId="art_30__2026_09_10__clause_2__aid">The State shall not, in granting aid to educational institutions,</span> <span eId="art_30__2026_09_10__clause_2__management_ground">discriminate against any educational institution on the ground that it is under the management of a minority,</span> <span eId="art_30__2026_09_10__clause_2__minority_bases">whether based on religion or language.</span></p>
+            </content>
+          </paragraph>
+        </article>
+      </hcontainer>
+    </portionBody>
+  </portion>
+</akomaNtoso>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lrml:LegalRuleML xmlns:lrml="http://docs.oasis-open.org/legalruleml/ns/v1.0/"
+                  xmlns:ruleml="http://ruleml.org/spec">
+  <lrml:Comment key="evidence-profile">The local verification profile evaluates findings as yes, no, or unknown. Unknown findings retain their ordered reasons unless a conclusive operand decides the result. Exists ranges over listed appropriation entries for the challenged payment. For an incomplete list, unlistedAppropriation contributes the stated evidence gap. A listed qualifying entry is sufficient even with an incomplete list.</lrml:Comment>
+  <lrml:Comment key="open-readings">For a contested allocation, a hypothetical qualifying reading supplies a finding of specific appropriation to expenses. A hypothetical nonqualifying reading supplies a finding of no specific appropriation to expenses on the same record. Evaluate them separately and retain each result. An undecided appropriation finding remains unknown. Neither the extract nor the isolated Article 27 function resolves competing readings, supplies a numerical threshold, or establishes a rule for choosing a reading. Supporting authorities and legislative history are open.</lrml:Comment>
+  <lrml:Comment key="outcomes">Yes means the Article 27 prohibition applies in this projection. No means its conditions fail on the supplied findings. Unknown means the projection remains unresolved, with reasons. The findings concern the challenged compulsion and its associated expenses.</lrml:Comment>
+  <lrml:LegalSources>
+    <lrml:LegalSource key="src27" sameAs="article27.akn.xml#art_27"/>
+  </lrml:LegalSources>
+  <lrml:Associations>
+    <lrml:Association key="source27">
+      <lrml:appliesSource keyref="#src27"/>
+      <lrml:toTarget keyref="#article27"/>
+    </lrml:Association>
+  </lrml:Associations>
+  <lrml:Statements>
+    <lrml:PrescriptiveStatement key="article27">
+      <ruleml:Rule>
+        <ruleml:if>
+          <ruleml:And>
+            <ruleml:Atom><ruleml:Rel iri="urn:akn:in:constitution:art-27:eng:2026-09-10:xml#art_27__compulsion">compelled</ruleml:Rel><ruleml:Var>Payment</ruleml:Var></ruleml:Atom>
+            <ruleml:Atom><ruleml:Rel iri="urn:akn:in:constitution:art-27:eng:2026-09-10:xml#art_27__tax">isTax</ruleml:Rel><ruleml:Var>Payment</ruleml:Var></ruleml:Atom>
+            <ruleml:Or>
+              <ruleml:Exists>
+                <ruleml:Var>Appropriation</ruleml:Var>
+                <ruleml:And>
+                  <ruleml:Atom><ruleml:Rel iri="urn:akn:in:constitution:art-27:eng:2026-09-10:xml#art_27__proceeds">fromTaxProceeds</ruleml:Rel><ruleml:Var>Appropriation</ruleml:Var></ruleml:Atom>
+                  <ruleml:Atom><ruleml:Rel iri="urn:akn:in:constitution:art-27:eng:2026-09-10:xml#art_27__appropriation">specificallyAppropriatedToExpenses</ruleml:Rel><ruleml:Var>Appropriation</ruleml:Var></ruleml:Atom>
+                  <ruleml:Or>
+                    <ruleml:Atom><ruleml:Rel iri="urn:akn:in:constitution:art-27:eng:2026-09-10:xml#art_27__promotion">promotion</ruleml:Rel><ruleml:Var>Appropriation</ruleml:Var></ruleml:Atom>
+                    <ruleml:Atom><ruleml:Rel iri="urn:akn:in:constitution:art-27:eng:2026-09-10:xml#art_27__maintenance">maintenance</ruleml:Rel><ruleml:Var>Appropriation</ruleml:Var></ruleml:Atom>
+                  </ruleml:Or>
+                  <ruleml:Or>
+                    <ruleml:Atom><ruleml:Rel iri="urn:akn:in:constitution:art-27:eng:2026-09-10:xml#art_27__religion">particularReligion</ruleml:Rel><ruleml:Var>Appropriation</ruleml:Var></ruleml:Atom>
+                    <ruleml:Atom><ruleml:Rel iri="urn:akn:in:constitution:art-27:eng:2026-09-10:xml#art_27__denomination">particularDenomination</ruleml:Rel><ruleml:Var>Appropriation</ruleml:Var></ruleml:Atom>
+                  </ruleml:Or>
+                </ruleml:And>
+              </ruleml:Exists>
+              <ruleml:Atom>
+                <ruleml:Rel>unlistedAppropriation</ruleml:Rel>
+                <ruleml:Var>Payment</ruleml:Var>
+                <ruleml:Data>other appropriations of this tax's proceeds</ruleml:Data>
+              </ruleml:Atom>
+            </ruleml:Or>
+          </ruleml:And>
+        </ruleml:if>
+        <ruleml:then>
+          <lrml:Prohibition>
+            <ruleml:Atom><ruleml:Rel iri="urn:akn:in:constitution:art-27:eng:2026-09-10:xml#art_27__compulsion">compelPayment</ruleml:Rel><ruleml:Var>Payment</ruleml:Var></ruleml:Atom>
+          </lrml:Prohibition>
+        </ruleml:then>
+      </ruleml:Rule>
+    </lrml:PrescriptiveStatement>
+  </lrml:Statements>
+</lrml:LegalRuleML>
